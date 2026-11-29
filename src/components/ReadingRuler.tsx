@@ -1,15 +1,15 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { groupLines, nearestLine, type Line } from '../lib/ruler';
 
-/** Line boxes of the text in `box`, relative to its top; pronunciation guides and open
- *  glossary tips are not lines of the text. */
+/** Line boxes of the text in `box`, relative to its top; pronunciation guides, open
+ *  glossary tips and the English translation are not lines of the text. */
 function measure(box: HTMLElement): Line[] {
   const top = box.getBoundingClientRect().top;
   const range = document.createRange();
   const walker = document.createTreeWalker(box, NodeFilter.SHOW_TEXT);
   const boxes: Line[] = [];
   for (let n = walker.nextNode(); n; n = walker.nextNode()) {
-    if (n.parentElement?.closest('rt, .gloss__tip')) continue;
+    if (n.parentElement?.closest('rt, .gloss__tip, .reading__en')) continue;
     range.selectNodeContents(n);
     for (const r of range.getClientRects()) {
       if (r.width) boxes.push({ top: r.top - top, bottom: r.bottom - top });

@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import type { ReadingText } from '../content/schema';
 import { LANGS } from '../languages';
@@ -60,5 +60,41 @@ describe('ReaderPage analytics', () => {
       level: 'A1',
       text_id: 'a1-02',
     });
+  });
+});
+
+describe('ReaderPage translation', () => {
+  const de = (translation?: string): ReadingText => ({
+    ...text('a1-03'),
+    body: 'Hallo!\n\nIch heiße Lena.',
+    ...(translation && { translation }),
+  });
+  const renderDe = (t: ReadingText) =>
+    render(
+      <LangCtx
+        value={{ lang: LANGS.de, texts: [t], code: 'de', tr: (s) => s, rt: (s) => s }}
+      >
+        <MemoryRouter initialEntries={['/de/text/a1-03']}>
+          <Routes>
+            <Route path="/de/text/:id" element={<ReaderPage />} />
+          </Routes>
+        </MemoryRouter>
+      </LangCtx>,
+    );
+
+  it('pairs each paragraph with its English one, and the switch hides it', () => {
+    const { container } = renderDe(de('Hello!\n\nMy name is Lena.'));
+    const ps = [...container.querySelectorAll('.reading p')].map((p) => p.textContent);
+    expect(ps).toEqual(['Hallo!', 'Hello!', 'Ich heiße Lena.', 'My name is Lena.']);
+    const toggle = screen.getByRole('switch', { name: /English translation/ });
+    expect(toggle).toBeChecked();
+    fireEvent.click(toggle);
+    expect(container.querySelector('.reading__en')).toBeNull();
+    fireEvent.click(toggle);
+  });
+
+  it('has no switch for a text without a translation', () => {
+    renderDe(de());
+    expect(screen.queryByRole('switch', { name: /English translation/ })).toBeNull();
   });
 });

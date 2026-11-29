@@ -40,6 +40,7 @@ export function ReaderPage({ saga: sagaRoute = false }: { saga?: boolean }) {
   const setSettings = useProgress((s) => s.setSettings);
   const ruler = useProgress((s) => s.settings.ruler ?? false);
   const dyslexic = useProgress((s) => s.settings.dyslexic ?? false);
+  const parallel = useProgress((s) => s.settings.parallel ?? true);
   const found = Boolean(text);
   useEffect(() => {
     if (found) openedText(lang.id);
@@ -85,6 +86,7 @@ export function ReaderPage({ saga: sagaRoute = false }: { saga?: boolean }) {
       className="reader stack"
       data-font={fontSize}
       data-split={hasQuiz && split}
+      data-parallel={(parallel && Boolean(text.translation)) || undefined}
       data-dyslexic={dyslexic || undefined}
     >
       <p className="text-sm">
@@ -106,6 +108,17 @@ export function ReaderPage({ saga: sagaRoute = false }: { saga?: boolean }) {
         )}
         <ScriptToggle id={lang.id} />
         <RomanizeToggle id={lang.id} />
+        {text.translation && (
+          <label className="switch">
+            <input
+              type="checkbox"
+              role="switch"
+              checked={parallel}
+              onChange={(e) => setSettings({ parallel: e.target.checked })}
+            />
+            English translation beside the text
+          </label>
+        )}
         {/* key: every text opens with the options folded away */}
         <details key={text.id} className="reader__options">
           <summary>Reading options</summary>
@@ -170,6 +183,7 @@ export function ReaderPage({ saga: sagaRoute = false }: { saga?: boolean }) {
             rt={rt}
             ruler={ruler}
             art={inlineArt}
+            translation={parallel ? text.translation : undefined}
           />
 
           <section className="stack stack--tight" aria-labelledby="glossary-heading">

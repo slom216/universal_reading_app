@@ -30,7 +30,7 @@ const question = z.discriminatedUnion('type', [
 ]);
 
 export const textSchema = z.strictObject({
-  id: z.string().regex(/^(?:(?:a1|a2|b1)-\d{2,3}|saga-\d{2})$/),
+  id: z.string().regex(/^(?:(?:a1|a2|b1)-\d{2,3}|saga-\d{2,3})$/),
   level: z.enum(SAGA_LEVELS),
   title: z.string().min(1),
   topic: z.string().min(1),
@@ -49,6 +49,9 @@ export const textSchema = z.strictObject({
     .min(1),
   /** 5–8 for level texts (content.test.ts); saga chapters are for reading only, so none. */
   questions: z.array(question).max(8).default([]),
+  /** English translation of `body`, paragraph for paragraph. German only, merged in by
+   *  loadTexts from texts/de/translation.json; the reader shows it beside the text. */
+  translation: z.string().min(1).optional(),
 });
 
 export type Question = z.infer<typeof question>;

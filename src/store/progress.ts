@@ -53,6 +53,8 @@ export const progressDataSchema = z.object({
     ruler: z.boolean().default(false),
     /** Dyslexia-friendly font and spacing in texts. Missing before it. */
     dyslexic: z.boolean().default(false),
+    /** English translation beside texts that have one (German). Missing before it. */
+    parallel: z.boolean().default(true),
     /** The language the "Texts" nav link and the settings sample use. */
     lastLang: z.enum(LANG_IDS).nullable(),
   }),
@@ -77,6 +79,7 @@ const initial: ProgressData = {
     split: false,
     ruler: false,
     dyslexic: false,
+    parallel: true,
     lastLang: null,
   },
   recentLangs: [],

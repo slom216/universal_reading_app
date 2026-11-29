@@ -1085,6 +1085,28 @@ a.button--primary::after,
   margin-bottom: 1em;
 }
 
+/* German beside English. Each paragraph and its translation share a grid row, so both
+   start at the same height; pictures span both columns. Narrow screens stack the pair. */
+.reading__en {
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 48rem) {
+  .reader[data-parallel] {
+    max-width: 84rem;
+  }
+
+  .reading--parallel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: var(--space-6);
+  }
+
+  .reading--parallel > .reader__art {
+    grid-column: 1 / -1;
+  }
+}
+
 /* Reader header: split view, ruler and font switches, folded away by default. */
 .reader__options > summary {
   width: fit-content;

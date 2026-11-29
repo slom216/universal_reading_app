@@ -22,6 +22,7 @@ const data: ProgressData = {
     split: true,
     ruler: true,
     dyslexic: true,
+    parallel: false,
     lastLang: 'ru',
   },
   recentLangs: ['ru', 'it'],

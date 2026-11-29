@@ -37,6 +37,7 @@ export function GlossaryText({
   rt = tr,
   ruler = false,
   art = [],
+  translation,
 }: {
   text: ReadingText;
   articles: RegExp | null;
@@ -48,10 +49,13 @@ export function GlossaryText({
   ruler?: boolean;
   /** Illustrations spread evenly between the paragraphs. */
   art?: string[];
+  /** English, paragraph for paragraph: each German paragraph gets its English one beside it. */
+  translation?: string | undefined;
 }) {
   const [open, setOpen] = useState<string | null>(null);
   const paragraphs = text.body.split(/\n\n+/);
   const hits = paragraphHits(paragraphs, text.glossary, articles);
+  const english = translation?.split(/\n\n+/);
   // Paragraph index each illustration follows; by fraction, since languages split dialogue differently.
   const artAfter = art.map(
     (_, j) => Math.round(((j + 1) * paragraphs.length) / (art.length + 1)) - 1,
@@ -59,7 +63,7 @@ export function GlossaryText({
 
   return (
     <div
-      className="reading"
+      className={english ? 'reading reading--parallel' : 'reading'}
       lang={code}
       onKeyDown={(e) => e.key === 'Escape' && setOpen(null)}
     >
@@ -97,6 +101,11 @@ export function GlossaryText({
         return (
           <Fragment key={pi}>
             <p style={{ whiteSpace: 'pre-line' }}>{parts}</p>
+            {english && (
+              <p className="reading__en" lang="en" style={{ whiteSpace: 'pre-line' }}>
+                {english[pi]}
+              </p>
+            )}
             {img && (
               <img
                 className="reader__art"

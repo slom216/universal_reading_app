@@ -126,6 +126,16 @@ describe.each(LANG_IDS)('%s texts', (id) => {
   }
 });
 
+it('every German text has an English translation, paragraph for paragraph', () => {
+  const en = z
+    .record(z.string(), z.string().min(1))
+    .parse(JSON.parse(readFileSync('src/content/texts/de/translation.json', 'utf8')));
+  const de = [...load('de'), ...loadSaga('de')];
+  expect(Object.keys(en).sort()).toEqual(de.map((t) => t.id).sort());
+  const shape = (s: string) => s.split(/\n\n+/).map((p) => p.split('\n').length);
+  expect(de.filter((t) => shape(en[t.id]!).join() !== shape(t.body).join())).toEqual([]);
+});
+
 it('SAGA_LEVEL spans the levels of every saga chapter', () => {
   const levels = LANG_IDS.flatMap((id) => loadSaga(id).map((t) => t.level));
   expect(levelSpan(levels)).toBe(SAGA_LEVEL);
