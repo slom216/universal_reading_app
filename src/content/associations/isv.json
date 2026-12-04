@@ -1,0 +1,2649 @@
+{
+  "a1-001": {
+    "answer": "zima",
+    "clues": ["sněg", "studeny", "šal", "rukavice"],
+    "decoys": ["gora", "led", "odežda"]
+  },
+  "a1-002": {
+    "answer": "hlěb",
+    "clues": ["muka", "pekarnja", "sendvič", "maslo"],
+    "decoys": ["kolač", "syr", "cukor"]
+  },
+  "a1-003": {
+    "answer": "škola",
+    "clues": ["učitelj", "učenik", "urok", "domašnje zadanje"],
+    "decoys": ["kniga", "dete", "biblioteka"]
+  },
+  "a1-004": {
+    "answer": "plaža",
+    "clues": ["pěsok", "vlny", "sunce", "ručnik"],
+    "decoys": ["pustynja", "bazen", "lodka"]
+  },
+  "a1-005": {
+    "answer": "lěkar",
+    "clues": ["bolnica", "bolny", "lěk", "medsestra"],
+    "decoys": ["apteka", "postelj", "skora pomoč"]
+  },
+  "a1-006": {
+    "answer": "kuhnja",
+    "clues": ["plita", "hladilnik", "gotoviti", "tarelka"],
+    "decoys": ["peč", "hrana", "stol"]
+  },
+  "a1-007": {
+    "answer": "mačka",
+    "clues": ["myš", "mlěko", "hvost", "srst"],
+    "decoys": ["pes", "krava", "syr"]
+  },
+  "a1-008": {
+    "answer": "roždenny den",
+    "clues": ["torta", "svěčky", "podarok", "zabava"],
+    "decoys": ["svadba", "restoran", "magazin"]
+  },
+  "a1-009": {
+    "answer": "dožd",
+    "clues": ["zontik", "oblak", "mokry", "kaplja"],
+    "decoys": ["sněg", "duš", "slza"]
+  },
+  "a1-010": {
+    "answer": "telefon",
+    "clues": ["zvoniti", "nomer", "sporočenje", "ekran"],
+    "decoys": ["kompjuter", "televizor", "pismo"]
+  },
+  "a1-011": {
+    "answer": "jabloko",
+    "clues": ["drěvo", "črveny", "ovoće", "sok"],
+    "decoys": ["pomaranča", "jahoda", "list"]
+  },
+  "a1-012": {
+    "answer": "avtomobil",
+    "clues": ["koleso", "voditi", "doroga", "benzin"],
+    "decoys": ["velosiped", "vlak", "most"]
+  },
+  "a1-013": {
+    "answer": "mlěko",
+    "clues": ["krava", "běly", "stakan", "syr"],
+    "decoys": ["jogurt", "maslo", "ferma"]
+  },
+  "a1-014": {
+    "answer": "luna",
+    "clues": ["noč", "nebo", "okrugly", "světlo"],
+    "decoys": ["sunce", "zvězda", "lampa"]
+  },
+  "a1-015": {
+    "answer": "postelj",
+    "clues": ["spati", "poduška", "odějalo", "noč"],
+    "decoys": ["sofa", "san", "šator"]
+  },
+  "a1-016": {
+    "answer": "ryba",
+    "clues": ["more", "plavati", "mrěža", "plavniki"],
+    "decoys": ["lodka", "plavec", "jezero"]
+  },
+  "a1-017": {
+    "answer": "ruka",
+    "clues": [
+      "prst",
+      {
+        "word": "dlanj",
+        "en": "palm (of the hand)"
+      },
+      "prsten",
+      "pisati"
+    ],
+    "why": "Your hand has fingers and a palm, you wear a ring on it, and you write with it.",
+    "decoys": [
+      {
+        "word": "pero",
+        "en": "pen",
+        "why": "You hold a pen in your fingers to write, but it has no palm and you don't wear a ring on it."
+      },
+      {
+        "word": "svadba",
+        "en": "wedding",
+        "why": "At a wedding you get a ring, but a wedding has no fingers or palm."
+      },
+      {
+        "word": "klaviatura",
+        "en": "keyboard",
+        "why": "You use your fingers on a keyboard to write, but it has no palm and you don't wear a ring on it."
+      }
+    ]
+  },
+  "a1-018": {
+    "answer": "sad",
+    "clues": ["cvěty", "trava", "drěvo", "voda"],
+    "decoys": ["park", "lěs", "vaza"]
+  },
+  "a1-019": {
+    "answer": "lěto",
+    "clues": ["vrěly", "odpust", "sunce", "sladoled"],
+    "decoys": ["pustynja", "vikend", "ogenj"]
+  },
+  "a1-020": {
+    "answer": "učitelj",
+    "clues": ["škola", "razred", "objasniti", "tabla"],
+    "decoys": ["učenik", "kniga", "učebna"]
+  },
+  "a1-021": {
+    "answer": "čevelj",
+    "clues": ["stopa", "čarapa", "hoditi", "šnurok"],
+    "decoys": ["čizma", "noga", "papuča"]
+  },
+  "a1-022": {
+    "answer": "čaj",
+    "clues": ["šalka", "vrěly", "list", "cukor"],
+    "decoys": ["kava", "juha", "rastlina"]
+  },
+  "a1-023": {
+    "answer": "avtobus",
+    "clues": ["ostanovka", "bilet", "šofer", "sedišča"],
+    "decoys": ["kino", "taksi", "vokzal"]
+  },
+  "a1-024": {
+    "answer": "pes",
+    "clues": ["lajati", "kost", "prohodka", "povodok"],
+    "decoys": ["volk", "konj", "park"]
+  },
+  "a1-025": {
+    "answer": "kniga",
+    "clues": ["čitati", "stranica", "povest", "biblioteka"],
+    "decoys": ["novina", "film", "pismo"]
+  },
+  "a1-026": {
+    "answer": "voda",
+    "clues": ["piti", "rěka", "mokry", "stakan"],
+    "decoys": ["sok", "dožd", "butelka"]
+  },
+  "a1-027": {
+    "answer": "jajce",
+    "clues": ["kokoš", "skorupa", "zavtrak", "žlty"],
+    "decoys": ["banan", "ptica", "orěh"]
+  },
+  "a1-028": {
+    "answer": "dom",
+    "clues": ["krov", "dveri", "okno", "semja"],
+    "decoys": ["avtomobil", "šator", "soba"]
+  },
+  "a1-029": {
+    "answer": "kompjuter",
+    "clues": ["myš", "ekran", "klaviatura", "internet"],
+    "decoys": ["televizor", "pisalna mašina", "telefon"]
+  },
+  "a1-030": {
+    "answer": "mjač",
+    "clues": ["okrugly", "kopnuti", "brositi", "igra"],
+    "decoys": ["futbol", "kamenj", "pomaranča"]
+  },
+  "a1-031": {
+    "answer": "pěnjeze",
+    "clues": ["novčanik", "banka", "platiti", "monety"],
+    "decoys": ["karta", "magazin", "portmone"]
+  },
+  "a1-032": {
+    "answer": "stul",
+    "clues": ["sěděti", "stol", "nogy", "drěvo"],
+    "decoys": ["postelj", "lavka", "sofa"]
+  },
+  "a1-033": {
+    "answer": "rěka",
+    "clues": ["voda", "most", "teči", "lodka"],
+    "decoys": ["jezero", "doroga", "more"]
+  },
+  "a1-034": {
+    "answer": "mati",
+    "clues": ["dete", "semja", "ljubov", "žena"],
+    "decoys": ["sestra", "tetka", "učiteljka"]
+  },
+  "a1-035": {
+    "answer": "nož",
+    "clues": ["rězati", "ostry", "vilica", "kuhnja"],
+    "decoys": ["nožnicy", "ložka", "pila"]
+  },
+  "a1-036": {
+    "answer": "časovnik",
+    "clues": ["vrěme", "stěna", "časy", "minuty"],
+    "decoys": ["ručny časovnik", "kalendar", "kartina"]
+  },
+  "a1-037": {
+    "answer": "bolnica",
+    "clues": ["lěkar", "medsestra", "skora pomoč", "pacient"],
+    "decoys": ["apteka", "požarna stanica", "klinika"]
+  },
+  "a1-038": {
+    "answer": "sněg",
+    "clues": ["běly", "studeny", "gora", "lyže"],
+    "decoys": ["led", "oblak", "mlěko"]
+  },
+  "a1-039": {
+    "answer": "korabl",
+    "clues": ["more", "kapitan", "port", "jedro"],
+    "decoys": ["lodka", "samolet", "ostrov"]
+  },
+  "a1-040": {
+    "answer": "gitara",
+    "clues": ["muzika", "struny", "igrati", "pesnja"],
+    "decoys": ["pianino", "radio", "pěvec"]
+  },
+  "a1-041": {
+    "answer": "ključ",
+    "clues": ["dveri", "zamok", "otvoriti", "džep"],
+    "decoys": ["ručka", "lozinka", "okno"]
+  },
+  "a1-042": {
+    "answer": "jutro",
+    "clues": ["zavtrak", "izhod sunca", "budilnik", "rano"],
+    "decoys": ["večer", "noč", "kava"]
+  },
+  "a1-043": {
+    "answer": "drěvo",
+    "clues": [
+      "list",
+      "větka",
+      {
+        "word": "kora",
+        "en": "bark (of a tree)"
+      },
+      "lěs"
+    ],
+    "why": "A tree has leaves, branches and bark, and many trees make a forest.",
+    "decoys": [
+      {
+        "word": "cvět",
+        "en": "flower",
+        "why": "A flower has leaves and grows in the forest, but it has no branches or bark."
+      },
+      {
+        "word": "drova",
+        "en": "firewood",
+        "why": "Firewood is cut from branches in the forest and may still have bark, but it has no leaves and doesn't grow."
+      },
+      {
+        "word": "grm",
+        "en": "bush",
+        "why": "A bush has leaves and branches, but it is small and has no thick bark like a tall forest tree."
+      }
+    ]
+  },
+  "a1-044": {
+    "answer": "oko",
+    "clues": ["viděti", "okulary", "slza", "modry"],
+    "decoys": ["uho", "okno", "nebo"]
+  },
+  "a1-045": {
+    "answer": "aerodrom",
+    "clues": ["samolet", "pasport", "lět", "kufer"],
+    "decoys": ["vokzal", "hotel", "nebo"]
+  },
+  "a1-046": {
+    "answer": "magazin",
+    "clues": ["kupiti", "prodati", "pěnjeze", "polka"],
+    "decoys": ["rynok", "banka", "biblioteka"]
+  },
+  "a1-047": {
+    "answer": "stol",
+    "clues": ["stul", "jesti", "tarelka", "kuhnja"],
+    "decoys": ["pisalny stol", "večerja", "hladilnik"]
+  },
+  "a1-048": {
+    "answer": "šapka",
+    "clues": ["glava", "sunce", "nositi", "kepka"],
+    "decoys": ["šlem", "vlasy", "zontik"]
+  },
+  "a1-049": {
+    "answer": "sunce",
+    "clues": ["vrěly", "žlty", "nebo", "den"],
+    "decoys": ["ogenj", "luna", "limon"]
+  },
+  "a1-050": {
+    "answer": "pica",
+    "clues": ["syr", "pomidor", "peč", "kus"],
+    "decoys": ["torta", "salat", "sendvič"]
+  },
+  "a1-051": {
+    "answer": "velosiped",
+    "clues": ["pedal", "kolesa", "šlem", "jehati"],
+    "decoys": ["motocikl", "konj", "avtomobil"]
+  },
+  "a1-052": {
+    "answer": "nos",
+    "clues": ["njuhati", "lice", "prostuda", "dyšati"],
+    "decoys": ["usta", "cvět", "platok"]
+  },
+  "a1-053": {
+    "answer": "čokolada",
+    "clues": ["sladky", "hnědy", "kakao", "tablica"],
+    "decoys": ["kava", "bonbon", "hlěb"]
+  },
+  "a1-054": {
+    "answer": "cvět",
+    "clues": ["sad", "vonja", "lepestok", "pčela"],
+    "decoys": ["drěvo", "med", "parfum"]
+  },
+  "a1-055": {
+    "answer": "plavati",
+    "clues": ["bazen", "more", "mokry", "ručnik"],
+    "decoys": ["jedriti", "tuširati se", "sunčati se"]
+  },
+  "a1-056": {
+    "answer": "spati",
+    "clues": ["postelj", "ustaly", "noč", "san"],
+    "decoys": ["odpočivati", "zěvati", "ležati"]
+  },
+  "a1-057": {
+    "answer": "jesti",
+    "clues": ["vilica", "gladny", "hrana", "restoran"],
+    "decoys": ["gotoviti", "piti", "naručiti"]
+  },
+  "a1-058": {
+    "answer": "studeny",
+    "clues": ["led", "zima", "hladilnik", "zamrznuti"],
+    "decoys": ["běly", "tvrdy", "svěži"]
+  },
+  "a1-059": {
+    "answer": "srěćny",
+    "clues": ["usměh", "směh", "zabava", "dobry"],
+    "decoys": ["smešny", "prijateljsky", "glasny"]
+  },
+  "a1-060": {
+    "answer": "ustaly",
+    "clues": ["spati", "zěvati", "rabota", "postelj"],
+    "decoys": ["znuđeny", "bolny", "lěnivy"]
+  },
+  "a1-061": {
+    "answer": "gladny",
+    "clues": ["hrana", "žaludok", "oběd", "prazny"],
+    "decoys": ["syty", "bolny", "žedny"]
+  },
+  "a1-062": {
+    "answer": "konj",
+    "clues": ["jahati", "ferma", "sedlo", "běgati"],
+    "decoys": ["velosiped", "ovca", "gonka"]
+  },
+  "a1-063": {
+    "answer": "ptica",
+    "clues": ["letati", "krilo", "gnězdo", "pěti"],
+    "decoys": ["samolet", "pčela", "motylj"]
+  },
+  "a1-064": {
+    "answer": "kava",
+    "clues": ["šalka", "jutro", "zrno", "kafe"],
+    "decoys": ["čaj", "kakao", "zavtrak"]
+  },
+  "a1-065": {
+    "answer": "riž",
+    "clues": ["běly", "miska", "paločky", "zrno"],
+    "decoys": ["lapša", "sol", "cukor"]
+  },
+  "a1-066": {
+    "answer": "juha",
+    "clues": ["ložka", "miska", "vrěly", "zelenina"],
+    "decoys": [
+      "salat",
+      {
+        "word": "kaša",
+        "en": "porridge",
+        "why": "Porridge is hot and eaten from a bowl with a spoon, but it is made from grain, not vegetables."
+      },
+      "čaj"
+    ]
+  },
+  "a1-067": {
+    "answer": "banan",
+    "clues": ["žlty", "majmun", "kožura", "ovoće"],
+    "decoys": ["limon", "pomaranča", "orěh"]
+  },
+  "a1-068": {
+    "answer": "okno",
+    "clues": ["staklo", "otvoriti", "zavěsa", "vid"],
+    "decoys": ["dveri", "zrcalo", "kamera"]
+  },
+  "a1-069": {
+    "answer": "kupalnja",
+    "clues": ["duš", "ručnik", "toalet", "mylo"],
+    "decoys": ["bazen", "kuhnja", "ruka"]
+  },
+  "a1-070": {
+    "answer": "futbol",
+    "clues": ["gol", "komanda", "kopnuti", "stadion"],
+    "decoys": ["košarka", "hokej", "mjač"]
+  },
+  "a1-071": {
+    "answer": "policija",
+    "clues": ["zlodej", "sirena", "uniforma", "stanica"],
+    "decoys": ["požarnik", "skora pomoč", "tjurma"]
+  },
+  "a1-072": {
+    "answer": "fermer",
+    "clues": ["polje", "traktor", "krava", "žetva"],
+    "decoys": ["sadovnik", "kovboj", "selo"]
+  },
+  "a1-073": {
+    "answer": "kuhar",
+    "clues": ["kuhnja", "restoran", "recept", "běla šapka"],
+    "decoys": ["kelner", "pekar", "kuharska kniga"]
+  },
+  "a1-074": {
+    "answer": "noč",
+    "clues": ["temny", "zvězdy", "spati", "luna"],
+    "decoys": ["večer", "nebo", "san"]
+  },
+  "a1-075": {
+    "answer": "tydenj",
+    "clues": ["ponedělok", "sedm", "dni", "petok"],
+    "decoys": ["měsec", "kalendar", "nedělja"]
+  },
+  "a1-076": {
+    "answer": "semja",
+    "clues": ["roditelji", "děti", "brat", "baba"],
+    "decoys": ["dom", "svadba", "škola"]
+  },
+  "a1-077": {
+    "answer": "grad",
+    "clues": ["ulicy", "zdanja", "promet", "ljudi"],
+    "decoys": ["selo", "aerodrom", "tolpa"]
+  },
+  "a1-078": {
+    "answer": "restoran",
+    "clues": ["meni", "kelner", "naručiti", "večerja"],
+    "decoys": ["kafe", "hrana na vynos", "kuhnja"]
+  },
+  "a1-079": {
+    "answer": "vokzal",
+    "clues": ["vlak", "peron", "bilet", "raspisanje"],
+    "decoys": ["aerodrom", "avtobusna ostanovka", "pristanišče"]
+  },
+  "a1-080": {
+    "answer": "kino",
+    "clues": ["film", "popkorn", "ekran", "bilet"],
+    "decoys": ["televizor", "stadion", "kamera"]
+  },
+  "a1-081": {
+    "answer": "gora",
+    "clues": ["vysoky", "lězti", "sněg", "vrh"],
+    "decoys": ["věža", "holm", "lěstvica"]
+  },
+  "a1-082": {
+    "answer": "lěs",
+    "clues": ["drěva", "volk", "griby", "temny"],
+    "decoys": ["park", "sad", "pečera"]
+  },
+  "a1-083": {
+    "answer": "ostrov",
+    "clues": ["more", "lodka", "palma", "pěsok"],
+    "decoys": ["pustynja", "korabl", "pristanišče"]
+  },
+  "a1-084": {
+    "answer": "plašč",
+    "clues": ["zima", "toply", "nositi", "guziky"],
+    "decoys": ["košulja", "šal", "odějalo"]
+  },
+  "a1-085": {
+    "answer": "okulary",
+    "clues": ["oči", "čitati", "viděti", "oprava"],
+    "decoys": ["kamera", "okno", "kniga"]
+  },
+  "a1-086": {
+    "answer": "zuby",
+    "clues": ["četka", "běly", "usměh", "zubar"],
+    "decoys": ["usta", "vlasy", "sněg"]
+  },
+  "a1-087": {
+    "answer": "samolet",
+    "clues": ["letati", "pilot", "aerodrom", "krila"],
+    "decoys": ["ptica", "helikopter", "zmej"]
+  },
+  "a1-088": {
+    "answer": "mladenec",
+    "clues": ["plakati", "maly", "mlěko", "pelena"],
+    "decoys": ["mače", "dete", "butelka"]
+  },
+  "a1-089": {
+    "answer": "dveri",
+    "clues": ["otvoriti", "zatvoriti", "ključ", "stukati"],
+    "decoys": ["okno", "korobka", "avtomobil"]
+  },
+  "a1-090": {
+    "answer": "košulja",
+    "clues": ["guziky", "vorotnik", "rukavy", "gladiti"],
+    "decoys": ["kurtka", "platje", "plašč"]
+  },
+  "a1-091": {
+    "answer": "sol",
+    "clues": ["běly", "more", "juha", "pepr"],
+    "decoys": ["cukor", "pěsok", "ryba"]
+  },
+  "a1-092": {
+    "answer": "brat",
+    "clues": ["sestra", "semja", "roditelji", "malčik"],
+    "decoys": ["bratranec", "prijatelj", "otec"]
+  },
+  "a1-093": {
+    "answer": "torta",
+    "clues": ["sladky", "roždenny den", "peč", "kus"],
+    "decoys": ["pica", "bonbon", "hlěb"]
+  },
+  "a1-094": {
+    "answer": "torba",
+    "clues": ["nositi", "škola", "kupovanje", "zip"],
+    "decoys": ["korobka", "džep", "košik"]
+  },
+  "a1-095": {
+    "answer": "bazen",
+    "clues": ["voda", "plavati", "hlor", "spasatelj"],
+    "decoys": ["plaža", "vana", "jezero"]
+  },
+  "a1-096": {
+    "answer": "limon",
+    "clues": ["kisly", "žlty", "čaj", "sok"],
+    "decoys": ["banan", "pomaranča", "med"]
+  },
+  "a1-097": {
+    "answer": "televizor",
+    "clues": ["gledati", "kanal", "pult", "novosti"],
+    "decoys": ["radio", "novina", "kino"]
+  },
+  "a1-098": {
+    "answer": "gotoviti",
+    "clues": ["kuhnja", "skovoroda", "recept", "večerja"],
+    "decoys": ["peči", "jesti", "myti"]
+  },
+  "a1-099": {
+    "answer": "stary",
+    "clues": ["děd", "morščiny", "muzej", "lěta"],
+    "decoys": ["mudry", "prašny", "ustaly"]
+  },
+  "a1-100": {
+    "answer": "běgati",
+    "clues": ["bystro", "gonka", "nogy", "park"],
+    "decoys": ["hoditi", "voditi", "skakati"]
+  },
+  "a2-001": {
+    "answer": "odpust",
+    "clues": ["kufer", "plaža", "hotel", "odpočivati"],
+    "decoys": ["služebno putovanje", "vikend", "ležak"]
+  },
+  "a2-002": {
+    "answer": "biblioteka",
+    "clues": ["pozajmiti", "tihy", "polky", "karta čitatelja"],
+    "decoys": ["knigarnja", "muzej", "banka"]
+  },
+  "a2-003": {
+    "answer": "muzej",
+    "clues": ["istorija", "kartiny", "bilet", "vodič"],
+    "decoys": ["galerija", "zamok", "škola"]
+  },
+  "a2-004": {
+    "answer": "rynok",
+    "clues": ["stanky", "svěži", "zelenina", "vygodna kupja"],
+    "decoys": ["supermarket", "sad", "jarmark"]
+  },
+  "a2-005": {
+    "answer": "banka",
+    "clues": ["pěnjeze", "račun", "karta", "kredit"],
+    "decoys": ["novčanik", "magazin", "bankomat"]
+  },
+  "a2-006": {
+    "answer": "pošta",
+    "clues": ["marka", "pismo", "paket", "očered"],
+    "decoys": ["poštova skrinja", "magazin", "konvert"]
+  },
+  "a2-007": {
+    "answer": "apteka",
+    "clues": ["lěk", "recept", "tabletky", "kašelj"],
+    "decoys": ["lěkar", "bolnica", "supermarket"]
+  },
+  "a2-008": {
+    "answer": "zubar",
+    "clues": ["zuby", "bormašina", "zubobol", "kreslo"],
+    "decoys": ["lěkar", "frizer", "zubna četka"]
+  },
+  "a2-009": {
+    "answer": "zontik",
+    "clues": ["dožd", "otvoriti", "mokry", "ručka"],
+    "decoys": ["doždevik", "dveri", "krov"]
+  },
+  "a2-010": {
+    "answer": "burja",
+    "clues": ["grom", "blesk", "vetr", "temne oblaky"],
+    "decoys": ["dožd", "fejerverk", "tornado"]
+  },
+  "a2-011": {
+    "answer": "jesen",
+    "clues": ["listje", "hnědy", "septembr", "žetva"],
+    "decoys": ["drěvo", "vesna", "lěs"]
+  },
+  "a2-012": {
+    "answer": "vesna",
+    "clues": ["cvěty", "zeleny", "april", "ptice"],
+    "decoys": ["sad", "lěto", "gnězdo"]
+  },
+  "a2-013": {
+    "answer": "duga",
+    "clues": ["kolory", "kaplje", "sunce", "nebo"],
+    "decoys": ["zakat", "oblak", "kartina"]
+  },
+  "a2-014": {
+    "answer": "pustynja",
+    "clues": ["pěsok", "velbljud", "vrěly", "suhy"],
+    "decoys": ["plaža", "zoopark", "sunce"]
+  },
+  "a2-015": {
+    "answer": "selo",
+    "clues": ["maly", "tihy", "farmy", "sosědi"],
+    "decoys": ["grad", "provincija", "ulica"]
+  },
+  "a2-016": {
+    "answer": "zoopark",
+    "clues": ["životny", "klětky", "lev", "posětiti"],
+    "decoys": ["džungla", "cirk", "ferma"]
+  },
+  "a2-017": {
+    "answer": "šator",
+    "clues": ["kemping", "spalny měšok", "lěs", "tyčky"],
+    "decoys": ["koliba", "karavan", "ognišče"]
+  },
+  "a2-018": {
+    "answer": "piknik",
+    "clues": ["odějalo", "košik", "park", "sendviči"],
+    "decoys": ["oběd", "igrališče", "kupovanje"]
+  },
+  "a2-019": {
+    "answer": "mapa",
+    "clues": ["ulicy", "najdti", "sěver", "zabludjeny"],
+    "decoys": ["kompas", "putevoditelj", "znak"]
+  },
+  "a2-020": {
+    "answer": "pasport",
+    "clues": ["granica", "fotografija", "putovanje", "pečat"],
+    "decoys": ["bilet", "viza", "fotoaparat"]
+  },
+  "a2-021": {
+    "answer": "novina",
+    "clues": ["kiosk", "čitati", "zagolovok", "žurnalist"],
+    "decoys": ["časopis", "radio", "kniga"]
+  },
+  "a2-022": {
+    "answer": "e-mail",
+    "clues": ["vhodna skrinjka", "poslati", "internet", "adresa"],
+    "decoys": ["pismo", "sajt", "sporočenje"]
+  },
+  "a2-023": {
+    "answer": "fotoaparat",
+    "clues": ["fotografija", "objektiv", "blic", "odpust"],
+    "decoys": ["telefon", "okulary", "lampa"]
+  },
+  "a2-024": {
+    "answer": "zabava",
+    "clues": ["muzika", "tanec", "gosti", "slaviti"],
+    "decoys": ["koncert", "večerja", "diskoteka"]
+  },
+  "a2-025": {
+    "answer": "koncert",
+    "clues": ["grupa", "scena", "muzika", "bilety"],
+    "decoys": ["teatr", "radio", "festival"]
+  },
+  "a2-026": {
+    "answer": "teatr",
+    "clues": ["aktor", "scena", "predstava", "zavěsa"],
+    "decoys": ["kino", "škola", "cirk"]
+  },
+  "a2-027": {
+    "answer": "umětnik",
+    "clues": ["malovati", "kist", "kartina", "galerija"],
+    "decoys": ["maljar", "fotograf", "muzej"]
+  },
+  "a2-028": {
+    "answer": "pilot",
+    "clues": ["samolet", "kabina", "letěti", "uniforma"],
+    "decoys": ["ptica", "astronavt", "stjuardesa"]
+  },
+  "a2-029": {
+    "answer": "kelner",
+    "clues": ["podnos", "napojnica", "naručiti", "restoran"],
+    "decoys": ["kuhar", "taksist", "meni"]
+  },
+  "a2-030": {
+    "answer": "medsestra",
+    "clues": ["bolnica", "injekcija", "pacient", "skrb"],
+    "decoys": ["lěkar", "mati", "veterinar"]
+  },
+  "a2-031": {
+    "answer": "požarnik",
+    "clues": ["sirena", "šlang", "lěstvica", "dym"],
+    "decoys": ["sadovnik", "kominar", "policija"]
+  },
+  "a2-032": {
+    "answer": "mehanik",
+    "clues": ["avtomobil", "motor", "garaža", "instrumenty"],
+    "decoys": ["šofer", "instalater", "benzinova stanica"]
+  },
+  "a2-033": {
+    "answer": "frizer",
+    "clues": ["nožnicy", "greben", "zrcalo", "salon"],
+    "decoys": ["vizažist", "krojač", "kupalnja"]
+  },
+  "a2-034": {
+    "answer": "zavtrak",
+    "clues": ["jutro", "mjusli", "tost", "kava"],
+    "decoys": ["oběd", "kafe", "kuhnja"]
+  },
+  "a2-035": {
+    "answer": "desert",
+    "clues": ["sladky", "sladoled", "konec", "ložka"],
+    "decoys": ["zakuska", "cukor", "kava"]
+  },
+  "a2-036": {
+    "answer": "zelenina",
+    "clues": ["mrkva", "krompir", "zdravy", "zeleny"],
+    "decoys": ["ovoće", "salat", "sad"]
+  },
+  "a2-037": {
+    "answer": "syr",
+    "clues": ["mlěko", "myš", "dyry", "sendvič"],
+    "decoys": ["jogurt", "šunka", "mačka"]
+  },
+  "a2-038": {
+    "answer": "med",
+    "clues": ["pčela", "sladky", "žlty", "banjka"],
+    "decoys": ["džem", "cvět", "cukor"]
+  },
+  "a2-039": {
+    "answer": "hladilnik",
+    "clues": ["studeny", "hrana", "kuhnja", "dveri"],
+    "decoys": ["zamrzivač", "kredenc", "peč"]
+  },
+  "a2-040": {
+    "answer": "pralna mašina",
+    "clues": ["odežda", "grjazny", "voda", "vrtěti se"],
+    "decoys": ["posudomyjka", "duš", "škaf"]
+  },
+  "a2-041": {
+    "answer": "sofa",
+    "clues": ["gostinna", "sěděti", "mekky", "televizor"],
+    "decoys": ["kreslo", "postelj", "poduška"]
+  },
+  "a2-042": {
+    "answer": "zrcalo",
+    "clues": ["odraz", "staklo", "kupalnja", "gledati"],
+    "decoys": ["okno", "jezero", "fotografija"]
+  },
+  "a2-043": {
+    "answer": "stepenice",
+    "clues": ["stupnji", "gore", "dolu", "etaž"],
+    "decoys": ["lift", "lěstvica", "eskalator"]
+  },
+  "a2-044": {
+    "answer": "sosěd",
+    "clues": ["blizu", "ulica", "zdravo", "pozajmiti"],
+    "decoys": ["prijatelj", "poštar", "vlastnik"]
+  },
+  "a2-045": {
+    "answer": "prijatelj",
+    "clues": ["dověrje", "vměstě", "pomoč", "veselje"],
+    "decoys": ["komanda", "ljubimec", "kolega"]
+  },
+  "a2-046": {
+    "answer": "novčanik",
+    "clues": ["pěnjeze", "karty", "džep", "koža"],
+    "decoys": ["torbica", "pojas", "banka"]
+  },
+  "a2-047": {
+    "answer": "ručny časovnik",
+    "clues": ["vrěme", "zapestje", "minuty", "baterija"],
+    "decoys": ["časovnik", "braslet", "telefon"]
+  },
+  "a2-048": {
+    "answer": "džinsy",
+    "clues": ["modry", "hlače", "bavlna", "džepy"],
+    "decoys": ["šorty", "košulja", "kurtka"]
+  },
+  "a2-049": {
+    "answer": "sunčane okulary",
+    "clues": ["oči", "plaža", "temny", "lěto"],
+    "decoys": ["okulary", "šapka", "krem ot sunca"]
+  },
+  "a2-050": {
+    "answer": "gorečka",
+    "clues": ["vrěly", "bolny", "termometr", "postelj"],
+    "decoys": ["prostuda", "lěto", "glavobol"]
+  },
+  "a2-051": {
+    "answer": "glavobol",
+    "clues": [
+      {
+        "word": "tišina",
+        "en": "silence"
+      },
+      "stres",
+      "tabletka",
+      "glasny"
+    ],
+    "why": "A headache comes with stress or loud noise; you take a pill and want silence.",
+    "decoys": [
+      {
+        "word": "zubobol",
+        "en": "toothache",
+        "why": "With a toothache you take a pill and want silence too, but it is in your teeth, not from stress or noise."
+      },
+      {
+        "word": "gorečka",
+        "en": "fever",
+        "why": "With a fever you take a pill and want quiet, but it is about heat, not stress or noise."
+      },
+      {
+        "word": "šum",
+        "en": "noise",
+        "why": "Loud noise brings stress and is the opposite of silence, but it is a sound, not a pain inside you."
+      }
+    ]
+  },
+  "a2-052": {
+    "answer": "fitnes",
+    "clues": ["trening", "gantely", "pot", "sportivny"],
+    "decoys": ["sauna", "park", "lěkar"]
+  },
+  "a2-053": {
+    "answer": "tenis",
+    "clues": ["raketa", "mrěža", "kort", "mjač"],
+    "decoys": ["badminton", "volejbol", "futbol"]
+  },
+  "a2-054": {
+    "answer": "šahy",
+    "clues": ["kralj", "kraljica", "doska", "hod"],
+    "decoys": ["karty", "zamok", "kostky"]
+  },
+  "a2-055": {
+    "answer": "hobi",
+    "clues": ["svobodno vrěme", "uživati", "zbirati", "vikend"],
+    "decoys": ["rabota", "odpust", "igračka"]
+  },
+  "a2-056": {
+    "answer": "kalendar",
+    "clues": ["datumy", "měsec", "plan", "stěna"],
+    "decoys": ["dnevnik", "časovnik", "raspisanje"]
+  },
+  "a2-057": {
+    "answer": "budilnik",
+    "clues": ["probuditi se", "zvoniti", "postelj", "rano"],
+    "decoys": ["petuh", "telefon", "zvon"]
+  },
+  "a2-058": {
+    "answer": "internet",
+    "clues": ["onlajn", "sajt", "vaj-faj", "iskati"],
+    "decoys": ["kompjuter", "biblioteka", "televizor"]
+  },
+  "a2-059": {
+    "answer": "lozinka",
+    "clues": ["tajna", "vhod", "bukvy", "račun"],
+    "decoys": ["ključ", "ime uživatelja", "dnevnik"]
+  },
+  "a2-060": {
+    "answer": "očered",
+    "clues": ["čekati", "linija", "ljudi", "rěd"],
+    "decoys": ["tolpa", "probka", "čekalnja"]
+  },
+  "a2-061": {
+    "answer": "probka",
+    "clues": ["avtomobili", "pomaly", "čas pik", "klakson"],
+    "decoys": ["avtoput", "nesrěča", "parkovišče"]
+  },
+  "a2-062": {
+    "answer": "most",
+    "clues": ["rěka", "prějdti", "nad", "stroiti"],
+    "decoys": ["lodka", "tunel", "parom"]
+  },
+  "a2-063": {
+    "answer": "pristanišče",
+    "clues": ["korabli", "port", "rybari", "more"],
+    "decoys": ["plaža", "majak", "ostrov"]
+  },
+  "a2-064": {
+    "answer": "zamok",
+    "clues": ["kralj", "věža", "stěny", "stary"],
+    "decoys": ["palac", "majak", "tjurma"]
+  },
+  "a2-065": {
+    "answer": "kancelarija",
+    "clues": ["pisalny stol", "kompjuter", "šef", "rabota"],
+    "decoys": ["škola", "fabrika", "spalnja"]
+  },
+  "a2-066": {
+    "answer": "šef",
+    "clues": ["menedžer", "rěšati", "rabotniki", "kancelarija"],
+    "decoys": ["kolega", "kralj", "učitelj"]
+  },
+  "a2-067": {
+    "answer": "ekzamen",
+    "clues": ["test", "zdati", "učiti se", "nervozny"],
+    "decoys": ["domašnje zadanje", "intervju", "urok voždenja"]
+  },
+  "a2-068": {
+    "answer": "universitet",
+    "clues": ["studenti", "predavanje", "diplom", "profesor"],
+    "decoys": ["škola", "biblioteka", "konferencija"]
+  },
+  "a2-069": {
+    "answer": "uniforma",
+    "clues": ["jednaky", "škola", "policija", "nositi"],
+    "decoys": ["kostjum", "oblek", "značka"]
+  },
+  "a2-070": {
+    "answer": "lift",
+    "clues": ["etaži", "knopka", "gore", "zdanje"],
+    "decoys": ["stepenice", "eskalator", "zvonok"]
+  },
+  "a2-071": {
+    "answer": "putovati",
+    "clues": ["kufer", "za granicoju", "bilet", "poězdka"],
+    "decoys": ["preseliti se", "jezditi na rabotu", "pakovati"]
+  },
+  "a2-072": {
+    "answer": "myti",
+    "clues": ["mylo", "voda", "grjazny", "čisty"],
+    "decoys": ["plavati", "vytirati", "dožd"]
+  },
+  "a2-073": {
+    "answer": "kupiti",
+    "clues": ["magazin", "platiti", "cěna", "pěnjeze"],
+    "decoys": ["prodati", "tratiti", "pozajmiti"]
+  },
+  "a2-074": {
+    "answer": "malovati",
+    "clues": ["kist", "kolory", "stěna", "kartina"],
+    "decoys": ["risovati", "čistiti", "ukrašati"]
+  },
+  "a2-075": {
+    "answer": "pěti",
+    "clues": ["pesnja", "glas", "hor", "glasno"],
+    "decoys": ["kričati", "svistati", "slušati"]
+  },
+  "a2-076": {
+    "answer": "tancevati",
+    "clues": ["muzika", "zabava", "nogy", "partner"],
+    "decoys": ["skakati", "pěti", "hoditi"]
+  },
+  "a2-077": {
+    "answer": "smějati se",
+    "clues": ["šala", "zabavny", "usměh", "glasno"],
+    "decoys": ["hihotati", "kričati", "pleskati"]
+  },
+  "a2-078": {
+    "answer": "plakati",
+    "clues": ["slzy", "smutny", "mladenec", "oči"],
+    "decoys": ["smějati se", "spati", "vrěščati"]
+  },
+  "a2-079": {
+    "answer": "čekati",
+    "clues": ["očered", "ostanovka", "trpělivy", "minuty"],
+    "decoys": ["spěšiti", "stojati", "sěděti"]
+  },
+  "a2-080": {
+    "answer": "učiti se",
+    "clues": ["škola", "novy", "studirati", "lekcija"],
+    "decoys": ["učiti", "čitati", "zabyti"]
+  },
+  "a2-081": {
+    "answer": "zabyti",
+    "clues": ["pomniti", "ključ", "ime", "pamet"],
+    "decoys": ["izgubiti", "učiti se", "pomešati"]
+  },
+  "a2-082": {
+    "answer": "pozajmiti",
+    "clues": ["dati v zajem", "biblioteka", "otdati", "kniga"],
+    "decoys": ["vrnuti", "najeti", "ukrasti"]
+  },
+  "a2-083": {
+    "answer": "slaviti",
+    "clues": ["roždenny den", "zabava", "torta", "čestitky"],
+    "decoys": ["pozvati", "peči", "tancevati"]
+  },
+  "a2-084": {
+    "answer": "voditi",
+    "clues": ["avtomobil", "prava", "doroga", "volan"],
+    "decoys": ["jehati", "parkovati", "popraviti"]
+  },
+  "a2-085": {
+    "answer": "letěti",
+    "clues": ["samolet", "krila", "nebo", "ptica"],
+    "decoys": ["skakati", "plyti", "putovati"]
+  },
+  "a2-086": {
+    "answer": "lězti",
+    "clues": ["gora", "verv", "drěvo", "gore"],
+    "decoys": ["hoditi po gorah", "padati", "skakati"]
+  },
+  "a2-087": {
+    "answer": "stroiti",
+    "clues": ["dom", "cigly", "kran", "stěna"],
+    "decoys": ["malovati", "popraviti", "projektovati"]
+  },
+  "a2-088": {
+    "answer": "popraviti",
+    "clues": ["slomjeny", "instrumenty", "mehanik", "naladiti"],
+    "decoys": ["slomiti", "zaměniti", "stroiti"]
+  },
+  "a2-089": {
+    "answer": "slušati",
+    "clues": ["muzika", "uši", "radio", "tiho"],
+    "decoys": ["čuti", "pěti", "tancevati"]
+  },
+  "a2-090": {
+    "answer": "posětiti",
+    "clues": ["baba i děd", "muzej", "gost", "bolnica"],
+    "decoys": ["pozvati", "ostati", "zazvoniti"]
+  },
+  "a2-091": {
+    "answer": "pisati",
+    "clues": ["pero", "pismo", "papir", "slova"],
+    "decoys": ["čitati", "risovati", "tipkati"]
+  },
+  "a2-092": {
+    "answer": "pakovati",
+    "clues": ["kufer", "odežda", "poězdka", "torba"],
+    "decoys": ["nositi", "oděvati se", "putovati"]
+  },
+  "a2-093": {
+    "answer": "poběditi",
+    "clues": ["nagrada", "igra", "prvy", "izgubiti"],
+    "decoys": ["končiti", "igrati", "zabiti gol"]
+  },
+  "a2-094": {
+    "answer": "rasti",
+    "clues": ["sěme", "rastlina", "vysoky", "voda"],
+    "decoys": ["sěti", "cvěsti", "lězti"]
+  },
+  "a2-095": {
+    "answer": "skryti",
+    "clues": ["iskati", "tajna", "pozadi", "najdti"],
+    "decoys": ["uběžati", "gledati", "hraniti"]
+  },
+  "a2-096": {
+    "answer": "zly",
+    "clues": ["kričati", "črveno lice", "bitka", "rasstrojeny"],
+    "decoys": ["smutny", "glasny", "posramljeny"]
+  },
+  "a2-097": {
+    "answer": "smutny",
+    "clues": ["slzy", "plakati", "sam", "zle novosti"],
+    "decoys": ["samotny", "ustaly", "ustrašeny"]
+  },
+  "a2-098": {
+    "answer": "ustrašeny",
+    "clues": ["temno", "pauk", "vrěščati", "trěsti se"],
+    "decoys": ["studeny", "udivjeny", "nervozny"]
+  },
+  "a2-099": {
+    "answer": "znuđeny",
+    "clues": ["ničto", "zěvati", "dolgy", "doždlivy den"],
+    "decoys": ["ustaly", "lěnivy", "mokry"]
+  },
+  "a2-100": {
+    "answer": "zanjaty",
+    "clues": ["rabota", "ne imati vrěmena", "mnogo děl", "dnevnik"],
+    "decoys": ["ustaly", "stresovany", "zakasnjeny"]
+  },
+  "a2-101": {
+    "answer": "samotny",
+    "clues": ["odin", "bez prijateljev", "tihy", "tesknuti"],
+    "decoys": ["znuđeny", "smutny", "stidlivy"]
+  },
+  "a2-102": {
+    "answer": "gordy",
+    "clues": ["poběditi", "medalja", "roditelji", "uspěh"],
+    "decoys": ["radostny", "slavny", "bogaty"]
+  },
+  "a2-103": {
+    "answer": "nervozny",
+    "clues": ["ekzamen", "intervju", "trěsti se", "srdce"],
+    "decoys": ["ustrašeny", "studeny", "gotovy"]
+  },
+  "a2-104": {
+    "answer": "dragy",
+    "clues": ["cěna", "bogaty", "pěnjeze", "luksus"],
+    "decoys": ["deševy", "cěnny", "krasny"]
+  },
+  "a2-105": {
+    "answer": "deševy",
+    "clues": ["nizka cěna", "rasprodaža", "vygodna kupja", "malo pěnjez"],
+    "decoys": ["besplatny", "bědny", "stary"]
+  },
+  "a2-106": {
+    "answer": "opasny",
+    "clues": ["nesrěča", "ogenj", "ostorožny", "upozorjenje"],
+    "decoys": ["vrěly", "divji", "nezakonny"]
+  },
+  "a2-107": {
+    "answer": "zdravy",
+    "clues": ["zelenina", "sport", "spanje", "lěkar"],
+    "decoys": ["sportivny", "silny", "bolny"]
+  },
+  "a2-108": {
+    "answer": "vkusny",
+    "clues": ["probovati", "hrana", "restoran", "mnjam"],
+    "decoys": ["sladky", "gladny", "dragy"]
+  },
+  "a2-109": {
+    "answer": "šumny",
+    "clues": ["glasny", "sosědi", "promet", "uši"],
+    "decoys": ["prěpolnjeny", "zanjaty", "zly"]
+  },
+  "a2-110": {
+    "answer": "tihy",
+    "clues": ["biblioteka", "šeptati", "tišina", "noč"],
+    "decoys": ["temny", "prazny", "spokojny"]
+  },
+  "a2-111": {
+    "answer": "grjazny",
+    "clues": ["blato", "myti", "prah", "čisty"],
+    "decoys": ["mokry", "prašny", "stary"]
+  },
+  "a2-112": {
+    "answer": "prazny",
+    "clues": ["ničto", "hladilnik", "stakan", "polny"],
+    "decoys": ["čisty", "gladny", "otvorjeny"]
+  },
+  "a2-113": {
+    "answer": "prěpolnjeny",
+    "clues": [
+      "ljudi",
+      "avtobus",
+      {
+        "word": "tolpa",
+        "en": "crowd"
+      },
+      "tlačiti"
+    ],
+    "why": "A crowded bus has a crowd of people who push.",
+    "decoys": [
+      {
+        "word": "zanjaty",
+        "en": "busy",
+        "why": "A busy bus has many people, but busy is about activity more than space."
+      },
+      {
+        "word": "šumny",
+        "en": "noisy",
+        "why": "A crowd of people on a bus is noisy, but noisy is about the sound."
+      },
+      {
+        "word": "popularny",
+        "en": "popular",
+        "why": "A popular place draws a crowd of people, but popular is about being liked."
+      }
+    ]
+  },
+  "a2-114": {
+    "answer": "slavny",
+    "clues": ["zvězda", "vsi", "izvěstny", "avtograf"],
+    "decoys": ["bogaty", "popularny", "važny"]
+  },
+  "a2-115": {
+    "answer": "silny",
+    "clues": ["muskuly", "těžky", "podnjati", "moč"],
+    "decoys": ["veliky", "tvrdy", "sportivny"]
+  },
+  "a2-116": {
+    "answer": "bystry",
+    "clues": ["skory", "gonka", "skorost", "avtomobil"],
+    "decoys": ["rany", "opasny", "novy"]
+  },
+  "a2-117": {
+    "answer": "toply",
+    "clues": ["sunce", "odějalo", "čaj", "ujutny"],
+    "decoys": ["vrěly", "mekky", "sladky"]
+  },
+  "a2-118": {
+    "answer": "mokry",
+    "clues": ["dožd", "voda", "ručnik", "suhy"],
+    "decoys": ["studeny", "čisty", "grjazny"]
+  },
+  "a2-119": {
+    "answer": "temny",
+    "clues": ["noč", "črny", "světlo", "těnj"],
+    "decoys": ["sivy", "tihy", "studeny"]
+  },
+  "a2-120": {
+    "answer": "srěćny",
+    "clues": [
+      {
+        "word": "podkova",
+        "en": "horseshoe"
+      },
+      "poběditi",
+      "šansa",
+      "loterija"
+    ],
+    "why": "Lucky people win the lottery by chance, and a horseshoe is said to bring luck.",
+    "decoys": [
+      {
+        "word": "bogaty",
+        "en": "rich",
+        "why": "Winning the lottery makes you rich, but rich is about money, not chance."
+      },
+      {
+        "word": "radostny",
+        "en": "happy",
+        "why": "You are happy when you win, but happy is a feeling, not luck."
+      },
+      {
+        "word": "umny",
+        "en": "clever",
+        "why": "Clever people win by thinking, not by chance or a horseshoe."
+      }
+    ]
+  },
+  "a2-121": {
+    "answer": "kralj",
+    "clues": [
+      "korona",
+      "palac",
+      {
+        "word": "princesa",
+        "en": "princess"
+      },
+      "tron"
+    ],
+    "why": "A king wears a crown, sits on a throne in his palace, and his daughter is a princess.",
+    "decoys": [
+      {
+        "word": "princ",
+        "en": "prince",
+        "why": "A prince lives in a palace with the princess, but he has no throne or crown yet."
+      },
+      {
+        "word": "prezident",
+        "en": "president",
+        "why": "A president runs a country and may live in a palace, but has no crown or throne."
+      },
+      {
+        "word": "šahy",
+        "en": "chess",
+        "why": "Chess has a king with a crown, but no palace, princess or real throne."
+      }
+    ]
+  },
+  "a2-122": {
+    "answer": "podarok",
+    "clues": ["zavinuti", "lenta", "iznenadjenje", "dati"],
+    "decoys": ["zabava", "pismo", "cvěty"]
+  },
+  "a2-123": {
+    "answer": "svadba",
+    "clues": ["nevěsta", "prsten", "ženaty", "gosti"],
+    "decoys": ["zaručenje", "roždenny den", "medeny měsec"]
+  },
+  "a2-124": {
+    "answer": "garaža",
+    "clues": ["avtomobil", "dveri", "instrumenty", "dom"],
+    "decoys": ["parkovišče", "saraj", "masterska"]
+  },
+  "a2-125": {
+    "answer": "pismo",
+    "clues": ["konvert", "marka", "poštar", "pisati"],
+    "decoys": ["otkrytka", "e-mail", "paket"]
+  },
+  "a2-126": {
+    "answer": "kufer",
+    "clues": ["putovanje", "kolesa", "pakovati", "odežda"],
+    "decoys": ["rukzak", "škaf", "vozik"]
+  },
+  "a2-127": {
+    "answer": "bilet",
+    "clues": ["vlak", "kino", "kupiti", "sedišče"],
+    "decoys": ["ček", "pasport", "rezervacija"]
+  },
+  "a2-128": {
+    "answer": "fotografija",
+    "clues": ["kamera", "usměh", "album", "obraz"],
+    "decoys": ["kartina", "zrcalo", "video"]
+  },
+  "a2-129": {
+    "answer": "pěvec",
+    "clues": ["glas", "mikrofon", "pesnja", "scena"],
+    "decoys": ["aktor", "gitarist", "radio"]
+  },
+  "a2-130": {
+    "answer": "igra",
+    "clues": [
+      {
+        "word": "zabava",
+        "en": "fun"
+      },
+      "pravila",
+      "poběditi",
+      {
+        "word": "učastniki",
+        "en": "participants"
+      }
+    ],
+    "why": "A game has participants and rules, it is fun, and somebody wins.",
+    "decoys": [
+      {
+        "word": "sport",
+        "en": "sport",
+        "why": "A sport has participants, rules and winners, but it is physical; a game is wider."
+      },
+      {
+        "word": "igračka",
+        "en": "toy",
+        "why": "A toy is fun, but it has no rules and nobody wins."
+      },
+      {
+        "word": "sorevnovanje",
+        "en": "competition",
+        "why": "A competition has participants, rules and winners, but it can be singing or cooking, not a game you play for fun."
+      }
+    ]
+  },
+  "a2-131": {
+    "answer": "sendvič",
+    "clues": ["hlěb", "šunka", "oběd", "kus"],
+    "decoys": ["tost", "salat", "burger"]
+  },
+  "a2-132": {
+    "answer": "salat",
+    "clues": ["latuk", "pomidor", "miska", "zdravy"],
+    "decoys": ["juha", "zelenina", "ovoće"]
+  },
+  "a2-133": {
+    "answer": "igračka",
+    "clues": ["dete", "igrati", "kukla", "magazin"],
+    "decoys": ["igra", "ljubimec", "podarok"]
+  },
+  "a2-134": {
+    "answer": "ljubimec",
+    "clues": ["mačka", "pes", "kormiti", "dom"],
+    "decoys": ["fermsko životno", "igračka", "veterinar"]
+  },
+  "a2-135": {
+    "answer": "pečera",
+    "clues": ["temny", "skala", "netopyr", "vnutri"],
+    "decoys": ["tunel", "noč", "rudnik"]
+  },
+  "a2-136": {
+    "answer": "vodopad",
+    "clues": ["utes", "glasny", "rěka", "kamenje"],
+    "decoys": ["kanjon", "gora", "plotina"]
+  },
+  "a2-137": {
+    "answer": "majak",
+    "clues": ["more", "noč", "věža", "korabli"],
+    "decoys": ["pristanišče", "luna", "zamok"]
+  },
+  "a2-138": {
+    "answer": "dětsky sad",
+    "clues": ["děti", "igrati", "maly", "učiteljka"],
+    "decoys": ["igrališče", "škola", "semja"]
+  },
+  "a2-139": {
+    "answer": "vikend",
+    "clues": ["subota", "nedělja", "svobodny", "spati"],
+    "decoys": ["odpust", "noč", "zabava"]
+  },
+  "a2-140": {
+    "answer": "gost",
+    "clues": ["posětiti", "pozvati", "hotel", "dobrodošli"],
+    "decoys": ["turist", "domačin", "prijatelj"]
+  },
+  "a2-141": {
+    "answer": "šlem",
+    "clues": ["glava", "velosiped", "bezopasny", "tvrdy"],
+    "decoys": ["šapka", "pojas bezopasnosti", "zvonok"]
+  },
+  "a2-142": {
+    "answer": "more",
+    "clues": ["vlny", "sol", "modry", "korabl"],
+    "decoys": ["jezero", "nebo", "rěka"]
+  },
+  "a2-143": {
+    "answer": "ogenj",
+    "clues": ["dym", "vrěly", "drova", "plamen"],
+    "decoys": ["sunce", "svěča", "komin"]
+  },
+  "a2-144": {
+    "answer": "vetr",
+    "clues": ["duti", "zmej", "burja", "listje"],
+    "decoys": ["dožd", "vozduh", "ventilator"]
+  },
+  "a2-145": {
+    "answer": "zvězda",
+    "clues": ["nebo", "noč", "blistati", "maly"],
+    "decoys": ["luna", "samolet", "svěča"]
+  },
+  "a2-146": {
+    "answer": "led",
+    "clues": ["studeny", "zamrznuty", "slizky", "klizati se"],
+    "decoys": ["sněg", "staklo", "pod"]
+  },
+  "a2-147": {
+    "answer": "igrališče",
+    "clues": ["kačeli", "tobogan", "děti", "park"],
+    "decoys": ["sad", "škola", "lunapark"]
+  },
+  "a2-148": {
+    "answer": "supermarket",
+    "clues": ["vozik", "polky", "hrana", "kasa"],
+    "decoys": ["rynok", "sklad", "kuhnja"]
+  },
+  "a2-149": {
+    "answer": "turist",
+    "clues": ["fotoaparat", "mapa", "razgledanje", "inostranny"],
+    "decoys": ["vodič", "putnik", "fotograf"]
+  },
+  "a2-150": {
+    "answer": "hotel",
+    "clues": ["soba", "recepcija", "ključ", "noč"],
+    "decoys": ["hostel", "dom", "bolnica"]
+  },
+  "b1-001": {
+    "answer": "intervju",
+    "clues": ["rabota", "pytanja", "nervozny", "životopis"],
+    "decoys": ["ekzamen", "prijava", "razgovor"]
+  },
+  "b1-002": {
+    "answer": "plaća",
+    "clues": ["měsečny", "rabota", "bankovsky račun", "povyšenje"],
+    "decoys": ["džepne pěnjeze", "najem", "napojnica"]
+  },
+  "b1-003": {
+    "answer": "izbory",
+    "clues": ["glasovati", "kandidati", "parlament", "kampanija"],
+    "decoys": ["referendum", "konkurs", "reklama"]
+  },
+  "b1-004": {
+    "answer": "zagrjaznjenje",
+    "clues": ["dym", "grjazny", "fabriky", "vozduh"],
+    "decoys": ["magla", "promet", "industrija"]
+  },
+  "b1-005": {
+    "answer": "klimat",
+    "clues": ["pogoda", "potepljenje", "temperatura", "izměna"],
+    "decoys": ["godišnje vrěme", "termometr", "prognoza"]
+  },
+  "b1-006": {
+    "answer": "recikliranje",
+    "clues": ["butelky", "papir", "kontejnery", "okolina"],
+    "decoys": ["smetje", "priroda", "čiščenje"]
+  },
+  "b1-007": {
+    "answer": "energija",
+    "clues": ["elektrika", "sunce", "vetr", "moč"],
+    "decoys": ["pogoda", "baterija", "světlo"]
+  },
+  "b1-008": {
+    "answer": "zemjetrěsenje",
+    "clues": [
+      {
+        "word": "kolebati se",
+        "en": "to sway, to rock"
+      },
+      {
+        "word": "pod",
+        "en": "floor"
+      },
+      "zdanja",
+      "škoda"
+    ],
+    "why": "In an earthquake the floor under your feet moves, buildings sway and fall, and there is great damage.",
+    "decoys": [
+      {
+        "word": "burja",
+        "en": "storm",
+        "why": "A storm damages buildings and can make them sway, but the floor under your feet doesn't move."
+      },
+      {
+        "word": "eksplozija",
+        "en": "explosion",
+        "why": "An explosion shakes the floor and damages buildings, but it isn't the ground itself moving."
+      },
+      {
+        "word": "vulkan",
+        "en": "volcano",
+        "why": "A volcano can make the floor shake, but it is a mountain, not the shaking."
+      }
+    ]
+  },
+  "b1-009": {
+    "answer": "vulkan",
+    "clues": ["lava", "gora", "izbuhnuti", "pepel"],
+    "decoys": ["ogenj", "gorsky hrebet", "gejzer"]
+  },
+  "b1-010": {
+    "answer": "povodenj",
+    "clues": ["voda", "rěka", "dožd", "domy"],
+    "decoys": ["burja", "vodopad", "protečka"]
+  },
+  "b1-011": {
+    "answer": "suša",
+    "clues": ["suhy", "bez dožda", "usěvy", "lěto"],
+    "decoys": ["pustynja", "žara", "žetva"]
+  },
+  "b1-012": {
+    "answer": "planeta",
+    "clues": ["Zemja", "kosmos", "orbita", "Mars"],
+    "decoys": ["luna", "zvězda", "satelit"]
+  },
+  "b1-013": {
+    "answer": "eksperiment",
+    "clues": ["naučnik", "laboratorija", "test", "rezultat"],
+    "decoys": ["ekzamen", "izobrětenje", "izslědovanje"]
+  },
+  "b1-014": {
+    "answer": "izobrětenje",
+    "clues": ["žarovka", "novy", "ideja", "patent"],
+    "decoys": ["otkrytje", "dizajn", "moda"]
+  },
+  "b1-015": {
+    "answer": "tehnologija",
+    "clues": ["kompjutery", "moderny", "cifrovy", "razvoj"],
+    "decoys": ["nauka", "internet", "elektrika"]
+  },
+  "b1-016": {
+    "answer": "operacija",
+    "clues": ["hirurg", "bolnica", "narkoza", "šram"],
+    "decoys": ["povrěda", "lěčenje", "pregled"]
+  },
+  "b1-017": {
+    "answer": "dieta",
+    "clues": ["shudnuti", "zdravy", "kalorije", "hrana"],
+    "decoys": ["sport", "meni", "recept"]
+  },
+  "b1-018": {
+    "answer": "stres",
+    "clues": ["pritisk", "rabota", "bespokojiti se", "ustaly"],
+    "decoys": ["izčrpanost", "krajny srok", "strah"]
+  },
+  "b1-019": {
+    "answer": "alergija",
+    "clues": ["kihati", "orěhy", "pylok", "reakcija"],
+    "decoys": ["prostuda", "vesna", "otrova"]
+  },
+  "b1-020": {
+    "answer": "povrěda",
+    "clues": ["nesrěča", "boliti", "bandaž", "sport"],
+    "decoys": ["bolězn", "bol", "prva pomoč"]
+  },
+  "b1-021": {
+    "answer": "dokumentalny film",
+    "clues": [
+      {
+        "word": "snimati",
+        "en": "to film, to shoot"
+      },
+      "fakty",
+      "priroda",
+      "televizija"
+    ],
+    "why": "A documentary is filmed to show real facts, often about nature, and runs on television.",
+    "decoys": [
+      {
+        "word": "novosti",
+        "en": "news",
+        "why": "The news on television is full of facts, but it is short, not a long film about nature."
+      },
+      {
+        "word": "multfilm",
+        "en": "cartoon",
+        "why": "A cartoon is on television, but it is drawn, not filmed, and it is not about real facts."
+      },
+      {
+        "word": "učebnik",
+        "en": "textbook",
+        "why": "A textbook is full of facts about nature, but it is a book, not filmed or on television."
+      }
+    ]
+  },
+  "b1-022": {
+    "answer": "reklama",
+    "clues": ["produkt", "prodati", "plakat", "televizija"],
+    "decoys": ["vitrina", "objavlenje", "brend"]
+  },
+  "b1-023": {
+    "answer": "roman",
+    "clues": ["avtor", "glavy", "povest", "personaži"],
+    "decoys": ["stihotvorenje", "film", "dnevnik"]
+  },
+  "b1-024": {
+    "answer": "avtor",
+    "clues": ["kniga", "pisati", "izdatelj", "čitatelji"],
+    "decoys": ["žurnalist", "knigarnja", "redaktor"]
+  },
+  "b1-025": {
+    "answer": "žurnalist",
+    "clues": ["novina", "intervju", "članok", "reportaž"],
+    "decoys": ["avtor", "fotograf", "politik"]
+  },
+  "b1-026": {
+    "answer": "publika",
+    "clues": ["teatr", "pleskati", "gledati", "sedišča"],
+    "decoys": ["aktor", "tolpa", "aplauz"]
+  },
+  "b1-027": {
+    "answer": "znamenitost",
+    "clues": ["slavny", "fani", "paparaci", "črveny kover"],
+    "decoys": [
+      {
+        "word": "model",
+        "en": "model",
+        "why": "A model is photographed by paparazzi and walks on a red carpet, but not every model is famous or has fans."
+      },
+      "fotograf",
+      "politik"
+    ]
+  },
+  "b1-028": {
+    "answer": "festival",
+    "clues": ["muzika", "šatory", "lěto", "tolpy"],
+    "decoys": ["koncert", "kemping", "karneval"]
+  },
+  "b1-029": {
+    "answer": "vystava",
+    "clues": ["galerija", "kartiny", "otvorjenje", "posětitelji"],
+    "decoys": ["muzej", "aukcija", "atelje"]
+  },
+  "b1-030": {
+    "answer": "orkestr",
+    "clues": ["violina", "dirigent", "koncert", "muzikanti"],
+    "decoys": ["grupa", "hor", "opera"]
+  },
+  "b1-031": {
+    "answer": "komedija",
+    "clues": ["smešny", "smějati se", "šaly", "scena"],
+    "decoys": ["tragedija", "cirk", "zabava"]
+  },
+  "b1-032": {
+    "answer": "prijateljstvo",
+    "clues": ["dověrje", "věrny", "děliti se", "lěta"],
+    "decoys": ["brak", "komanda", "partnerstvo"]
+  },
+  "b1-033": {
+    "answer": "revnost",
+    "clues": ["zavist", "partner", "zly", "někto drugy"],
+    "decoys": ["ljubov", "gněv", "konkurencija"]
+  },
+  "b1-034": {
+    "answer": "ambicija",
+    "clues": ["cělj", "karjera", "uspěh", "mečta"],
+    "decoys": ["nadežda", "plan", "talent"]
+  },
+  "b1-035": {
+    "answer": "uspěh",
+    "clues": ["poběditi", "dostignuti", "cělj", "gordy"],
+    "decoys": ["srěća", "poběda", "usilje"]
+  },
+  "b1-036": {
+    "answer": "neuspěh",
+    "clues": ["odustati", "greška", "izgubiti", "probovati opet"],
+    "decoys": ["razočarovanje", "poraz", "vežbanje"]
+  },
+  "b1-037": {
+    "answer": "hrabrost",
+    "clues": ["směly", "strah", "heroj", "riziko"],
+    "decoys": ["opasnost", "sila", "avantura"]
+  },
+  "b1-038": {
+    "answer": "čestnost",
+    "clues": ["pravda", "lož", "dověrje", "otvorjeny"],
+    "decoys": ["věrnost", "tajna", "obećanje"]
+  },
+  "b1-039": {
+    "answer": "trpělivost",
+    "clues": ["čekati", "spokojny", "pomaly", "nervozny"],
+    "decoys": ["čekalnja", "nuda", "zakasnjenje"]
+  },
+  "b1-040": {
+    "answer": "sožalěnje",
+    "clues": ["izvini", "greška", "prošlost", "želati"],
+    "decoys": ["izvinjenje", "spomin", "vina"]
+  },
+  "b1-041": {
+    "answer": "navyk",
+    "clues": ["každy den", "rutina", "kurenje", "prěkinuti"],
+    "decoys": ["hobi", "zavisnost", "pravilo"]
+  },
+  "b1-042": {
+    "answer": "rěšenje",
+    "clues": ["vybrati", "možnosti", "rěšati", "važny"],
+    "decoys": ["izbor", "mněnje", "plan"]
+  },
+  "b1-043": {
+    "answer": "mněnje",
+    "clues": ["dumati", "soglašati se", "ne soglašati se", "pogled"],
+    "decoys": ["fakt", "argument", "glas"]
+  },
+  "b1-044": {
+    "answer": "svada",
+    "clues": ["draka", "kričati", "ne soglašati se", "zly"],
+    "decoys": ["diskusija", "vojna", "debata"]
+  },
+  "b1-045": {
+    "answer": "izvinjenje",
+    "clues": ["žal mi je", "prostiti", "greška", "nepravilny"],
+    "decoys": ["opravdanje", "sožalěnje", "kazn"]
+  },
+  "b1-046": {
+    "answer": "obećanje",
+    "clues": ["deržati", "narušiti", "slovo", "budučnost"],
+    "decoys": ["plan", "kontrakt", "želanje"]
+  },
+  "b1-047": {
+    "answer": "sovět",
+    "clues": ["podskazky", "predložiti", "pomoč", "trěba"],
+    "decoys": ["prikaz", "recept", "pravilo"]
+  },
+  "b1-048": {
+    "answer": "spletnje",
+    "clues": ["sluhy", "govoriti", "sosědi", "tajny"],
+    "decoys": ["novosti", "razgovor", "lož"]
+  },
+  "b1-049": {
+    "answer": "razvod",
+    "clues": ["brak", "konec", "advokat", "razojti se"],
+    "decoys": ["razryv", "svadba", "svada"]
+  },
+  "b1-050": {
+    "answer": "uvaženje",
+    "clues": ["učtivy", "starši", "cěniti", "obdivovati"],
+    "decoys": ["strah", "ljubov", "maniry"]
+  },
+  "b1-051": {
+    "answer": "stepen",
+    "clues": ["universitet", "zakončiti", "student", "lěta"],
+    "decoys": ["certifikat", "diplom", "ekzamen"]
+  },
+  "b1-052": {
+    "answer": "stipendija",
+    "clues": ["pěnjeze", "studirati", "universitet", "talentovany"],
+    "decoys": ["plaća", "kredit", "nagrada"]
+  },
+  "b1-053": {
+    "answer": "prijaviti se",
+    "clues": ["rabota", "formular", "životopis", "universitet"],
+    "decoys": ["registrovati se", "zaposliti", "podpisati"]
+  },
+  "b1-054": {
+    "answer": "zaposliti",
+    "clues": ["rabotodatelj", "personal", "intervju", "kontrakt"],
+    "decoys": ["uvoljniti", "najeti", "povysiti"]
+  },
+  "b1-055": {
+    "answer": "zarabotati",
+    "clues": [
+      "plaća",
+      {
+        "word": "zanjatje",
+        "en": "job, occupation"
+      },
+      "pěnjeze",
+      "čas"
+    ],
+    "why": "You earn money from your job: a salary each month or money for each hour.",
+    "decoys": [
+      {
+        "word": "tratiti",
+        "en": "to spend",
+        "why": "You spend money and your salary, the opposite of earning it."
+      },
+      {
+        "word": "vyigrati",
+        "en": "to win",
+        "why": "You can win money, but not from your job, hour after hour."
+      },
+      {
+        "word": "ušteđiti",
+        "en": "to save",
+        "why": "You save money from your salary, but you already earned it at your job."
+      }
+    ]
+  },
+  "b1-056": {
+    "answer": "ušteđiti",
+    "clues": ["pěnjeze", "banka", "budučnost", "tratiti menje"],
+    "decoys": ["zarabotati", "investirati", "pozajmiti"]
+  },
+  "b1-057": {
+    "answer": "investirati",
+    "clues": ["akcije", "riziko", "profit", "pěnjeze"],
+    "decoys": ["ušteđiti", "igrati na pěnjeze", "dati v zajem"]
+  },
+  "b1-058": {
+    "answer": "glasovati",
+    "clues": ["izbory", "bjuletenj", "kandidat", "vybrati"],
+    "decoys": ["izbrati", "rěšiti", "agitovati"]
+  },
+  "b1-059": {
+    "answer": "protestovati",
+    "clues": ["ulica", "plakaty", "vlada", "proti"],
+    "decoys": ["maršovati", "žalovati se", "štrajkovati"]
+  },
+  "b1-060": {
+    "answer": "žalovati se",
+    "clues": ["problem", "menedžer", "nedovoljny", "obsluga"],
+    "decoys": ["izviniti se", "sporiti", "doložiti"]
+  },
+  "b1-061": {
+    "answer": "izviniti se",
+    "clues": ["žal mi je", "greška", "prostiti", "gruby"],
+    "decoys": ["sožalěti", "priznati", "blagodariti"]
+  },
+  "b1-062": {
+    "answer": "uběditi",
+    "clues": ["prěkonati", "argumenty", "rozmysliti se", "mněnje"],
+    "decoys": ["sporiti", "prinuditi", "objasniti"]
+  },
+  "b1-063": {
+    "answer": "pregovarjati",
+    "clues": ["cěna", "dogovor", "soglašati se", "obsuđati"],
+    "decoys": ["prodati", "sporiti", "kupiti"]
+  },
+  "b1-064": {
+    "answer": "prěporučiti",
+    "clues": ["predložiti", "restoran", "dobry", "prijatelj"],
+    "decoys": ["reklamirati", "naručiti", "ocěniti"]
+  },
+  "b1-065": {
+    "answer": "predskazati",
+    "clues": ["budučnost", "pogoda", "ugadati", "prognoza"],
+    "decoys": ["planovati", "pomniti", "měriti"]
+  },
+  "b1-066": {
+    "answer": "reciklirati",
+    "clues": ["plastika", "kontejner", "staklo", "znovu"],
+    "decoys": ["vybrositi", "popraviti", "zbirati"]
+  },
+  "b1-067": {
+    "answer": "zagrjazniti",
+    "clues": ["vozduh", "rěka", "fabrika", "grjazny"],
+    "decoys": ["čistiti", "stroiti", "zatopiti"]
+  },
+  "b1-068": {
+    "answer": "prěprěčiti",
+    "clues": ["zaustaviti", "ranše", "nesrěča", "izběgati"],
+    "decoys": ["pričiniti", "otměniti", "uběžati"]
+  },
+  "b1-069": {
+    "answer": "ohraniti",
+    "clues": ["bezopasny", "opasnost", "stražiti", "ščit"],
+    "decoys": ["spasiti", "skryti", "napasti"]
+  },
+  "b1-070": {
+    "answer": "spasiti",
+    "clues": ["izbaviti", "požar", "opasnost", "helikopter"],
+    "decoys": ["ohraniti", "uběžati", "boriti se"]
+  },
+  "b1-071": {
+    "answer": "prěžiti",
+    "clues": ["živy", "nesrěča", "katastrofa", "ostati"],
+    "decoys": ["umrěti", "uběžati", "ozdraviti"]
+  },
+  "b1-072": {
+    "answer": "poraniti",
+    "clues": ["boliti", "nesrěča", "krvaviti", "slomjena noga"],
+    "decoys": ["upasti", "ubiti", "izlěčiti"]
+  },
+  "b1-073": {
+    "answer": "ozdraviti",
+    "clues": ["bolězn", "lučše", "odpočinok", "pomalo"],
+    "decoys": ["izlěčiti", "spati", "ulučšiti"]
+  },
+  "b1-074": {
+    "answer": "izslědovati",
+    "clues": ["policija", "zločin", "detektiv", "dokazy"],
+    "decoys": ["arestovati", "doložiti", "suditi"]
+  },
+  "b1-075": {
+    "answer": "arestovati",
+    "clues": ["policija", "naručniki", "prestupnik", "tjurma"],
+    "decoys": ["uloviti", "kazniti", "osvoboditi"]
+  },
+  "b1-076": {
+    "answer": "kazniti",
+    "clues": ["zločin", "tjurma", "globa", "zlo"],
+    "decoys": ["prostiti", "arestovati", "obviniti"]
+  },
+  "b1-077": {
+    "answer": "prostiti",
+    "clues": ["žal mi je", "greška", "zly", "izvinjenje"],
+    "decoys": ["izviniti se", "zabyti", "ignorirati"]
+  },
+  "b1-078": {
+    "answer": "izdati",
+    "clues": ["dověrje", "tajna", "prijatelj", "vrag"],
+    "decoys": ["lagati", "špijonirati", "ostaviti"]
+  },
+  "b1-079": {
+    "answer": "otricati",
+    "clues": ["ne", "ne ja", "obvinjati", "pravda"],
+    "decoys": ["priznati", "odkazati", "lagati"]
+  },
+  "b1-080": {
+    "answer": "priznati",
+    "clues": ["ispovědati se", "krivy", "pravda", "greška"],
+    "decoys": ["otricati", "objasniti", "izviniti se"]
+  },
+  "b1-081": {
+    "answer": "dostignuti",
+    "clues": ["cělj", "uspěh", "trud", "mečta"],
+    "decoys": ["probovati", "nadějati se", "poběditi"]
+  },
+  "b1-082": {
+    "answer": "ulučšiti",
+    "clues": ["lučše", "vežbati", "progres", "uměnja"],
+    "decoys": ["učiti se", "popraviti", "izměniti"]
+  },
+  "b1-083": {
+    "answer": "sorevnovati se",
+    "clues": ["gonka", "protivniki", "poběditi", "proti"],
+    "decoys": ["boriti se", "igrati", "trenirovati"]
+  },
+  "b1-084": {
+    "answer": "prěrvati",
+    "clues": ["govoriti", "zaustaviti", "gruby", "prědloženje"],
+    "decoys": ["kričati", "končiti", "šeptati"]
+  },
+  "b1-085": {
+    "answer": "vagati se",
+    "clues": ["čekati", "nesigurny", "rěšiti", "moment"],
+    "decoys": ["zastaviti se", "bespokojiti se", "odkazati"]
+  },
+  "b1-086": {
+    "answer": "volontirati",
+    "clues": ["besplatno", "pomagati", "dobročinnost", "bez plaćy"],
+    "decoys": ["darovati", "rabotati", "čuvati děti"]
+  },
+  "b1-087": {
+    "answer": "prěvoditi",
+    "clues": ["jezyk", "slova", "slovnik", "inostranny"],
+    "decoys": ["učiti se", "objasniti", "čitati"]
+  },
+  "b1-088": {
+    "answer": "nezaposlenost",
+    "clues": ["bez raboty", "socialna pomoč", "rabota", "ekonomija"],
+    "decoys": ["odhod na penziju", "odpust", "bědnost"]
+  },
+  "b1-089": {
+    "answer": "kontrakt",
+    "clues": ["podpisati", "dogovor", "rabotodatelj", "papir"],
+    "decoys": ["obećanje", "ček", "pismo"]
+  },
+  "b1-090": {
+    "answer": "karjera",
+    "clues": ["rabota", "povyšenje", "lěta", "profesija"],
+    "decoys": ["opyt", "hobi", "obrazovanje"]
+  },
+  "b1-091": {
+    "answer": "kolega",
+    "clues": ["rabota", "kancelarija", "komanda", "vměstě"],
+    "decoys": ["prijatelj", "šef", "klient"]
+  },
+  "b1-092": {
+    "answer": "firma",
+    "clues": ["rabotniki", "biznes", "šef", "kancelarija"],
+    "decoys": ["fabrika", "magazin", "komanda"]
+  },
+  "b1-093": {
+    "answer": "fabrika",
+    "clues": ["rabotniki", "mašiny", "produkty", "proizvodstvo"],
+    "decoys": ["masterska", "kancelarija", "ferma"]
+  },
+  "b1-094": {
+    "answer": "kupec",
+    "clues": ["magazin", "kupiti", "platiti", "obsluga"],
+    "decoys": ["prodavec", "gost", "klient"]
+  },
+  "b1-095": {
+    "answer": "profit",
+    "clues": ["biznes", "pěnjeze", "zarabotati", "ubytok"],
+    "decoys": ["plaća", "cěna", "dohod"]
+  },
+  "b1-096": {
+    "answer": "danj",
+    "clues": ["vlada", "platiti", "dohod", "procent"],
+    "decoys": ["najem", "globa", "oplata"]
+  },
+  "b1-097": {
+    "answer": "budžet",
+    "clues": ["plan", "rashody", "pěnjeze", "měsec"],
+    "decoys": ["plaća", "račun", "konto"]
+  },
+  "b1-098": {
+    "answer": "dolg",
+    "clues": ["dolžny", "kredit", "vrnuti", "banka"],
+    "decoys": ["kreditna karta", "ušteđenje", "ipoteka"]
+  },
+  "b1-099": {
+    "answer": "najem",
+    "clues": ["stan", "vlastnik", "měsec", "platiti"],
+    "decoys": ["plaća", "ipoteka", "depozit"]
+  },
+  "b1-100": {
+    "answer": "osiguranje",
+    "clues": ["nesrěča", "škoda", "platiti", "zaščititi"],
+    "decoys": ["garancija", "bezopasnost", "penzija"]
+  },
+  "b1-101": {
+    "answer": "odhod na penziju",
+    "clues": [
+      "stary",
+      {
+        "word": "vnuki",
+        "en": "grandchildren"
+      },
+      "prestati rabotati",
+      "svobodno vrěme"
+    ],
+    "why": "Retirement is when you are old and stop working; you have free time for your grandchildren.",
+    "decoys": [
+      {
+        "word": "odpust",
+        "en": "holiday",
+        "why": "A holiday gives free time, maybe with grandchildren, but you don't stop working for good."
+      },
+      {
+        "word": "nezaposlenost",
+        "en": "unemployment",
+        "why": "Unemployment means you stop working, but not because you are old."
+      },
+      {
+        "word": "starost",
+        "en": "old age",
+        "why": "Old age is a time with grandchildren and free time, but it is a time of life, not stopping work."
+      }
+    ]
+  },
+  "b1-102": {
+    "answer": "štrajk",
+    "clues": ["rabotniki", "sindikat", "zaustaviti rabotu", "trěbovanje"],
+    "decoys": ["protest", "odpust", "sobranje"]
+  },
+  "b1-103": {
+    "answer": "ambiciozny",
+    "clues": ["karjera", "cěli", "uspěh", "trudoljubivy"],
+    "decoys": ["zanjaty", "uspěšny", "lakomy"]
+  },
+  "b1-104": {
+    "answer": "čestny",
+    "clues": ["pravda", "lož", "dověrje", "otvorjeny"],
+    "decoys": ["věrny", "učtivy", "směly"]
+  },
+  "b1-105": {
+    "answer": "revnivy",
+    "clues": ["zavist", "partner", "někto drugy", "zly"],
+    "decoys": ["ogorčeny", "podozrivy", "posesivny"]
+  },
+  "b1-106": {
+    "answer": "ščedry",
+    "clues": ["dati", "děliti se", "podarok", "dobry"],
+    "decoys": ["uslužny", "bogaty", "prijateljsky"]
+  },
+  "b1-107": {
+    "answer": "sebičny",
+    "clues": ["samo ja", "děliti se", "drugi", "lakomy"],
+    "decoys": ["skupy", "samotny", "gordy"]
+  },
+  "b1-108": {
+    "answer": "trpělivy",
+    "clues": ["čekati", "spokojny", "pomalo", "učitelj"],
+    "decoys": ["rasslabjeny", "medlenny", "dobry"]
+  },
+  "b1-109": {
+    "answer": "učtivy",
+    "clues": ["prošu", "hvala", "maniry", "uvaženje"],
+    "decoys": ["prijateljsky", "formalny", "blagodarny"]
+  },
+  "b1-110": {
+    "answer": "gruby",
+    "clues": ["neučtivy", "kričati", "prěrvati", "maniry"],
+    "decoys": ["glasny", "zly", "čestny"]
+  },
+  "b1-111": {
+    "answer": "směly",
+    "clues": ["hrabrost", "heroj", "strah", "opasnost"],
+    "decoys": ["silny", "šaleny", "opasny"]
+  },
+  "b1-112": {
+    "answer": "stidlivy",
+    "clues": ["tihy", "črveněti", "neznakomci", "nervozny"],
+    "decoys": ["mlčalivy", "smučeny", "samotny"]
+  },
+  "b1-113": {
+    "answer": "ljubopytny",
+    "clues": ["pytanja", "zašto", "otkryti", "zainteresovany"],
+    "decoys": ["dopytlivy", "umny", "čudny"]
+  },
+  "b1-114": {
+    "answer": "uvěreny",
+    "clues": ["věriti", "sebe", "sigurny", "rěč"],
+    "decoys": ["gordy", "arogantny", "směly"]
+  },
+  "b1-115": {
+    "answer": "nezavisny",
+    "clues": ["sam", "svoj", "svobodny", "rěšati"],
+    "decoys": ["samotny", "neženaty", "sebičny"]
+  },
+  "b1-116": {
+    "answer": "nadežny",
+    "clues": ["dověrje", "vsegda", "vovrěme", "obećanje"],
+    "decoys": ["punktualny", "čestny", "věrny"]
+  },
+  "b1-117": {
+    "answer": "odgovorny",
+    "clues": ["dolžnost", "ostorožny", "greški", "dorosly"],
+    "decoys": ["zrěly", "krivy", "serjozny"]
+  },
+  "b1-118": {
+    "answer": "krivy",
+    "clues": ["zločin", "sud", "zlo", "tjurma"],
+    "decoys": ["nevinny", "posramljeny", "arestovany"]
+  },
+  "b1-119": {
+    "answer": "nevinny",
+    "clues": ["zločin", "sudija", "dete", "ničto zlogo"],
+    "decoys": ["krivy", "naivny", "svobodny"]
+  },
+  "b1-120": {
+    "answer": "spravedlivy",
+    "clues": ["ravny", "pravila", "arbiter", "pravosudje"],
+    "decoys": ["čestny", "zakonny", "strogy"]
+  },
+  "b1-121": {
+    "answer": "nelegalny",
+    "clues": ["zakon", "policija", "zakazany", "zločin"],
+    "decoys": ["opasny", "nepravilny", "tajny"]
+  },
+  "b1-122": {
+    "answer": "neodložny",
+    "clues": ["sejčas", "nemedlenno", "hitny slučaj", "važny"],
+    "decoys": ["serjozny", "bystry", "opasny"]
+  },
+  "b1-123": {
+    "answer": "starodavny",
+    "clues": ["istorija", "tisuće lět", "ruiny", "Egipet"],
+    "decoys": ["stary", "istoričny", "slomjeny"]
+  },
+  "b1-124": {
+    "answer": "moderny",
+    "clues": ["novy", "tehnologija", "dnes", "dizajn"],
+    "decoys": ["cifrovy", "dragy", "modny"]
+  },
+  "b1-125": {
+    "answer": "privatny",
+    "clues": ["ličny", "tajny", "ne vhoditi", "svoj"],
+    "decoys": ["skryty", "samotny", "zatvorjeny"]
+  },
+  "b1-126": {
+    "answer": "profesionalny",
+    "clues": ["ekspert", "rabota", "kvaliteta", "plačeny"],
+    "decoys": ["kvalificirany", "serjozny", "dragy"]
+  },
+  "b1-127": {
+    "answer": "vrěmenny",
+    "clues": ["nedolgo", "nepostojanny", "na sejčas", "kontrakt"],
+    "decoys": ["kratky", "novy", "nepolny"]
+  },
+  "b1-128": {
+    "answer": "efektivny",
+    "clues": ["bystry", "bez traty", "organizovany", "rabota"],
+    "decoys": ["uporjadočeny", "deševy", "zanjaty"]
+  },
+  "b1-129": {
+    "answer": "izčrpany",
+    "clues": ["velmi ustaly", "spati", "maraton", "energija"],
+    "decoys": ["sanljivy", "gladny", "slaby"]
+  },
+  "b1-130": {
+    "answer": "razočarovany",
+    "clues": ["očekyvati", "smutny", "podvesti", "nadežda"],
+    "decoys": ["nesrěćny", "udivjeny", "zly"]
+  },
+  "b1-131": {
+    "answer": "smučeny",
+    "clues": ["črveněti", "črveny", "posramljeny", "greška"],
+    "decoys": ["stidlivy", "krivy", "zly"]
+  },
+  "b1-132": {
+    "answer": "blagodarny",
+    "clues": ["hvala", "pomoč", "podarok", "cěniti"],
+    "decoys": ["učtivy", "radostny", "srěćny"]
+  },
+  "b1-133": {
+    "answer": "trevožny",
+    "clues": ["bespokojiti se", "budučnost", "nervozny", "srdce"],
+    "decoys": ["stresovany", "ustrašeny", "ljubopytny"]
+  },
+  "b1-134": {
+    "answer": "oblegčeny",
+    "clues": ["nakonec", "bespokojiti se", "prošlo", "spokojny"],
+    "decoys": ["zadovoljny", "radostny", "ustaly"]
+  },
+  "b1-135": {
+    "answer": "besny",
+    "clues": ["velmi zly", "kričati", "črveny", "jarost"],
+    "decoys": ["rasstrojeny", "glasny", "smučeny"]
+  },
+  "b1-136": {
+    "answer": "tvorčesky",
+    "clues": ["ideje", "umětnost", "fantazija", "originalny"],
+    "decoys": ["umny", "umětnički", "smešny"]
+  },
+  "b1-137": {
+    "answer": "tvrdoglavy",
+    "clues": ["rozmysliti se", "nikogda", "osel", "mněnje"],
+    "decoys": ["silny", "věrny", "nezavisny"]
+  },
+  "b1-138": {
+    "answer": "vlada",
+    "clues": ["ministr", "zakony", "država", "rěšati"],
+    "decoys": ["parlament", "kralj", "policija"]
+  },
+  "b1-139": {
+    "answer": "zakon",
+    "clues": ["pravila", "sud", "nelegalny", "parlament"],
+    "decoys": ["politik", "zločin", "kontrakt"]
+  },
+  "b1-140": {
+    "answer": "sud",
+    "clues": [
+      {
+        "word": "obvinjeny",
+        "en": "the accused"
+      },
+      "proces",
+      "advokat",
+      "prigovor"
+    ],
+    "why": "In court there is a trial: the accused and the lawyers wait for the verdict.",
+    "decoys": [
+      {
+        "word": "tjurma",
+        "en": "prison",
+        "why": "The accused may go to prison after the verdict, but there is no trial and no lawyer there."
+      },
+      {
+        "word": "policijska stanica",
+        "en": "police station",
+        "why": "The accused is questioned at a police station, maybe with a lawyer, but there is no trial or verdict."
+      },
+      {
+        "word": "parlament",
+        "en": "parliament",
+        "why": "Parliament makes laws and has long debates, but nobody is accused and there is no verdict."
+      }
+    ]
+  },
+  "b1-141": {
+    "answer": "sudija",
+    "clues": [
+      {
+        "word": "proces",
+        "en": "trial"
+      },
+      "rěšati",
+      "krivy",
+      "mantija"
+    ],
+    "why": "A judge wears a robe in a trial and decides who is guilty.",
+    "decoys": [
+      {
+        "word": "advokat",
+        "en": "lawyer",
+        "why": "A lawyer works in a trial and talks about guilt, but defends and doesn't decide."
+      },
+      {
+        "word": "arbiter",
+        "en": "referee",
+        "why": "A referee decides, but in a game, not about guilt in a trial."
+      },
+      {
+        "word": "porota",
+        "en": "jury",
+        "why": "A jury decides who is guilty in a trial, but it is a group, not one person in a robe."
+      }
+    ]
+  },
+  "b1-142": {
+    "answer": "zločin",
+    "clues": ["policija", "prestupnik", "nelegalny", "tjurma"],
+    "decoys": ["nesrěča", "grěh", "greška"]
+  },
+  "b1-143": {
+    "answer": "tjurma",
+    "clues": ["celija", "stražnik", "prigovor", "rešetky"],
+    "decoys": ["zoopark", "bolnica", "zamok"]
+  },
+  "b1-144": {
+    "answer": "granica",
+    "clues": ["pasport", "država", "carina", "prěhod"],
+    "decoys": ["aerodrom", "mapa", "most"]
+  },
+  "b1-145": {
+    "answer": "běženec",
+    "clues": ["vojna", "běžati", "lager", "rodna zemja"],
+    "decoys": ["turist", "vojak", "imigrant"]
+  },
+  "b1-146": {
+    "answer": "demokracija",
+    "clues": ["glasovati", "svoboda", "parlament", "narod"],
+    "decoys": ["diktatura", "izbory", "kraljevstvo"]
+  },
+  "b1-147": {
+    "answer": "prezident",
+    "clues": ["država", "lider", "izbrany", "palac"],
+    "decoys": ["kralj", "gradonačelnik", "general"]
+  },
+  "b1-148": {
+    "answer": "parlament",
+    "clues": ["politiki", "zakony", "debata", "glasovati"],
+    "decoys": ["vlada", "sud", "škola"]
+  },
+  "b1-149": {
+    "answer": "svoboda",
+    "clues": ["klětka", "vybrati", "tjurma", "prava"],
+    "decoys": ["demokracija", "běgstvo", "nezavisnost"]
+  },
+  "b1-150": {
+    "answer": "vojna",
+    "clues": ["vojaki", "oružje", "vrag", "bitva"],
+    "decoys": ["draka", "armija", "igra"]
+  },
+  "b1-151": {
+    "answer": "mir",
+    "clues": ["vojna", "konec", "tiho", "dogovor"],
+    "decoys": ["primirje", "tišina", "poběda"]
+  },
+  "b1-152": {
+    "answer": "armija",
+    "clues": ["vojaki", "tanky", "general", "uniforma"],
+    "decoys": ["policija", "flot", "komanda"]
+  },
+  "b1-153": {
+    "answer": "vojak",
+    "clues": ["armija", "puška", "uniforma", "vojna"],
+    "decoys": ["policist", "lovec", "veteran"]
+  },
+  "b1-154": {
+    "answer": "istorija",
+    "clues": ["prošlost", "kralji", "vojny", "datumy"],
+    "decoys": ["spomin", "legenda", "kalendar"]
+  },
+  "b1-155": {
+    "answer": "kultura",
+    "clues": ["tradicije", "umětnost", "jezyk", "običaji"],
+    "decoys": ["nacija", "religija", "obrazovanje"]
+  },
+  "b1-156": {
+    "answer": "tradicija",
+    "clues": ["običaji", "stary", "každy god", "pokolenja"],
+    "decoys": ["navyk", "praznik", "istorija"]
+  },
+  "b1-157": {
+    "answer": "dobročinnost",
+    "clues": ["darovati", "pomoč", "bědni", "dobrovoljci"],
+    "decoys": ["banka", "crkva", "bolnica"]
+  },
+  "b1-158": {
+    "answer": "bědnost",
+    "clues": ["siromašny", "gladovanje", "bez pěnjez", "bezdomny"],
+    "decoys": ["nezaposlenost", "glad", "dolg"]
+  },
+  "b1-159": {
+    "answer": "bogatstvo",
+    "clues": ["bogaty", "pěnjeze", "luksus", "milioner"],
+    "decoys": ["plaća", "uspěh", "sokrovišče"]
+  },
+  "b1-160": {
+    "answer": "naučnik",
+    "clues": ["laboratorija", "izslědovanje", "otkrytje", "eksperimenty"],
+    "decoys": ["lěkar", "izobrětatelj", "profesor"]
+  },
+  "b1-161": {
+    "answer": "izslědovanje",
+    "clues": ["studija", "universitet", "rezultaty", "dany"],
+    "decoys": ["domašnje zadanje", "anketa", "eksperiment"]
+  },
+  "b1-162": {
+    "answer": "vakcina",
+    "clues": ["injekcija", "bolězn", "zaščititi", "virus"],
+    "decoys": ["lěk", "maska", "test"]
+  },
+  "b1-163": {
+    "answer": "astronavt",
+    "clues": ["kosmos", "raketa", "luna", "skafandr"],
+    "decoys": ["pilot", "inoplanetjanin", "vodolaz"]
+  },
+  "b1-164": {
+    "answer": "kosmos",
+    "clues": ["planety", "zvězdy", "raketa", "vsesvět"],
+    "decoys": ["nebo", "galaktika", "naučna fantastika"]
+  },
+  "b1-165": {
+    "answer": "elektrika",
+    "clues": ["moč", "kabel", "rozetka", "světlo"],
+    "decoys": ["baterija", "gaz", "internet"]
+  },
+  "b1-166": {
+    "answer": "nesrěča",
+    "clues": ["sudar", "skora pomoč", "poranjeny", "osiguranje"],
+    "decoys": ["hitny slučaj", "draka", "katastrofa"]
+  },
+  "b1-167": {
+    "answer": "hitny slučaj",
+    "clues": ["neodložny", "skora pomoč", "pomoč", "zazvoniti"],
+    "decoys": ["nesrěča", "alarm", "problem"]
+  },
+  "b1-168": {
+    "answer": "avantura",
+    "clues": ["uzbudlivy", "opasnost", "putovanje", "izslědovati"],
+    "decoys": ["odpust", "riziko", "ekspedicija"]
+  },
+  "b1-169": {
+    "answer": "suvenir",
+    "clues": ["odpust", "magazin", "spomin", "kupiti"],
+    "decoys": ["podarok", "fotografija", "otkrytka"]
+  },
+  "b1-170": {
+    "answer": "carina",
+    "clues": ["granica", "kontrola", "torby", "deklarovati"],
+    "decoys": ["bezopasnost", "policija", "pasportna kontrola"]
+  },
+  "b1-171": {
+    "answer": "nočlěg",
+    "clues": ["hotel", "soba", "ostati", "rezervovati"],
+    "decoys": ["rezervacija", "odpust", "stan"]
+  },
+  "b1-172": {
+    "answer": "bagaž",
+    "clues": ["kufer", "aerodrom", "těžky", "torby"],
+    "decoys": ["vozik", "paket", "rukzak"]
+  },
+  "b1-173": {
+    "answer": "zakasnjenje",
+    "clues": ["pozdno", "vlak", "čekanje", "otměnjeny"],
+    "decoys": ["očered", "raspisanje", "promet"]
+  },
+  "b1-174": {
+    "answer": "kvartal",
+    "clues": ["oblast", "ulicy", "obščina", "mestny"],
+    "decoys": ["selo", "grad", "adresa"]
+  },
+  "b1-175": {
+    "answer": "mebelj",
+    "clues": ["stol", "stuly", "sofa", "škaf"],
+    "decoys": ["soba", "drěvo", "ukrašenje"]
+  },
+  "b1-176": {
+    "answer": "rutina",
+    "clues": ["každy den", "jednaky", "navyk", "jutro"],
+    "decoys": ["ritual", "grafik", "nuda"]
+  },
+  "b1-177": {
+    "answer": "uměnje",
+    "clues": ["sposobnost", "vežbati", "dobry v", "učiti se"],
+    "decoys": ["talent", "znanje", "hobi"]
+  },
+  "b1-178": {
+    "answer": "znanje",
+    "clues": ["knigy", "fakty", "učiti se", "obrazovanje"],
+    "decoys": ["informacija", "mudrost", "pamet"]
+  },
+  "b1-179": {
+    "answer": "greška",
+    "clues": ["nepravilny", "pogrěška", "žal mi je", "ispraviti"],
+    "decoys": ["nesrěča", "lož", "problem"]
+  },
+  "b1-180": {
+    "answer": "diplomiranje",
+    "clues": [
+      "universitet",
+      "ceremonija",
+      {
+        "word": "toga",
+        "en": "gown"
+      },
+      "šapka"
+    ],
+    "why": "At graduation from university there is a ceremony; you wear a gown and throw your hat.",
+    "decoys": [
+      {
+        "word": "svadba",
+        "en": "wedding",
+        "why": "A wedding is a ceremony with special clothes, but not at a university."
+      },
+      {
+        "word": "ekzamen",
+        "en": "exam",
+        "why": "You take exams at university, but there is no ceremony, gown or hat."
+      },
+      {
+        "word": "maturalny bal",
+        "en": "prom",
+        "why": "A prom celebrates the end of school with special clothes, but it's a dance, not a university ceremony."
+      }
+    ]
+  },
+  "b1-181": {
+    "answer": "odnošenja",
+    "clues": ["para", "partner", "ljubov", "vměstě"],
+    "decoys": ["prijateljstvo", "brak", "svidanje"]
+  },
+  "b1-182": {
+    "answer": "tajna",
+    "clues": ["skryti", "skazati", "nikto", "šeptati"],
+    "decoys": ["lož", "iznenadjenje", "spletnje"]
+  },
+  "b1-183": {
+    "answer": "spomin",
+    "clues": ["pomniti", "prošlost", "dětstvo", "zabyti"],
+    "decoys": ["istorija", "fotografija", "san"]
+  },
+  "b1-184": {
+    "answer": "pokolenje",
+    "clues": ["vozrast", "roditelji", "baba i děd", "mlady"],
+    "decoys": ["semja", "stolětje", "mladost"]
+  },
+  "b1-185": {
+    "answer": "dětstvo",
+    "clues": ["mlady", "igračky", "škola", "spomini"],
+    "decoys": ["dětsky sad", "mladost", "prošlost"]
+  },
+  "b1-186": {
+    "answer": "naselenje",
+    "clues": ["ljudi", "država", "million", "perepis"],
+    "decoys": ["tolpa", "nacija", "statistika"]
+  },
+  "b1-187": {
+    "answer": "turizm",
+    "clues": ["posětitelji", "hoteli", "razgledanje", "ekonomija"],
+    "decoys": ["putovanje", "odpust", "trgovina"]
+  },
+  "b1-188": {
+    "answer": "okolina",
+    "clues": ["priroda", "zagrjaznjenje", "zaščititi", "planeta"],
+    "decoys": ["klimat", "pejzaž", "ekologija"]
+  },
+  "b1-189": {
+    "answer": "fauna",
+    "clues": ["životny", "safari", "priroda", "zaščititi"],
+    "decoys": ["zoopark", "ljubimec", "lěs"]
+  },
+  "b1-190": {
+    "answer": "dokaz",
+    "clues": ["potvrđenje", "zločin", "policija", "sud"],
+    "decoys": ["svědok", "slěd", "otisk prsta"]
+  },
+  "b1-191": {
+    "answer": "svědok",
+    "clues": ["viděl", "sud", "zločin", "dati pokazanje"],
+    "decoys": ["žrtva", "gledatelj", "sudija"]
+  },
+  "b1-192": {
+    "answer": "žrtva",
+    "clues": ["zločin", "poranjeny", "pomoč", "napad"],
+    "decoys": ["pacient", "svědok", "podozrěvany"]
+  },
+  "b1-193": {
+    "answer": "arhitektura",
+    "clues": ["zdanja", "dizajn", "stil", "plany"],
+    "decoys": ["stroiteljstvo", "umětnost", "inženerstvo"]
+  },
+  "b1-194": {
+    "answer": "sorevnovanje",
+    "clues": ["poběditi", "nagrada", "pravila", "protivniki"],
+    "decoys": ["igra", "loterija", "izbory"]
+  },
+  "b1-195": {
+    "answer": "priležitost",
+    "clues": ["šansa", "vzeti", "možnost", "srěćny"],
+    "decoys": ["riziko", "srěća", "ponuda"]
+  },
+  "b1-196": {
+    "answer": "konferencija",
+    "clues": ["govorniki", "sobranje", "tema", "zal"],
+    "decoys": ["lekcija", "zabava", "koncert"]
+  },
+  "b1-197": {
+    "answer": "zagolovok",
+    "clues": ["novina", "velike bukvy", "naslov", "novosti"],
+    "decoys": ["slogan", "plakat", "rezjume"]
+  },
+  "b1-198": {
+    "answer": "penzija",
+    "clues": [
+      {
+        "word": "konec karjery",
+        "en": "end of a career"
+      },
+      "stary",
+      "pěnjeze",
+      "měsečno"
+    ],
+    "why": "A pension is money you get every month when you are old, after the end of your career.",
+    "decoys": [
+      {
+        "word": "plaća",
+        "en": "salary",
+        "why": "A salary is money you get every month, but for work during your career, not after it."
+      },
+      {
+        "word": "ušteđenja",
+        "en": "savings",
+        "why": "Savings are money for when you are old, but you saved them yourself and nobody pays them monthly."
+      },
+      {
+        "word": "socialna pomoč",
+        "en": "benefits",
+        "why": "Benefits are money paid monthly by the state, but not because you are old and your career has ended."
+      }
+    ]
+  },
+  "b1-199": {
+    "answer": "biografija",
+    "clues": ["život", "slavny", "kniga", "rodil se"],
+    "decoys": ["roman", "dnevnik", "nekrolog"]
+  },
+  "b1-200": {
+    "answer": "krajny srok",
+    "clues": ["datum", "zakončiti", "pozdno", "projekt"],
+    "decoys": ["vstrěča", "kalendar", "zakasnjenje"]
+  }
+}

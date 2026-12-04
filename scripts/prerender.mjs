@@ -373,7 +373,19 @@ write(
   `${SAGA} is a serial story for beginners (CEFR ${SAGA_LEVEL}) in English, German, Italian, Spanish, French, Russian, Interslavic, Turkish, Portuguese, Arabic, Polish, Greek, Serbian, Hindi and Chinese: an orphan boy at a medieval monastery, told chapter by chapter with a glossary.`,
   `<h1>${SAGA}</h1>\n<p>An orphan boy at a medieval monastery, and the long road ahead of him. One story in simple language for beginners (CEFR level ${SAGA_LEVEL}), told chapter by chapter.</p>\n<ul>\n${sagaLinks}\n</ul>`,
 );
-urls.push('/reading', '/phrases', '/saga');
+write(
+  '/associations',
+  'Associations: a word game in fifteen languages · DeuLern Polyglot',
+  'A free vocabulary game for A1 to B1 in English, German, Italian, Spanish, French, Russian, Interslavic, Turkish, Portuguese, Arabic, Polish, Greek, Serbian, Hindi and Chinese: four words point to a fifth, find it among the traps and see why.',
+  `<h1>Associations</h1>\n<p>Four words point to a fifth. Pick it from the list, avoid the traps that fit only some of the clues, and see what every word means and why.</p>\n<ul>\n${Object.entries(
+    LANGS,
+  )
+    .map(
+      ([id, l]) => `<li><a href="/associations/${id}">Associations in ${l.name}</a></li>`,
+    )
+    .join('\n')}\n</ul>`,
+);
+urls.push('/reading', '/phrases', '/saga', '/associations');
 for (const [lang, { name }] of PHRASE_LANGS) {
   const tr = JSON.parse(readFileSync(`src/content/phrases/${lang}.json`, 'utf8'));
   write(
@@ -524,7 +536,7 @@ writeFileSync(
     '/',
     'DeuLern Polyglot: free reading practice and phrases in 15 languages',
     'Free graded reading texts and the 1000 most useful everyday phrases in English, German, Italian, Spanish, French, Russian, Interslavic, Turkish, Portuguese, Arabic, Polish, Greek, Serbian, Hindi and Chinese. No account needed.',
-    `<h1>DeuLern Polyglot: reading texts and everyday phrases in fifteen languages</h1>\n<ul>\n<li><a href="/reading">Graded reading texts</a></li>\n<li><a href="/phrases">Everyday phrases</a></li>\n<li><a href="/pronunciation">Pronunciation</a></li>\n<li><a href="/saga">${SAGA}, a story for beginners</a></li>\n</ul>\n<ul>\n${langLinks}\n</ul>`,
+    `<h1>DeuLern Polyglot: reading texts and everyday phrases in fifteen languages</h1>\n<ul>\n<li><a href="/reading">Graded reading texts</a></li>\n<li><a href="/phrases">Everyday phrases</a></li>\n<li><a href="/pronunciation">Pronunciation</a></li>\n<li><a href="/saga">${SAGA}, a story for beginners</a></li>\n<li><a href="/associations">Associations, a word game</a></li>\n</ul>\n<ul>\n${langLinks}\n</ul>`,
     {
       '@type': 'WebSite',
       name: 'DeuLern Polyglot',
@@ -553,6 +565,8 @@ for (const [lang, { name }] of Object.entries(LANGS)) {
   for (const route of ['words', 'gaps', 'unscramble', 'level-check'])
     shellPage(`dist/${lang}/${route}.html`, `${name} practice · DeuLern Polyglot`);
 }
+for (const [lang, { name }] of Object.entries(LANGS))
+  shellPage(`dist/associations/${lang}.html`, `${name} associations · DeuLern Polyglot`);
 for (const [lang, { name }] of PHRASE_LANGS)
   shellPage(
     `dist/phrases/${lang}/practice.html`,

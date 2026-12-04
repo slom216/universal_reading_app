@@ -949,6 +949,46 @@ a.button--primary::after,
   text-decoration: line-through;
 }
 
+/* Associations: up to 16 short options, so they sit in a grid instead of one long list. */
+.assoc .quiz__choices {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr));
+}
+
+.assoc__prompt {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.assoc__clues {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.assoc__clues .chip {
+  font-size: var(--text-md);
+}
+
+.assoc__explain {
+  margin-top: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: var(--border-width) solid var(--color-border);
+}
+
+.assoc__explain p {
+  margin: 0;
+}
+
+.assoc__traps {
+  margin: 0;
+  padding-inline-start: var(--space-4);
+}
+
+.assoc__traps .is-picked {
+  color: var(--color-danger);
+}
+
 /* Reader */
 .reader {
   max-width: var(--reading-max-width);

@@ -18,6 +18,7 @@ export function ChoiceRound<T>({
   exit,
   onRestart,
   result,
+  explain,
 }: {
   items: T[];
   /** The question, shown as the legend. */
@@ -39,6 +40,8 @@ export function ChoiceRound<T>({
   onRestart: () => void;
   /** Replaces the score card at the end of the round. */
   result?: ReactNode;
+  /** Shown under the feedback once an option is picked. */
+  explain?: (item: T, picked: string) => ReactNode;
 }) {
   const [round, setRound] = useState(items);
   const [i, setI] = useState(0);
@@ -136,6 +139,7 @@ export function ChoiceRound<T>({
             {right ? '✓ Correct.' : '✗ Not quite: the right answer is marked.'}
           </p>
         )}
+        {answered && explain?.(q, picked)}
       </fieldset>
       {answered && (
         <div className="row">

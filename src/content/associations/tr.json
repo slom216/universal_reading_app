@@ -1,0 +1,3262 @@
+{
+  "a1-001": {
+    "answer": "kış",
+    "clues": ["kar", "soğuk", "atkı", "eldivenler"],
+    "decoys": ["dağ", "buz", "kıyafet"]
+  },
+  "a1-002": {
+    "answer": "ekmek",
+    "clues": ["un", "fırın", "sandviç", "tereyağı"],
+    "decoys": ["pasta", "peynir", "şeker"]
+  },
+  "a1-003": {
+    "answer": "okul",
+    "clues": ["öğretmen", "öğrenci", "ders", "ödev"],
+    "decoys": ["kitap", "çocuk", "kütüphane"]
+  },
+  "a1-004": {
+    "answer": "plaj",
+    "clues": ["kum", "dalgalar", "güneş", "havlu"],
+    "decoys": ["çöl", "havuz", "tekne"]
+  },
+  "a1-005": {
+    "answer": "doktor",
+    "clues": ["hastane", "hasta", "ilaç", "hemşire"],
+    "decoys": ["eczane", "yatak", "ambulans"]
+  },
+  "a1-006": {
+    "answer": "mutfak",
+    "clues": ["ocak", "buzdolabı", "pişirmek", "tabak"],
+    "decoys": ["fırın", "yemek", "masa"]
+  },
+  "a1-007": {
+    "answer": "kedi",
+    "clues": ["fare", "süt", "kuyruk", "tüy"],
+    "decoys": ["köpek", "inek", "peynir"]
+  },
+  "a1-008": {
+    "answer": "doğum günü",
+    "clues": ["pasta", "mumlar", "hediye", "parti"],
+    "decoys": ["düğün", "restoran", "mağaza"]
+  },
+  "a1-009": {
+    "answer": "yağmur",
+    "clues": ["şemsiye", "bulut", "ıslak", "damla"],
+    "decoys": ["kar", "duş", "gözyaşı"]
+  },
+  "a1-010": {
+    "answer": "telefon",
+    "clues": ["aramak", "numara", "mesaj", "ekran"],
+    "decoys": ["bilgisayar", "televizyon", "mektup"]
+  },
+  "a1-011": {
+    "answer": "elma",
+    "clues": ["ağaç", "kırmızı", "meyve", "meyve suyu"],
+    "decoys": ["portakal", "çilek", "yaprak"]
+  },
+  "a1-012": {
+    "answer": "araba",
+    "clues": ["tekerlek", "sürmek", "yol", "benzin"],
+    "decoys": ["bisiklet", "tren", "köprü"]
+  },
+  "a1-013": {
+    "answer": "süt",
+    "clues": ["inek", "beyaz", "bardak", "peynir"],
+    "decoys": ["yoğurt", "tereyağı", "çiftlik"]
+  },
+  "a1-014": {
+    "answer": "ay",
+    "clues": ["gece", "gökyüzü", "yuvarlak", "ışık"],
+    "decoys": ["güneş", "yıldız", "lamba"]
+  },
+  "a1-015": {
+    "answer": "yatak",
+    "clues": ["uyumak", "yastık", "battaniye", "gece"],
+    "decoys": ["kanepe", "rüya", "çadır"]
+  },
+  "a1-016": {
+    "answer": "balık",
+    "clues": ["deniz", "yüzmek", "ağ", "yüzgeçler"],
+    "decoys": ["tekne", "yüzücü", "göl"]
+  },
+  "a1-017": {
+    "answer": "el",
+    "clues": [
+      "parmak",
+      {
+        "word": "tırnak",
+        "en": "fingernail"
+      },
+      "yüzük",
+      "yazmak"
+    ],
+    "decoys": [
+      {
+        "word": "kalem",
+        "why": "You hold a pen in your fingers to write, but it has no nails and you don't wear a ring on it."
+      },
+      {
+        "word": "düğün",
+        "why": "At a wedding you get a ring, but a wedding has no fingers or nails."
+      },
+      {
+        "word": "klavye",
+        "why": "You use your fingers and nails on a keyboard to write, but you don't wear a ring on it."
+      }
+    ],
+    "why": "Your hand has fingers with nails, you wear a ring on it, and you write with it."
+  },
+  "a1-018": {
+    "answer": "bahçe",
+    "clues": ["çiçekler", "çim", "ağaç", "su"],
+    "decoys": ["park", "orman", "vazo"]
+  },
+  "a1-019": {
+    "answer": "yaz",
+    "clues": ["sıcak", "tatil", "güneş", "dondurma"],
+    "decoys": ["çöl", "hafta sonu", "ateş"]
+  },
+  "a1-020": {
+    "answer": "öğretmen",
+    "clues": ["okul", "ders", "açıklamak", "tahta"],
+    "decoys": ["öğrenci", "kitap", "sınıf"]
+  },
+  "a1-021": {
+    "answer": "ayakkabı",
+    "clues": [
+      {
+        "word": "topuk",
+        "en": "heel"
+      },
+      "çorap",
+      "yürümek",
+      "bağcık"
+    ],
+    "decoys": [
+      {
+        "word": "bot",
+        "why": "A boot also has a heel and goes over a sock, but it usually has no laces and covers the leg."
+      },
+      {
+        "word": "bacak",
+        "why": "You walk with your legs, but you don't wear a leg over a sock."
+      },
+      {
+        "word": "terlik",
+        "why": "A slipper goes over a sock, but it has no laces and you wear it at home."
+      }
+    ],
+    "why": "A shoe has a heel, goes on over a sock, you walk in it, and you tie its laces."
+  },
+  "a1-022": {
+    "answer": "çay",
+    "clues": ["fincan", "sıcak", "yaprak", "şeker"],
+    "decoys": ["kahve", "çorba", "bitki"]
+  },
+  "a1-023": {
+    "answer": "otobüs",
+    "clues": ["durak", "bilet", "şoför", "koltuklar"],
+    "decoys": ["sinema", "taksi", "istasyon"]
+  },
+  "a1-024": {
+    "answer": "köpek",
+    "clues": ["havlamak", "kemik", "yürüyüş", "tasma"],
+    "decoys": ["kurt", "at", "park"]
+  },
+  "a1-025": {
+    "answer": "kitap",
+    "clues": ["okumak", "sayfa", "hikâye", "kütüphane"],
+    "decoys": ["gazete", "film", "mektup"]
+  },
+  "a1-026": {
+    "answer": "su",
+    "clues": ["içmek", "nehir", "ıslak", "bardak"],
+    "decoys": ["meyve suyu", "yağmur", "şişe"]
+  },
+  "a1-027": {
+    "answer": "yumurta",
+    "clues": ["tavuk", "kabuk", "kahvaltı", "sarı"],
+    "decoys": ["muz", "kuş", "fındık"]
+  },
+  "a1-028": {
+    "answer": "ev",
+    "clues": ["çatı", "kapı", "pencere", "aile"],
+    "decoys": ["araba", "çadır", "oda"]
+  },
+  "a1-029": {
+    "answer": "bilgisayar",
+    "clues": ["fare", "ekran", "klavye", "internet"],
+    "decoys": ["televizyon", "daktilo", "telefon"]
+  },
+  "a1-030": {
+    "answer": "top",
+    "clues": ["yuvarlak", "tekmelemek", "atmak", "oyun"],
+    "decoys": ["futbol", "taş", "portakal"]
+  },
+  "a1-031": {
+    "answer": "para",
+    "clues": ["cüzdan", "banka", "ödemek", "bozukluk"],
+    "decoys": [
+      "kart",
+      "mağaza",
+      {
+        "word": "el çantası",
+        "en": "handbag",
+        "why": "You keep your wallet in a handbag, but you don't pay with the bag itself."
+      }
+    ]
+  },
+  "a1-032": {
+    "answer": "sandalye",
+    "clues": ["oturmak", "masa", "ayaklar", "tahta"],
+    "decoys": ["yatak", "bank", "kanepe"]
+  },
+  "a1-033": {
+    "answer": "nehir",
+    "clues": ["su", "köprü", "akmak", "tekne"],
+    "decoys": ["göl", "yol", "deniz"]
+  },
+  "a1-034": {
+    "answer": "anne",
+    "clues": ["çocuk", "aile", "sevgi", "kadın"],
+    "decoys": ["kız kardeş", "teyze", "öğretmen"]
+  },
+  "a1-035": {
+    "answer": "bıçak",
+    "clues": ["kesmek", "keskin", "çatal", "mutfak"],
+    "decoys": ["makas", "kaşık", "testere"]
+  },
+  "a1-036": {
+    "answer": "saat",
+    "clues": [
+      "zaman",
+      "duvar",
+      {
+        "word": "tik tak",
+        "en": "tick-tock"
+      },
+      "dakikalar"
+    ],
+    "decoys": [
+      {
+        "word": "telefon",
+        "en": "phone",
+        "why": "A phone shows the time in minutes, but it doesn't hang on the wall or go tick-tock."
+      },
+      {
+        "word": "takvim",
+        "why": "A calendar hangs on the wall and shows time, but in days, not in minutes."
+      },
+      {
+        "word": "resim",
+        "why": "A picture hangs on the wall, but it doesn't show the time or go tick-tock."
+      }
+    ],
+    "why": "A clock hangs on the wall, goes tick-tock and shows the time in hours and minutes. In Turkish, saat also means hour and watch, so the clue is the clock's sound."
+  },
+  "a1-037": {
+    "answer": "hastane",
+    "clues": [
+      "doktor",
+      "hemşire",
+      "ambulans",
+      {
+        "word": "ameliyat",
+        "en": "operation"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "eczane",
+        "why": "A pharmacy works with doctors and gives medicine, but there are no nurses, no ambulance and no operations."
+      },
+      {
+        "word": "itfaiye",
+        "why": "A fire station has its own trucks like an ambulance, but no doctors, nurses or operations."
+      },
+      {
+        "word": "klinik",
+        "why": "A small clinic has a doctor and a nurse, but no ambulance and usually no big operations."
+      }
+    ],
+    "why": "In a hospital doctors and nurses look after patients and do operations, and the ambulance brings more patients."
+  },
+  "a1-038": {
+    "answer": "kar",
+    "clues": ["beyaz", "soğuk", "dağ", "kayak"],
+    "decoys": ["buz", "bulut", "süt"]
+  },
+  "a1-039": {
+    "answer": "gemi",
+    "clues": ["deniz", "kaptan", "liman", "yelken"],
+    "decoys": ["tekne", "uçak", "ada"]
+  },
+  "a1-040": {
+    "answer": "gitar",
+    "clues": ["müzik", "teller", "çalmak", "şarkı"],
+    "decoys": ["piyano", "radyo", "şarkıcı"]
+  },
+  "a1-041": {
+    "answer": "anahtar",
+    "clues": ["kapı", "kilit", "açmak", "cep"],
+    "decoys": ["kapı kolu", "şifre", "pencere"]
+  },
+  "a1-042": {
+    "answer": "sabah",
+    "clues": ["kahvaltı", "gün doğumu", "alarm", "erken"],
+    "decoys": ["akşam", "gece", "kahve"]
+  },
+  "a1-043": {
+    "answer": "ağaç",
+    "clues": ["yaprak", "dal", "ahşap", "orman"],
+    "decoys": ["çiçek", "masa", "çalı"]
+  },
+  "a1-044": {
+    "answer": "göz",
+    "clues": [
+      "görmek",
+      "gözlük",
+      {
+        "word": "ağlamak",
+        "en": "cry"
+      },
+      "mavi"
+    ],
+    "decoys": [
+      {
+        "word": "kulak",
+        "why": "Your ear is part of your face like your eye, but you hear with it, not see."
+      },
+      {
+        "word": "pencere",
+        "why": "You see through a window and it is made of glass, but it doesn't cry."
+      },
+      {
+        "word": "gökyüzü",
+        "why": "The sky is blue and you see it, but it doesn't cry and needs no glasses."
+      }
+    ],
+    "why": "You see with your eyes; they can be blue, they fill with tears when you cry, and some need glasses."
+  },
+  "a1-045": {
+    "answer": "havalimanı",
+    "clues": ["uçak", "pasaport", "uçuş", "bavul"],
+    "decoys": ["istasyon", "otel", "gökyüzü"]
+  },
+  "a1-046": {
+    "answer": "mağaza",
+    "clues": ["satın almak", "satmak", "para", "raf"],
+    "decoys": ["pazar", "banka", "kütüphane"]
+  },
+  "a1-047": {
+    "answer": "masa",
+    "clues": ["sandalye", "yemek", "tabak", "mutfak"],
+    "decoys": [
+      {
+        "word": "sıra",
+        "en": "school desk",
+        "why": "A school desk has a chair at it, but you learn at it, you don't eat there."
+      },
+      "akşam yemeği",
+      "buzdolabı"
+    ]
+  },
+  "a1-048": {
+    "answer": "şapka",
+    "clues": ["kafa", "güneş", "giymek", "kep"],
+    "decoys": ["kask", "saç", "şemsiye"]
+  },
+  "a1-049": {
+    "answer": "güneş",
+    "clues": [
+      "sıcak",
+      "sarı",
+      "gökyüzü",
+      {
+        "word": "yaz",
+        "en": "summer"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "ateş",
+        "why": "A fire is hot and yellow, but it is on the ground, not in the sky."
+      },
+      {
+        "word": "ay",
+        "why": "The moon is in the sky and can look yellow, but it shines at night and is not hot."
+      },
+      {
+        "word": "limon",
+        "why": "A lemon is yellow and nice in a cold summer drink, but it is a fruit, not in the sky."
+      }
+    ],
+    "why": "The sun is hot and yellow, it shines in the sky, most of all in summer."
+  },
+  "a1-050": {
+    "answer": "pizza",
+    "clues": ["peynir", "domates", "fırın", "dilim"],
+    "decoys": ["pasta", "salata", "sandviç"]
+  },
+  "a1-051": {
+    "answer": "bisiklet",
+    "clues": ["pedal", "tekerlekler", "kask", "binmek"],
+    "decoys": ["motosiklet", "at", "araba"]
+  },
+  "a1-052": {
+    "answer": "burun",
+    "clues": ["koklamak", "yüz", "nezle", "nefes almak"],
+    "decoys": ["ağız", "çiçek", "mendil"]
+  },
+  "a1-053": {
+    "answer": "çikolata",
+    "clues": ["tatlı", "kahverengi", "kakao", "tablet"],
+    "decoys": ["kahve", "şeker", "ekmek"]
+  },
+  "a1-054": {
+    "answer": "çiçek",
+    "clues": ["bahçe", "koku", "taç yaprağı", "arı"],
+    "decoys": ["ağaç", "bal", "parfüm"]
+  },
+  "a1-055": {
+    "answer": "yüzmek",
+    "clues": ["havuz", "deniz", "ıslak", "havlu"],
+    "decoys": ["yelken açmak", "duş almak", "güneşlenmek"]
+  },
+  "a1-056": {
+    "answer": "uyumak",
+    "clues": ["yatak", "yorgun", "gece", "rüya"],
+    "decoys": ["dinlenmek", "esnemek", "uzanmak"]
+  },
+  "a1-057": {
+    "answer": "yemek",
+    "clues": ["çatal", "aç", "yiyecek", "restoran"],
+    "decoys": ["pişirmek", "içmek", "sipariş vermek"]
+  },
+  "a1-058": {
+    "answer": "soğuk",
+    "clues": ["buz", "kış", "buzdolabı", "donmak"],
+    "decoys": ["beyaz", "sert", "taze"]
+  },
+  "a1-059": {
+    "answer": "mutlu",
+    "clues": ["gülümsemek", "gülmek", "parti", "iyi"],
+    "decoys": ["komik", "cana yakın", "gürültülü"]
+  },
+  "a1-060": {
+    "answer": "yorgun",
+    "clues": ["uyku", "esnemek", "iş", "yatak"],
+    "decoys": ["sıkılmış", "hasta", "tembel"]
+  },
+  "a1-061": {
+    "answer": "aç",
+    "clues": ["yemek", "mide", "öğle yemeği", "boş"],
+    "decoys": ["tok", "hasta", "susamış"]
+  },
+  "a1-062": {
+    "answer": "at",
+    "clues": ["binmek", "çiftlik", "eyer", "koşmak"],
+    "decoys": ["bisiklet", "koyun", "yarış"]
+  },
+  "a1-063": {
+    "answer": "kuş",
+    "clues": ["uçmak", "kanat", "yuva", "ötmek"],
+    "decoys": ["uçak", "arı", "kelebek"]
+  },
+  "a1-064": {
+    "answer": "kahve",
+    "clues": ["fincan", "sabah", "çekirdek", "kafe"],
+    "decoys": ["çay", "kakao", "kahvaltı"]
+  },
+  "a1-065": {
+    "answer": "pirinç",
+    "clues": ["beyaz", "kâse", "yemek çubukları", "tane"],
+    "decoys": ["erişte", "tuz", "şeker"]
+  },
+  "a1-066": {
+    "answer": "çorba",
+    "clues": ["kaşık", "kâse", "sıcak", "sebzeler"],
+    "decoys": ["salata", "mısır gevreği", "çay"]
+  },
+  "a1-067": {
+    "answer": "muz",
+    "clues": ["sarı", "maymun", "kabuk", "meyve"],
+    "decoys": ["limon", "portakal", "fındık"]
+  },
+  "a1-068": {
+    "answer": "pencere",
+    "clues": ["cam", "açmak", "perde", "manzara"],
+    "decoys": ["kapı", "ayna", "kamera"]
+  },
+  "a1-069": {
+    "answer": "banyo",
+    "clues": ["duş", "havlu", "tuvalet", "sabun"],
+    "decoys": ["havuz", "mutfak", "el"]
+  },
+  "a1-070": {
+    "answer": "futbol",
+    "clues": ["gol", "takım", "tekmelemek", "stadyum"],
+    "decoys": ["basketbol", "hokey", "top"]
+  },
+  "a1-071": {
+    "answer": "polis",
+    "clues": ["hırsız", "siren", "üniforma", "karakol"],
+    "decoys": ["itfaiyeci", "ambulans", "hapishane"]
+  },
+  "a1-072": {
+    "answer": "çiftçi",
+    "clues": ["tarla", "traktör", "inek", "hasat"],
+    "decoys": ["bahçıvan", "kovboy", "köy"]
+  },
+  "a1-073": {
+    "answer": "aşçı",
+    "clues": ["mutfak", "restoran", "tarif", "beyaz şapka"],
+    "decoys": ["garson", "fırıncı", "yemek kitabı"]
+  },
+  "a1-074": {
+    "answer": "gece",
+    "clues": ["karanlık", "yıldızlar", "uyku", "ay"],
+    "decoys": ["akşam", "gökyüzü", "rüya"]
+  },
+  "a1-075": {
+    "answer": "hafta",
+    "clues": ["pazartesi", "yedi", "günler", "cuma"],
+    "decoys": ["ay", "takvim", "pazar"]
+  },
+  "a1-076": {
+    "answer": "aile",
+    "clues": ["anne baba", "çocuklar", "erkek kardeş", "büyükanne"],
+    "decoys": ["ev", "düğün", "okul"]
+  },
+  "a1-077": {
+    "answer": "şehir",
+    "clues": ["sokaklar", "binalar", "trafik", "insanlar"],
+    "decoys": ["köy", "havalimanı", "kalabalık"]
+  },
+  "a1-078": {
+    "answer": "restoran",
+    "clues": ["menü", "garson", "sipariş vermek", "akşam yemeği"],
+    "decoys": ["kafe", "paket servis", "mutfak"]
+  },
+  "a1-079": {
+    "answer": "istasyon",
+    "clues": ["tren", "peron", "bilet", "tarife"],
+    "decoys": ["havalimanı", "otobüs durağı", "liman"]
+  },
+  "a1-080": {
+    "answer": "sinema",
+    "clues": ["film", "patlamış mısır", "perde", "bilet"],
+    "decoys": ["televizyon", "stadyum", "kamera"]
+  },
+  "a1-081": {
+    "answer": "dağ",
+    "clues": ["yüksek", "tırmanmak", "kar", "zirve"],
+    "decoys": ["kule", "tepe", "merdiven"]
+  },
+  "a1-082": {
+    "answer": "orman",
+    "clues": ["ağaçlar", "kurt", "mantarlar", "karanlık"],
+    "decoys": ["park", "bahçe", "mağara"]
+  },
+  "a1-083": {
+    "answer": "ada",
+    "clues": ["deniz", "tekne", "palmiye", "kum"],
+    "decoys": ["çöl", "gemi", "liman"]
+  },
+  "a1-084": {
+    "answer": "palto",
+    "clues": ["kış", "sıcak", "giymek", "düğmeler"],
+    "decoys": ["gömlek", "atkı", "battaniye"]
+  },
+  "a1-085": {
+    "answer": "gözlük",
+    "clues": ["gözler", "okumak", "görmek", "çerçeve"],
+    "decoys": ["kamera", "pencere", "kitap"]
+  },
+  "a1-086": {
+    "answer": "dişler",
+    "clues": ["fırçalamak", "beyaz", "gülümseme", "dişçi"],
+    "decoys": ["ağız", "saç", "kar"]
+  },
+  "a1-087": {
+    "answer": "uçak",
+    "clues": ["uçmak", "pilot", "havalimanı", "kanatlar"],
+    "decoys": ["kuş", "helikopter", "uçurtma"]
+  },
+  "a1-088": {
+    "answer": "bebek",
+    "clues": ["ağlamak", "küçük", "süt", "bez"],
+    "decoys": ["yavru kedi", "çocuk", "biberon"]
+  },
+  "a1-089": {
+    "answer": "kapı",
+    "clues": ["açmak", "kapatmak", "anahtar", "çalmak"],
+    "decoys": ["pencere", "kutu", "araba"]
+  },
+  "a1-090": {
+    "answer": "gömlek",
+    "clues": ["düğmeler", "yaka", "kollar", "ütü"],
+    "decoys": ["ceket", "elbise", "palto"]
+  },
+  "a1-091": {
+    "answer": "tuz",
+    "clues": ["beyaz", "deniz", "çorba", "karabiber"],
+    "decoys": ["şeker", "kum", "balık"]
+  },
+  "a1-092": {
+    "answer": {
+      "word": "ağabey",
+      "en": "older brother"
+    },
+    "clues": ["kız kardeş", "aile", "anne baba", "oğlan"],
+    "decoys": ["kuzen", "arkadaş", "baba"],
+    "why": "An older brother is a boy in your family with the same parents as you and your sister."
+  },
+  "a1-093": {
+    "answer": "pasta",
+    "clues": ["tatlı", "doğum günü", "fırın", "dilim"],
+    "decoys": ["pizza", "şeker", "ekmek"]
+  },
+  "a1-094": {
+    "answer": "çanta",
+    "clues": ["taşımak", "okul", "alışveriş", "fermuar"],
+    "decoys": ["kutu", "cep", "sepet"]
+  },
+  "a1-095": {
+    "answer": "havuz",
+    "clues": ["su", "yüzmek", "klor", "cankurtaran"],
+    "decoys": ["plaj", "küvet", "göl"]
+  },
+  "a1-096": {
+    "answer": "limon",
+    "clues": ["ekşi", "sarı", "çay", "meyve suyu"],
+    "decoys": ["muz", "portakal", "bal"]
+  },
+  "a1-097": {
+    "answer": "televizyon",
+    "clues": ["izlemek", "kanal", "kumanda", "haberler"],
+    "decoys": ["radyo", "gazete", "sinema"]
+  },
+  "a1-098": {
+    "answer": "pişirmek",
+    "clues": ["mutfak", "tava", "tarif", "akşam yemeği"],
+    "decoys": ["fırınlamak", "yemek", "yıkamak"]
+  },
+  "a1-099": {
+    "answer": "yaşlı",
+    "clues": [
+      "dede",
+      "kırışıklıklar",
+      {
+        "word": "baston",
+        "en": "walking stick"
+      },
+      "yıllar"
+    ],
+    "decoys": [
+      {
+        "word": "bilge",
+        "why": "A wise person has lived many years, like a grandfather, but wise is about knowing, not age."
+      },
+      {
+        "word": "tozlu",
+        "why": "Things get dusty after many years, but dusty is about dirt, not age."
+      },
+      {
+        "word": "yorgun",
+        "why": "A grandfather can feel tired and walk with a walking stick, but tired is a feeling, not an age."
+      }
+    ],
+    "why": "A grandfather is old: he has wrinkles, many years behind him, and may walk with a walking stick. Turkish uses yaşlı for old people and eski for old things, so the museum clue became a walking stick."
+  },
+  "a1-100": {
+    "answer": "koşmak",
+    "clues": ["hızlı", "yarış", "bacaklar", "park"],
+    "decoys": ["yürümek", "araba sürmek", "zıplamak"]
+  },
+  "a2-001": {
+    "answer": "tatil",
+    "clues": ["bavul", "plaj", "otel", "dinlenmek"],
+    "decoys": ["iş gezisi", "hafta sonu", "şezlong"]
+  },
+  "a2-002": {
+    "answer": "kütüphane",
+    "clues": ["ödünç almak", "sessiz", "raflar", "kart"],
+    "decoys": ["kitapçı", "müze", "banka"]
+  },
+  "a2-003": {
+    "answer": "müze",
+    "clues": ["tarih", "tablolar", "bilet", "rehber"],
+    "decoys": ["galeri", "kale", "okul"]
+  },
+  "a2-004": {
+    "answer": "pazar",
+    "clues": ["tezgâhlar", "taze", "sebzeler", "kelepir"],
+    "decoys": ["süpermarket", "bahçe", "panayır"]
+  },
+  "a2-005": {
+    "answer": "banka",
+    "clues": ["para", "hesap", "kart", "kredi"],
+    "decoys": ["cüzdan", "mağaza", "bankamatik"]
+  },
+  "a2-006": {
+    "answer": "postane",
+    "clues": ["pul", "mektup", "koli", "kuyruk"],
+    "decoys": ["posta kutusu", "mağaza", "zarf"]
+  },
+  "a2-007": {
+    "answer": "eczane",
+    "clues": ["ilaç", "reçete", "haplar", "öksürük"],
+    "decoys": ["doktor", "hastane", "süpermarket"]
+  },
+  "a2-008": {
+    "answer": "dişçi",
+    "clues": [
+      {
+        "word": "ağız",
+        "en": "mouth"
+      },
+      "matkap",
+      "diş ağrısı",
+      "koltuk"
+    ],
+    "decoys": [
+      {
+        "word": "doktor",
+        "why": "A doctor may look in your mouth and has a chair, but doesn't use a drill on toothache."
+      },
+      {
+        "word": "kuaför",
+        "why": "At the hairdresser you sit in a big chair, but nobody drills or looks in your mouth."
+      },
+      {
+        "word": "diş fırçası",
+        "why": "A toothbrush goes in your mouth and helps stop toothache, but it is not a person with a drill."
+      }
+    ],
+    "why": "When you have toothache, the dentist looks in your mouth while you sit in a big chair, and may use a drill."
+  },
+  "a2-009": {
+    "answer": "şemsiye",
+    "clues": ["yağmur", "açmak", "ıslak", "sap"],
+    "decoys": ["yağmurluk", "kapı", "çatı"]
+  },
+  "a2-010": {
+    "answer": "fırtına",
+    "clues": ["gök gürültüsü", "şimşek", "rüzgâr", "kara bulutlar"],
+    "decoys": ["yağmur", "havai fişek", "hortum"]
+  },
+  "a2-011": {
+    "answer": "sonbahar",
+    "clues": ["yapraklar", "kahverengi", "eylül", "hasat"],
+    "decoys": ["ağaç", "ilkbahar", "orman"]
+  },
+  "a2-012": {
+    "answer": "ilkbahar",
+    "clues": ["çiçekler", "yeşil", "nisan", "kuşlar"],
+    "decoys": ["bahçe", "yaz", "yuva"]
+  },
+  "a2-013": {
+    "answer": "gökkuşağı",
+    "clues": ["renkler", "damlalar", "güneş", "gökyüzü"],
+    "decoys": ["gün batımı", "bulut", "tablo"]
+  },
+  "a2-014": {
+    "answer": "çöl",
+    "clues": ["kum", "deve", "sıcak", "kuru"],
+    "decoys": ["plaj", "hayvanat bahçesi", "güneş"]
+  },
+  "a2-015": {
+    "answer": "köy",
+    "clues": ["küçük", "sessiz", "çiftlikler", "komşular"],
+    "decoys": ["şehir", "kırsal", "sokak"]
+  },
+  "a2-016": {
+    "answer": "hayvanat bahçesi",
+    "clues": [
+      {
+        "word": "zürafa",
+        "en": "giraffe"
+      },
+      "kafesler",
+      "aslan",
+      "ziyaret etmek"
+    ],
+    "decoys": [
+      {
+        "word": "orman",
+        "why": "A jungle has wild animals such as lions and giraffes, but there are no cages and no visitors' paths."
+      },
+      {
+        "word": "sirk",
+        "why": "A circus has lions in cages and you visit it, but it is a show that moves from town to town."
+      },
+      {
+        "word": "çiftlik",
+        "why": "A farm has animals you can visit, but no lions, no giraffes and no cages."
+      }
+    ],
+    "why": "At the zoo you visit animals such as lions and giraffes, some of them in cages."
+  },
+  "a2-017": {
+    "answer": "çadır",
+    "clues": ["kamp", "uyku tulumu", "orman", "direkler"],
+    "decoys": ["kulübe", "karavan", "kamp ateşi"]
+  },
+  "a2-018": {
+    "answer": "piknik",
+    "clues": ["battaniye", "sepet", "park", "sandviçler"],
+    "decoys": ["öğle yemeği", "oyun parkı", "alışveriş"]
+  },
+  "a2-019": {
+    "answer": "harita",
+    "clues": ["sokaklar", "bulmak", "kuzey", "kaybolmak"],
+    "decoys": ["pusula", "gezi rehberi", "tabela"]
+  },
+  "a2-020": {
+    "answer": "pasaport",
+    "clues": ["sınır", "fotoğraf", "seyahat", "damga"],
+    "decoys": ["bilet", "vize", "kamera"]
+  },
+  "a2-021": {
+    "answer": "gazete",
+    "clues": ["büfe", "okumak", "manşet", "muhabir"],
+    "decoys": ["dergi", "radyo", "kitap"]
+  },
+  "a2-022": {
+    "answer": "e-posta",
+    "clues": ["gelen kutusu", "göndermek", "internet", "adres"],
+    "decoys": ["mektup", "web sitesi", "mesaj"]
+  },
+  "a2-023": {
+    "answer": "kamera",
+    "clues": ["fotoğraf", "lens", "flaş", "tatil"],
+    "decoys": ["telefon", "gözlük", "lamba"]
+  },
+  "a2-024": {
+    "answer": "parti",
+    "clues": ["müzik", "dans", "misafirler", "kutlamak"],
+    "decoys": ["konser", "akşam yemeği", "disko"]
+  },
+  "a2-025": {
+    "answer": "konser",
+    "clues": ["grup", "sahne", "müzik", "biletler"],
+    "decoys": ["tiyatro", "radyo", "festival"]
+  },
+  "a2-026": {
+    "answer": "tiyatro",
+    "clues": ["oyuncu", "sahne", "oyun", "perde"],
+    "decoys": ["sinema", "okul", "sirk"]
+  },
+  "a2-027": {
+    "answer": "sanatçı",
+    "clues": ["boya", "fırça", "resim", "galeri"],
+    "decoys": ["ressam", "fotoğrafçı", "müze"]
+  },
+  "a2-028": {
+    "answer": "pilot",
+    "clues": ["uçak", "kokpit", "uçmak", "üniforma"],
+    "decoys": ["kuş", "astronot", "hostes"]
+  },
+  "a2-029": {
+    "answer": "garson",
+    "clues": ["tepsi", "bahşiş", "sipariş", "restoran"],
+    "decoys": ["aşçı", "taksi şoförü", "menü"]
+  },
+  "a2-030": {
+    "answer": "hemşire",
+    "clues": ["hastane", "iğne", "hasta", "bakım"],
+    "decoys": ["doktor", "anne", "veteriner"]
+  },
+  "a2-031": {
+    "answer": "itfaiyeci",
+    "clues": ["siren", "hortum", "merdiven", "duman"],
+    "decoys": ["bahçıvan", "baca temizleyicisi", "polis"]
+  },
+  "a2-032": {
+    "answer": "tamirci",
+    "clues": ["araba", "motor", "garaj", "aletler"],
+    "decoys": ["şoför", "tesisatçı", "benzin istasyonu"]
+  },
+  "a2-033": {
+    "answer": "kuaför",
+    "clues": ["makas", "tarak", "ayna", "salon"],
+    "decoys": ["makyöz", "terzi", "banyo"]
+  },
+  "a2-034": {
+    "answer": "kahvaltı",
+    "clues": [
+      "sabah",
+      "mısır gevreği",
+      "kızarmış ekmek",
+      {
+        "word": "çay",
+        "en": "tea"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "öğle yemeği",
+        "why": "Lunch is a meal, but in the middle of the day, not cereal in the morning."
+      },
+      {
+        "word": "kafe",
+        "why": "You can have tea and toast in a café, but a café is a place, not a meal."
+      },
+      {
+        "word": "mutfak",
+        "why": "You make toast and tea in the kitchen in the morning, but the kitchen is a room."
+      }
+    ],
+    "why": "Breakfast is the meal in the morning: cereal, toast and, in Turkey, a glass of tea."
+  },
+  "a2-035": {
+    "answer": "tatlı",
+    "clues": ["şekerli", "dondurma", "son", "kaşık"],
+    "decoys": ["atıştırmalık", "şeker", "kahve"]
+  },
+  "a2-036": {
+    "answer": "sebzeler",
+    "clues": ["havuç", "patates", "sağlıklı", "yeşil"],
+    "decoys": ["meyve", "salata", "bahçe"]
+  },
+  "a2-037": {
+    "answer": "peynir",
+    "clues": ["süt", "fare", "delikler", "sandviç"],
+    "decoys": [
+      "yoğurt",
+      {
+        "word": "salam",
+        "en": "salami",
+        "why": "Salami goes in a sandwich with cheese, but it is meat, not milk."
+      },
+      "kedi"
+    ]
+  },
+  "a2-038": {
+    "answer": "bal",
+    "clues": ["arı", "tatlı", "sarı", "kavanoz"],
+    "decoys": ["reçel", "çiçek", "şeker"]
+  },
+  "a2-039": {
+    "answer": "buzdolabı",
+    "clues": ["soğuk", "yiyecek", "mutfak", "kapı"],
+    "decoys": ["dondurucu", "dolap", "fırın"]
+  },
+  "a2-040": {
+    "answer": "çamaşır makinesi",
+    "clues": ["kıyafetler", "kirli", "su", "dönmek"],
+    "decoys": ["bulaşık makinesi", "duş", "gardırop"]
+  },
+  "a2-041": {
+    "answer": "kanepe",
+    "clues": ["salon", "oturmak", "yumuşak", "televizyon"],
+    "decoys": ["koltuk", "yatak", "minder"]
+  },
+  "a2-042": {
+    "answer": "ayna",
+    "clues": ["yansıma", "cam", "banyo", "bakmak"],
+    "decoys": ["pencere", "göl", "fotoğraf"]
+  },
+  "a2-043": {
+    "answer": "merdiven",
+    "clues": ["basamaklar", "yukarı", "aşağı", "kat"],
+    "decoys": [
+      "asansör",
+      {
+        "word": "rampa",
+        "en": "ramp",
+        "why": "A ramp takes you up and down, but it has no steps."
+      },
+      "yürüyen merdiven"
+    ]
+  },
+  "a2-044": {
+    "answer": "komşu",
+    "clues": ["yan ev", "sokak", "merhaba", "ödünç almak"],
+    "decoys": ["arkadaş", "postacı", "ev sahibi"]
+  },
+  "a2-045": {
+    "answer": "arkadaş",
+    "clues": ["güven", "birlikte", "yardım", "eğlence"],
+    "decoys": ["takım", "evcil hayvan", "meslektaş"]
+  },
+  "a2-046": {
+    "answer": "cüzdan",
+    "clues": ["para", "kartlar", "cep", "deri"],
+    "decoys": ["el çantası", "kemer", "banka"]
+  },
+  "a2-047": {
+    "answer": "kol saati",
+    "clues": ["zaman", "bilek", "dakikalar", "pil"],
+    "decoys": ["duvar saati", "bilezik", "telefon"]
+  },
+  "a2-048": {
+    "answer": "kot",
+    "clues": ["mavi", "pantolon", "pamuk", "cepler"],
+    "decoys": ["şort", "gömlek", "ceket"]
+  },
+  "a2-049": {
+    "answer": "güneş gözlüğü",
+    "clues": ["gözler", "plaj", "koyu", "yaz"],
+    "decoys": ["gözlük", "şapka", "güneş kremi"]
+  },
+  "a2-050": {
+    "answer": "yüksek ateş",
+    "clues": ["sıcak", "hasta", "termometre", "yatak"],
+    "decoys": ["soğuk algınlığı", "yaz", "baş ağrısı"]
+  },
+  "a2-051": {
+    "answer": "baş ağrısı",
+    "clues": [
+      {
+        "word": "alın",
+        "en": "forehead"
+      },
+      "stres",
+      "hap",
+      "yüksek sesli"
+    ],
+    "decoys": [
+      {
+        "word": "diş ağrısı",
+        "why": "A toothache hurts and you take a pill, but it is in your teeth, not behind your forehead, and doesn't come from stress."
+      },
+      {
+        "word": "ateş",
+        "en": "fever",
+        "why": "With a fever your forehead is hot and you take a pill, but it is about heat, not stress or noise."
+      },
+      {
+        "word": "gürültü",
+        "en": "noise",
+        "why": "Loud noise brings stress, but it is a sound, not a pain inside your head."
+      }
+    ],
+    "why": "A headache is a pain behind your forehead that comes with stress or loud noise, and you take a pill."
+  },
+  "a2-052": {
+    "answer": "spor salonu",
+    "clues": ["egzersiz", "ağırlıklar", "ter", "formda"],
+    "decoys": ["sauna", "park", "doktor"]
+  },
+  "a2-053": {
+    "answer": "tenis",
+    "clues": ["raket", "file", "kort", "top"],
+    "decoys": ["badminton", "voleybol", "futbol"]
+  },
+  "a2-054": {
+    "answer": "satranç",
+    "clues": ["kral", "kraliçe", "tahta", "hamle"],
+    "decoys": ["iskambil", "kale", "zar"]
+  },
+  "a2-055": {
+    "answer": "hobi",
+    "clues": ["boş zaman", "keyif almak", "biriktirmek", "hafta sonu"],
+    "decoys": ["iş", "tatil", "oyuncak"]
+  },
+  "a2-056": {
+    "answer": "takvim",
+    "clues": ["tarihler", "ay", "plan", "duvar"],
+    "decoys": ["ajanda", "saat", "tarife"]
+  },
+  "a2-057": {
+    "answer": "çalar saat",
+    "clues": ["uyanmak", "çalmak", "yatak", "erken"],
+    "decoys": ["horoz", "telefon", "zil"]
+  },
+  "a2-058": {
+    "answer": "internet",
+    "clues": ["çevrimiçi", "web sitesi", "wifi", "aramak"],
+    "decoys": ["bilgisayar", "kütüphane", "televizyon"]
+  },
+  "a2-059": {
+    "answer": "şifre",
+    "clues": ["gizli", "giriş", "harfler", "hesap"],
+    "decoys": ["anahtar", "kullanıcı adı", "günlük"]
+  },
+  "a2-060": {
+    "answer": "kuyruk",
+    "clues": [
+      "beklemek",
+      {
+        "word": "arka arkaya",
+        "en": "one behind the other"
+      },
+      "insanlar",
+      "sıra"
+    ],
+    "decoys": [
+      {
+        "word": "kalabalık",
+        "why": "A crowd is many people, but they don't stand one behind the other or wait for a turn."
+      },
+      {
+        "word": "trafik sıkışıklığı",
+        "why": "In a traffic jam cars wait one behind the other, but they are cars, not people taking turns."
+      },
+      {
+        "word": "bekleme salonu",
+        "why": "In a waiting room people wait for their turn, but they sit, not stand one behind the other."
+      }
+    ],
+    "why": "In a queue people wait one behind the other until it is their turn. In Turkish, sıra means both line and turn."
+  },
+  "a2-061": {
+    "answer": "trafik sıkışıklığı",
+    "clues": ["arabalar", "yavaş", "iş çıkışı", "korna"],
+    "decoys": ["otoyol", "kaza", "otopark"]
+  },
+  "a2-062": {
+    "answer": "köprü",
+    "clues": ["nehir", "geçmek", "üstünden", "inşa etmek"],
+    "decoys": ["tekne", "tünel", "feribot"]
+  },
+  "a2-063": {
+    "answer": "liman",
+    "clues": [
+      "gemiler",
+      {
+        "word": "iskele",
+        "en": "pier"
+      },
+      "balıkçılar",
+      "deniz"
+    ],
+    "decoys": [
+      {
+        "word": "plaj",
+        "why": "The beach is by the sea, but ships don't stop there and there is no pier."
+      },
+      {
+        "word": "deniz feneri",
+        "why": "A lighthouse helps ships by the sea, but it is a tower, not a place where boats stay."
+      },
+      {
+        "word": "ada",
+        "why": "An island is in the sea and has fishermen, but it is land, not the place where ships tie up."
+      }
+    ],
+    "why": "A harbour by the sea has piers where ships tie up and fishermen land their fish."
+  },
+  "a2-064": {
+    "answer": "kale",
+    "clues": ["kral", "kule", "surlar", "eski"],
+    "decoys": ["saray", "deniz feneri", "hapishane"]
+  },
+  "a2-065": {
+    "answer": "ofis",
+    "clues": ["masa", "bilgisayar", "patron", "iş"],
+    "decoys": ["okul", "fabrika", "yatak odası"]
+  },
+  "a2-066": {
+    "answer": "patron",
+    "clues": ["müdür", "karar vermek", "çalışanlar", "ofis"],
+    "decoys": ["meslektaş", "kral", "öğretmen"]
+  },
+  "a2-067": {
+    "answer": "sınav",
+    "clues": ["test", "geçmek", "ders çalışmak", "gergin"],
+    "decoys": ["ödev", "mülakat", "direksiyon dersi"]
+  },
+  "a2-068": {
+    "answer": "üniversite",
+    "clues": ["öğrenciler", "ders", "diploma", "profesör"],
+    "decoys": ["okul", "kütüphane", "konferans"]
+  },
+  "a2-069": {
+    "answer": "üniforma",
+    "clues": ["aynı", "okul", "polis", "giymek"],
+    "decoys": ["kostüm", "takım elbise", "rozet"]
+  },
+  "a2-070": {
+    "answer": "asansör",
+    "clues": ["katlar", "düğme", "yukarı", "bina"],
+    "decoys": ["merdiven", "yürüyen merdiven", "kapı zili"]
+  },
+  "a2-071": {
+    "answer": "seyahat etmek",
+    "clues": ["bavul", "yurt dışı", "bilet", "yolculuk"],
+    "decoys": ["taşınmak", "işe gidip gelmek", "eşya toplamak"]
+  },
+  "a2-072": {
+    "answer": "yıkamak",
+    "clues": ["sabun", "su", "kirli", "temiz"],
+    "decoys": ["yüzmek", "silmek", "yağmur"]
+  },
+  "a2-073": {
+    "answer": "satın almak",
+    "clues": ["mağaza", "ödemek", "fiyat", "para"],
+    "decoys": ["satmak", "harcamak", "ödünç almak"]
+  },
+  "a2-074": {
+    "answer": "boyamak",
+    "clues": ["fırça", "renkler", "duvar", "resim"],
+    "decoys": ["çizmek", "temizlemek", "süslemek"]
+  },
+  "a2-075": {
+    "answer": "şarkı söylemek",
+    "clues": [
+      {
+        "word": "melodi",
+        "en": "melody"
+      },
+      "ses",
+      "koro",
+      "yüksek sesle"
+    ],
+    "decoys": [
+      {
+        "word": "bağırmak",
+        "why": "You shout loud with your voice, but you don't shout a melody in a choir."
+      },
+      {
+        "word": "ıslık çalmak",
+        "why": "You whistle a melody loud, but without words and without your voice."
+      },
+      {
+        "word": "dinlemek",
+        "why": "You listen to a choir and a melody, but you use your ears, not your voice."
+      }
+    ],
+    "why": "You sing a melody with your voice, loud or soft, alone or in a choir."
+  },
+  "a2-076": {
+    "answer": "dans etmek",
+    "clues": ["müzik", "parti", "ayaklar", "partner"],
+    "decoys": ["zıplamak", "şarkı söylemek", "yürümek"]
+  },
+  "a2-077": {
+    "answer": "gülmek",
+    "clues": ["şaka", "komik", "gülümsemek", "yüksek sesle"],
+    "decoys": ["kıkırdamak", "bağırmak", "alkışlamak"]
+  },
+  "a2-078": {
+    "answer": "ağlamak",
+    "clues": ["gözyaşları", "üzgün", "bebek", "gözler"],
+    "decoys": ["gülmek", "uyumak", "çığlık atmak"]
+  },
+  "a2-079": {
+    "answer": "beklemek",
+    "clues": ["kuyruk", "otobüs durağı", "sabırlı", "dakikalar"],
+    "decoys": ["acele etmek", "ayakta durmak", "oturmak"]
+  },
+  "a2-080": {
+    "answer": "öğrenmek",
+    "clues": ["okul", "yeni", "ders çalışmak", "ders"],
+    "decoys": ["öğretmek", "okumak", "unutmak"]
+  },
+  "a2-081": {
+    "answer": "unutmak",
+    "clues": ["hatırlamak", "anahtar", "isim", "hafıza"],
+    "decoys": ["kaybetmek", "öğrenmek", "karıştırmak"]
+  },
+  "a2-082": {
+    "answer": "ödünç almak",
+    "clues": [
+      {
+        "word": "geçici",
+        "en": "temporary"
+      },
+      "kütüphane",
+      "geri vermek",
+      "kitap"
+    ],
+    "decoys": [
+      {
+        "word": "iade etmek",
+        "why": "You return a book to the library, but returning is only the giving back, not the taking."
+      },
+      {
+        "word": "kiralamak",
+        "why": "You rent something for a short time and give it back, but you pay for it, not like a library."
+      },
+      {
+        "word": "çalmak",
+        "why": "You take a book, but you never give it back."
+      }
+    ],
+    "why": "You borrow a book from the library for a short, temporary time, and then you give it back."
+  },
+  "a2-083": {
+    "answer": "kutlamak",
+    "clues": ["doğum günü", "parti", "pasta", "tebrikler"],
+    "decoys": ["davet etmek", "fırınlamak", "dans etmek"]
+  },
+  "a2-084": {
+    "answer": "sürmek",
+    "clues": ["araba", "ehliyet", "yol", "direksiyon"],
+    "decoys": ["binmek", "park etmek", "tamir etmek"]
+  },
+  "a2-085": {
+    "answer": "uçmak",
+    "clues": ["uçak", "kanatlar", "gökyüzü", "kuş"],
+    "decoys": ["zıplamak", "süzülmek", "seyahat etmek"]
+  },
+  "a2-086": {
+    "answer": "tırmanmak",
+    "clues": ["dağ", "ip", "ağaç", "yukarı"],
+    "decoys": ["yürüyüş yapmak", "düşmek", "zıplamak"]
+  },
+  "a2-087": {
+    "answer": "inşa etmek",
+    "clues": ["ev", "tuğlalar", "vinç", "duvar"],
+    "decoys": ["boyamak", "tamir etmek", "tasarlamak"]
+  },
+  "a2-088": {
+    "answer": "onarmak",
+    "clues": ["bozuk", "aletler", "tamirci", "tamir etmek"],
+    "decoys": ["kırmak", "değiştirmek", "inşa etmek"]
+  },
+  "a2-089": {
+    "answer": "dinlemek",
+    "clues": ["müzik", "kulaklar", "radyo", "sessiz"],
+    "decoys": ["duymak", "şarkı söylemek", "dans etmek"]
+  },
+  "a2-090": {
+    "answer": "ziyaret etmek",
+    "clues": ["büyükanne ve büyükbaba", "müze", "misafir", "hastane"],
+    "decoys": ["davet etmek", "kalmak", "aramak"]
+  },
+  "a2-091": {
+    "answer": "yazmak",
+    "clues": ["kalem", "mektup", "kâğıt", "kelimeler"],
+    "decoys": [
+      "okumak",
+      "çizmek",
+      {
+        "word": "imzalamak",
+        "en": "sign",
+        "why": "You sign a letter on paper with a pen, but you only put your name, not words."
+      }
+    ]
+  },
+  "a2-092": {
+    "answer": "eşya toplamak",
+    "clues": ["bavul", "kıyafetler", "gezi", "çanta"],
+    "decoys": ["taşımak", "giyinmek", "seyahat etmek"]
+  },
+  "a2-093": {
+    "answer": "kazanmak",
+    "clues": ["ödül", "oyun", "birinci", "kaybetmek"],
+    "decoys": ["bitirmek", "oynamak", "sayı yapmak"]
+  },
+  "a2-094": {
+    "answer": "büyümek",
+    "clues": ["tohum", "bitki", "uzun", "su"],
+    "decoys": ["tohum ekmek", "çiçek açmak", "tırmanmak"]
+  },
+  "a2-095": {
+    "answer": "saklanmak",
+    "clues": ["aramak", "sır", "arkasında", "bulmak"],
+    "decoys": ["kaçmak", "bakmak", "tutmak"]
+  },
+  "a2-096": {
+    "answer": "kızgın",
+    "clues": ["bağırmak", "kırmızı yüz", "kavga", "kırgın"],
+    "decoys": ["üzgün", "gürültülü", "utanmış"]
+  },
+  "a2-097": {
+    "answer": "üzgün",
+    "clues": ["gözyaşları", "ağlamak", "tek başına", "kötü haber"],
+    "decoys": ["yalnız", "yorgun", "korkmuş"]
+  },
+  "a2-098": {
+    "answer": "korkmuş",
+    "clues": ["karanlık", "örümcek", "çığlık atmak", "titremek"],
+    "decoys": ["üşümüş", "şaşırmış", "gergin"]
+  },
+  "a2-099": {
+    "answer": "sıkılmış",
+    "clues": ["hiçbir şey", "esnemek", "uzun", "yağmurlu gün"],
+    "decoys": ["yorgun", "tembel", "ıslak"]
+  },
+  "a2-100": {
+    "answer": "meşgul",
+    "clues": ["iş", "zaman yok", "bir sürü şey", "ajanda"],
+    "decoys": ["yorgun", "stresli", "geç kalmış"]
+  },
+  "a2-101": {
+    "answer": "yalnız",
+    "clues": ["tek başına", "arkadaşsız", "sessiz", "özlemek"],
+    "decoys": ["sıkılmış", "üzgün", "utangaç"]
+  },
+  "a2-102": {
+    "answer": "gururlu",
+    "clues": ["kazanmak", "madalya", "anne baba", "başarı"],
+    "decoys": ["mutlu", "ünlü", "zengin"]
+  },
+  "a2-103": {
+    "answer": "gergin",
+    "clues": ["sınav", "mülakat", "titremek", "kalp"],
+    "decoys": ["korkmuş", "üşümüş", "hazır"]
+  },
+  "a2-104": {
+    "answer": "pahalı",
+    "clues": ["fiyat", "zengin", "para", "lüks"],
+    "decoys": ["ucuz", "değerli", "güzel"]
+  },
+  "a2-105": {
+    "answer": "ucuz",
+    "clues": ["düşük fiyat", "indirim", "kelepir", "az para"],
+    "decoys": ["bedava", "fakir", "eski"]
+  },
+  "a2-106": {
+    "answer": "tehlikeli",
+    "clues": ["kaza", "yangın", "dikkatli", "uyarı"],
+    "decoys": ["sıcak", "vahşi", "yasa dışı"]
+  },
+  "a2-107": {
+    "answer": "sağlıklı",
+    "clues": ["sebzeler", "spor", "uyku", "doktor"],
+    "decoys": ["formda", "güçlü", "hasta"]
+  },
+  "a2-108": {
+    "answer": "lezzetli",
+    "clues": ["tat", "yemek", "restoran", "nefis"],
+    "decoys": ["tatlı", "aç", "pahalı"]
+  },
+  "a2-109": {
+    "answer": "gürültülü",
+    "clues": ["yüksek sesli", "komşular", "trafik", "kulaklar"],
+    "decoys": ["kalabalık", "yoğun", "kızgın"]
+  },
+  "a2-110": {
+    "answer": "sessiz",
+    "clues": [
+      "kütüphane",
+      "fısıldamak",
+      {
+        "word": "sus",
+        "en": "shush, be quiet!"
+      },
+      "gece"
+    ],
+    "decoys": [
+      {
+        "word": "karanlık",
+        "why": "The night is dark, but dark is about light, not sound."
+      },
+      {
+        "word": "boş",
+        "why": "An empty library is silent, but empty is about people, not sound."
+      },
+      {
+        "word": "sakin",
+        "why": "A calm night is quiet, but calm is about peace more than sound."
+      }
+    ],
+    "why": "A library or the night is quiet: people whisper or tell you to shush."
+  },
+  "a2-111": {
+    "answer": "kirli",
+    "clues": ["çamur", "yıkamak", "toz", "temiz"],
+    "decoys": ["ıslak", "tozlu", "eski"]
+  },
+  "a2-112": {
+    "answer": "boş",
+    "clues": ["hiçbir şey", "buzdolabı", "bardak", "dolu"],
+    "decoys": ["temiz", "aç", "açık"]
+  },
+  "a2-113": {
+    "answer": "kalabalık",
+    "clues": ["insanlar", "otobüs", "dolu", "itmek"],
+    "decoys": ["yoğun", "gürültülü", "popüler"]
+  },
+  "a2-114": {
+    "answer": "ünlü",
+    "clues": ["yıldız", "herkes", "bilinen", "imza"],
+    "decoys": ["zengin", "popüler", "önemli"]
+  },
+  "a2-115": {
+    "answer": "güçlü",
+    "clues": ["kaslar", "ağır", "kaldırmak", "kuvvet"],
+    "decoys": ["büyük", "sağlam", "formda"]
+  },
+  "a2-116": {
+    "answer": "hızlı",
+    "clues": ["çabuk", "yarış", "sürat", "araba"],
+    "decoys": ["erken", "tehlikeli", "yeni"]
+  },
+  "a2-117": {
+    "answer": "sıcak",
+    "clues": ["güneş", "battaniye", "çay", "rahat"],
+    "decoys": [
+      {
+        "word": "kaynar",
+        "en": "boiling",
+        "why": "Tea is made with boiling water, but boiling is too hot to feel cosy."
+      },
+      "yumuşak",
+      "tatlı"
+    ]
+  },
+  "a2-118": {
+    "answer": "ıslak",
+    "clues": ["yağmur", "su", "havlu", "kuru"],
+    "decoys": ["soğuk", "temiz", "kirli"]
+  },
+  "a2-119": {
+    "answer": "karanlık",
+    "clues": ["gece", "siyah", "ışık", "gölge"],
+    "decoys": ["gri", "sessiz", "soğuk"]
+  },
+  "a2-120": {
+    "answer": "şanslı",
+    "clues": ["dört yapraklı yonca", "kazanmak", "tesadüf", "piyango"],
+    "decoys": ["zengin", "mutlu", "akıllı"]
+  },
+  "a2-121": {
+    "answer": "kral",
+    "clues": [
+      "taç",
+      "saray",
+      {
+        "word": "kale",
+        "en": "castle"
+      },
+      "taht"
+    ],
+    "decoys": [
+      {
+        "word": "prens",
+        "why": "A prince lives in a palace or a castle, but he has no throne yet."
+      },
+      {
+        "word": "cumhurbaşkanı",
+        "why": "A president runs a country and lives in a palace, but has no crown or throne."
+      },
+      {
+        "word": "satranç",
+        "why": "Chess has a king and a castle, but no palace or real throne."
+      }
+    ],
+    "why": "A king wears a crown, sits on a throne and lives in a palace or a castle."
+  },
+  "a2-122": {
+    "answer": "hediye",
+    "clues": ["paketlemek", "kurdele", "sürpriz", "vermek"],
+    "decoys": ["parti", "mektup", "çiçekler"]
+  },
+  "a2-123": {
+    "answer": "düğün",
+    "clues": ["gelin", "yüzük", "evli", "misafirler"],
+    "decoys": ["nişan", "doğum günü", "balayı"]
+  },
+  "a2-124": {
+    "answer": "garaj",
+    "clues": ["araba", "kapı", "aletler", "ev"],
+    "decoys": ["otopark", "kulübe", "atölye"]
+  },
+  "a2-125": {
+    "answer": "mektup",
+    "clues": ["zarf", "pul", "postacı", "yazmak"],
+    "decoys": ["kartpostal", "e-posta", "koli"]
+  },
+  "a2-126": {
+    "answer": "bavul",
+    "clues": ["seyahat", "tekerlekler", "eşya toplamak", "kıyafetler"],
+    "decoys": ["sırt çantası", "gardırop", "bagaj arabası"]
+  },
+  "a2-127": {
+    "answer": "bilet",
+    "clues": ["tren", "sinema", "satın almak", "koltuk"],
+    "decoys": ["fiş", "pasaport", "rezervasyon"]
+  },
+  "a2-128": {
+    "answer": "fotoğraf",
+    "clues": ["kamera", "gülümsemek", "albüm", "resim"],
+    "decoys": ["tablo", "ayna", "video"]
+  },
+  "a2-129": {
+    "answer": "şarkıcı",
+    "clues": ["ses", "mikrofon", "şarkı", "sahne"],
+    "decoys": ["oyuncu", "gitarist", "radyo"]
+  },
+  "a2-130": {
+    "answer": "oyun",
+    "clues": [
+      "oynamak",
+      "kurallar",
+      "kazanmak",
+      {
+        "word": "rakip",
+        "en": "opponent"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "spor",
+        "why": "A sport has opponents, rules and winners, but it is physical; a game is wider."
+      },
+      {
+        "word": "oyuncak",
+        "why": "You play with a toy, but it has no rules, no opponents and nobody wins."
+      },
+      {
+        "word": "yarışma",
+        "why": "A competition has rules, opponents and winners, but it can be singing or cooking, not playing."
+      }
+    ],
+    "why": "In a game you play against an opponent by the rules, and somebody wins."
+  },
+  "a2-131": {
+    "answer": "sandviç",
+    "clues": [
+      "ekmek",
+      {
+        "word": "peynir",
+        "en": "cheese"
+      },
+      "öğle yemeği",
+      "dilim"
+    ],
+    "decoys": [
+      {
+        "word": "kızarmış ekmek",
+        "why": "Toast is a slice of bread, but there is no cheese inside."
+      },
+      {
+        "word": "salata",
+        "why": "A salad can have cheese and be a lunch, but it has no bread."
+      },
+      {
+        "word": "hamburger",
+        "why": "A burger has bread and is eaten for lunch, but it has a round bun, not slices."
+      }
+    ],
+    "why": "A sandwich is two slices of bread with cheese inside, often for lunch."
+  },
+  "a2-132": {
+    "answer": "salata",
+    "clues": ["marul", "domates", "kâse", "sağlıklı"],
+    "decoys": ["çorba", "sebzeler", "meyve"]
+  },
+  "a2-133": {
+    "answer": "oyuncak",
+    "clues": ["çocuk", "oynamak", "bebek", "mağaza"],
+    "decoys": ["oyun", "evcil hayvan", "hediye"]
+  },
+  "a2-134": {
+    "answer": "evcil hayvan",
+    "clues": ["kedi", "köpek", "beslemek", "yuva"],
+    "decoys": ["çiftlik hayvanı", "oyuncak", "veteriner"]
+  },
+  "a2-135": {
+    "answer": "mağara",
+    "clues": ["karanlık", "kaya", "yarasa", "içeri"],
+    "decoys": ["tünel", "gece", "maden"]
+  },
+  "a2-136": {
+    "answer": "şelale",
+    "clues": ["uçurum", "gürültülü", "nehir", "kayalar"],
+    "decoys": ["kanyon", "dağ", "baraj"]
+  },
+  "a2-137": {
+    "answer": "deniz feneri",
+    "clues": [
+      {
+        "word": "dalgalar",
+        "en": "waves"
+      },
+      "gece",
+      "kule",
+      "gemiler"
+    ],
+    "decoys": [
+      {
+        "word": "liman",
+        "why": "A harbour has waves and ships, but it is not a tower that shines at night."
+      },
+      {
+        "word": "ay",
+        "why": "The moon shines over the waves at night, but it is not a tower."
+      },
+      {
+        "word": "kale",
+        "why": "A castle has towers, but it doesn't shine at night for ships."
+      }
+    ],
+    "why": "A lighthouse is a tower above the waves that shines at night for the ships."
+  },
+  "a2-138": {
+    "answer": "anaokulu",
+    "clues": ["çocuklar", "oynamak", "küçük", "öğretmen"],
+    "decoys": ["oyun parkı", "okul", "aile"]
+  },
+  "a2-139": {
+    "answer": "hafta sonu",
+    "clues": ["cumartesi", "pazar", "boş", "uyumak"],
+    "decoys": ["tatil", "gece", "parti"]
+  },
+  "a2-140": {
+    "answer": "misafir",
+    "clues": ["ziyaret etmek", "davet etmek", "otel", "hoş geldiniz"],
+    "decoys": ["turist", "ev sahibi", "arkadaş"]
+  },
+  "a2-141": {
+    "answer": "kask",
+    "clues": ["kafa", "bisiklet", "güvenli", "sert"],
+    "decoys": ["şapka", "emniyet kemeri", "zil"]
+  },
+  "a2-142": {
+    "answer": "deniz",
+    "clues": ["dalgalar", "tuz", "mavi", "gemi"],
+    "decoys": ["göl", "gökyüzü", "nehir"]
+  },
+  "a2-143": {
+    "answer": "ateş",
+    "clues": ["duman", "sıcak", "odun", "alevler"],
+    "decoys": ["güneş", "mum", "baca"]
+  },
+  "a2-144": {
+    "answer": "rüzgâr",
+    "clues": ["esmek", "uçurtma", "fırtına", "yapraklar"],
+    "decoys": ["yağmur", "hava", "vantilatör"]
+  },
+  "a2-145": {
+    "answer": "yıldız",
+    "clues": ["gökyüzü", "gece", "parlamak", "küçük"],
+    "decoys": ["ay", "uçak", "mum"]
+  },
+  "a2-146": {
+    "answer": "buz",
+    "clues": ["soğuk", "donmuş", "kaygan", "paten"],
+    "decoys": ["kar", "cam", "zemin"]
+  },
+  "a2-147": {
+    "answer": "oyun parkı",
+    "clues": [
+      "salıncak",
+      "kaydırak",
+      "çocuklar",
+      {
+        "word": "kum havuzu",
+        "en": "sandpit"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "bahçe",
+        "why": "A garden can have a swing and a sandpit for children, but no slide."
+      },
+      {
+        "word": "okul",
+        "why": "A school has children and a yard, but not swings and slides."
+      },
+      {
+        "word": "lunapark",
+        "why": "A funfair has slides and rides for children, but no sandpit, and you pay for every ride."
+      }
+    ],
+    "why": "A playground has swings, a slide and a sandpit for children."
+  },
+  "a2-148": {
+    "answer": "süpermarket",
+    "clues": ["alışveriş arabası", "raflar", "yiyecek", "kasa"],
+    "decoys": ["pazar", "depo", "mutfak"]
+  },
+  "a2-149": {
+    "answer": "turist",
+    "clues": ["kamera", "harita", "gezmek", "yabancı"],
+    "decoys": ["rehber", "gezgin", "fotoğrafçı"]
+  },
+  "a2-150": {
+    "answer": "otel",
+    "clues": ["oda", "resepsiyon", "anahtar", "gece"],
+    "decoys": ["pansiyon", "ev", "hastane"]
+  },
+  "b1-001": {
+    "answer": "mülakat",
+    "clues": ["iş", "sorular", "gergin", "özgeçmiş"],
+    "decoys": ["sınav", "başvuru", "sohbet"]
+  },
+  "b1-002": {
+    "answer": "maaş",
+    "clues": ["aylık", "iş", "banka hesabı", "zam"],
+    "decoys": ["harçlık", "kira", "bahşiş"]
+  },
+  "b1-003": {
+    "answer": "seçim",
+    "clues": ["oy", "adaylar", "meclis", "kampanya"],
+    "decoys": ["referandum", "yarışma", "reklam"]
+  },
+  "b1-004": {
+    "answer": "kirlilik",
+    "clues": ["duman", "kirli", "fabrikalar", "hava"],
+    "decoys": ["sis", "trafik", "sanayi"]
+  },
+  "b1-005": {
+    "answer": "iklim",
+    "clues": ["hava", "ısınma", "sıcaklık", "değişiklik"],
+    "decoys": ["mevsim", "termometre", "hava tahmini"]
+  },
+  "b1-006": {
+    "answer": "geri dönüşüm",
+    "clues": ["şişeler", "kâğıt", "çöp kutuları", "çevre"],
+    "decoys": ["çöp", "doğa", "temizlik"]
+  },
+  "b1-007": {
+    "answer": "enerji",
+    "clues": ["elektrik", "güneş", "rüzgâr", "güç"],
+    "decoys": ["hava", "pil", "ışık"]
+  },
+  "b1-008": {
+    "answer": "deprem",
+    "clues": ["sallanmak", "yer", "binalar", "hasar"],
+    "decoys": ["fırtına", "patlama", "yanardağ"]
+  },
+  "b1-009": {
+    "answer": "yanardağ",
+    "clues": [
+      "lav",
+      {
+        "word": "krater",
+        "en": "crater"
+      },
+      "püskürmek",
+      "kül"
+    ],
+    "decoys": [
+      {
+        "word": "ateş",
+        "why": "A fire makes ash, but it has no crater and doesn't erupt."
+      },
+      {
+        "word": "göktaşı",
+        "en": "meteorite",
+        "why": "A meteorite leaves a crater when it hits the ground, but it falls from the sky and doesn't erupt with lava and ash."
+      },
+      {
+        "word": "gayzer",
+        "why": "A geyser erupts out of the ground, but it throws hot water, not lava and ash."
+      }
+    ],
+    "why": "A volcano erupts from its crater, pouring lava and throwing ash."
+  },
+  "b1-010": {
+    "answer": "sel",
+    "clues": ["su", "nehir", "yağmur", "evler"],
+    "decoys": ["fırtına", "şelale", "sızıntı"]
+  },
+  "b1-011": {
+    "answer": "kuraklık",
+    "clues": ["kuru", "yağmursuz", "ekinler", "yaz"],
+    "decoys": ["çöl", "sıcak hava dalgası", "hasat"]
+  },
+  "b1-012": {
+    "answer": "gezegen",
+    "clues": ["Dünya", "uzay", "yörünge", "Mars"],
+    "decoys": ["ay", "yıldız", "uydu"]
+  },
+  "b1-013": {
+    "answer": "deney",
+    "clues": ["bilim insanı", "laboratuvar", "test", "sonuç"],
+    "decoys": ["sınav", "icat", "araştırma"]
+  },
+  "b1-014": {
+    "answer": "icat",
+    "clues": ["ampul", "yeni", "fikir", "patent"],
+    "decoys": ["keşif", "tasarım", "moda"]
+  },
+  "b1-015": {
+    "answer": "teknoloji",
+    "clues": ["bilgisayarlar", "modern", "dijital", "gelişme"],
+    "decoys": ["bilim", "internet", "elektrik"]
+  },
+  "b1-016": {
+    "answer": "ameliyat",
+    "clues": ["cerrah", "hastane", "narkoz", "yara izi"],
+    "decoys": ["yaralanma", "tedavi", "kontrol"]
+  },
+  "b1-017": {
+    "answer": "diyet",
+    "clues": ["kilo vermek", "sağlıklı", "kaloriler", "yemek"],
+    "decoys": ["spor", "menü", "tarif"]
+  },
+  "b1-018": {
+    "answer": "stres",
+    "clues": ["baskı", "iş", "endişe", "yorgun"],
+    "decoys": ["bitkinlik", "son tarih", "korku"]
+  },
+  "b1-019": {
+    "answer": "alerji",
+    "clues": ["hapşırmak", "kuruyemiş", "polen", "tepki"],
+    "decoys": ["soğuk algınlığı", "ilkbahar", "zehir"]
+  },
+  "b1-020": {
+    "answer": "yaralanma",
+    "clues": ["kaza", "incinmek", "sargı", "spor"],
+    "decoys": ["hastalık", "ağrı", "ilk yardım"]
+  },
+  "b1-021": {
+    "answer": "belgesel",
+    "clues": ["film", "gerçekler", "doğa", "televizyon"],
+    "decoys": ["haberler", "çizgi film", "ders kitabı"]
+  },
+  "b1-022": {
+    "answer": "reklam",
+    "clues": ["ürün", "satmak", "afiş", "televizyon"],
+    "decoys": ["vitrin", "duyuru", "marka"]
+  },
+  "b1-023": {
+    "answer": "roman",
+    "clues": ["yazar", "bölümler", "hikâye", "karakterler"],
+    "decoys": ["şiir", "film", "günlük"]
+  },
+  "b1-024": {
+    "answer": "yazar",
+    "clues": ["kitap", "yazmak", "yayınevi", "okurlar"],
+    "decoys": ["muhabir", "kitapçı", "editör"]
+  },
+  "b1-025": {
+    "answer": "muhabir",
+    "clues": ["gazete", "röportaj", "makale", "haber"],
+    "decoys": ["yazar", "fotoğrafçı", "politikacı"]
+  },
+  "b1-026": {
+    "answer": "seyirciler",
+    "clues": ["tiyatro", "alkışlamak", "izlemek", "koltuklar"],
+    "decoys": ["oyuncu", "kalabalık", "alkış"]
+  },
+  "b1-027": {
+    "answer": "ünlü",
+    "clues": ["meşhur", "hayranlar", "paparazziler", "kırmızı halı"],
+    "decoys": [
+      {
+        "word": "manken",
+        "en": "model",
+        "why": "A model walks the red carpet and paparazzi take photos, but most models are not famous and have no fans."
+      },
+      "fotoğrafçı",
+      "politikacı"
+    ]
+  },
+  "b1-028": {
+    "answer": "festival",
+    "clues": ["müzik", "çadırlar", "yaz", "kalabalıklar"],
+    "decoys": ["konser", "kamp", "karnaval"]
+  },
+  "b1-029": {
+    "answer": "sergi",
+    "clues": ["galeri", "tablolar", "açılış", "ziyaretçiler"],
+    "decoys": ["müze", "müzayede", "atölye"]
+  },
+  "b1-030": {
+    "answer": "orkestra",
+    "clues": ["keman", "şef", "konser", "müzisyenler"],
+    "decoys": ["grup", "koro", "opera"]
+  },
+  "b1-031": {
+    "answer": "komedi",
+    "clues": ["komik", "gülmek", "şakalar", "sahne"],
+    "decoys": ["trajedi", "sirk", "parti"]
+  },
+  "b1-032": {
+    "answer": "arkadaşlık",
+    "clues": ["güven", "sadık", "paylaşmak", "yıllar"],
+    "decoys": ["evlilik", "takım", "ortaklık"]
+  },
+  "b1-033": {
+    "answer": "kıskançlık",
+    "clues": ["haset", "partner", "kızgın", "başkası"],
+    "decoys": ["aşk", "öfke", "rekabet"]
+  },
+  "b1-034": {
+    "answer": "hırs",
+    "clues": ["hedef", "kariyer", "başarı", "hayal"],
+    "decoys": ["umut", "plan", "yetenek"]
+  },
+  "b1-035": {
+    "answer": "başarı",
+    "clues": ["kazanmak", "elde etmek", "hedef", "gururlu"],
+    "decoys": ["şans", "zafer", "çaba"]
+  },
+  "b1-036": {
+    "answer": "başarısızlık",
+    "clues": ["pes etmek", "hata", "kaybetmek", "tekrar denemek"],
+    "decoys": ["hayal kırıklığı", "yenilgi", "pratik"]
+  },
+  "b1-037": {
+    "answer": "cesaret",
+    "clues": ["cesur", "korku", "kahraman", "risk"],
+    "decoys": ["tehlike", "güç", "macera"]
+  },
+  "b1-038": {
+    "answer": "dürüstlük",
+    "clues": ["gerçek", "yalan", "güven", "açık"],
+    "decoys": ["sadakat", "sır", "söz"]
+  },
+  "b1-039": {
+    "answer": "sabır",
+    "clues": ["beklemek", "sakin", "yavaş", "gergin"],
+    "decoys": ["bekleme salonu", "can sıkıntısı", "gecikme"]
+  },
+  "b1-040": {
+    "answer": "pişmanlık",
+    "clues": ["üzgünüm", "hata", "geçmiş", "keşke"],
+    "decoys": ["özür", "anı", "suçluluk"]
+  },
+  "b1-041": {
+    "answer": "alışkanlık",
+    "clues": ["her gün", "rutin", "sigara içmek", "bırakmak"],
+    "decoys": ["hobi", "bağımlılık", "kural"]
+  },
+  "b1-042": {
+    "answer": "karar",
+    "clues": [
+      "seçmek",
+      "seçenekler",
+      {
+        "word": "yol ayrımı",
+        "en": "crossroads, a point where you must choose"
+      },
+      "önemli"
+    ],
+    "decoys": [
+      {
+        "word": "seçim",
+        "why": "A choice is between options, but it is what you pick, not the moment of deciding."
+      },
+      {
+        "word": "fikir",
+        "why": "An opinion is important, but it is what you think, not what you decide."
+      },
+      {
+        "word": "plan",
+        "why": "A plan is important and follows a decision, but it is the steps after."
+      }
+    ],
+    "why": "A decision is when you stand at a crossroads and choose between options; it is often important."
+  },
+  "b1-043": {
+    "answer": "fikir",
+    "clues": ["düşünmek", "katılmak", "katılmamak", "görüş"],
+    "decoys": ["gerçek", "tartışma", "oy"]
+  },
+  "b1-044": {
+    "answer": "tartışma",
+    "clues": ["kavga", "bağırmak", "anlaşamamak", "kızgın"],
+    "decoys": ["görüşme", "savaş", "münazara"]
+  },
+  "b1-045": {
+    "answer": "özür",
+    "clues": ["üzgünüm", "affetmek", "hata", "yanlış"],
+    "decoys": ["bahane", "pişmanlık", "ceza"]
+  },
+  "b1-046": {
+    "answer": "söz",
+    "clues": [
+      "tutmak",
+      "bozmak",
+      {
+        "word": "vermek",
+        "en": "give"
+      },
+      "gelecek"
+    ],
+    "decoys": [
+      {
+        "word": "plan",
+        "why": "A plan is about the future, but you don't give, keep or break a plan like a promise."
+      },
+      {
+        "word": "sözleşme",
+        "why": "A contract is a promise you can keep or break, but you sign it on paper; you don't just give it."
+      },
+      {
+        "word": "dilek",
+        "why": "You make a wish (dilek tutmak) about the future, but you don't give it or break it."
+      }
+    ],
+    "why": "You give a promise (söz vermek) about the future; then you keep it or you break it. Söz also means word."
+  },
+  "b1-047": {
+    "answer": "tavsiye",
+    "clues": [
+      "ipuçları",
+      "önermek",
+      "yardım",
+      {
+        "word": "bence",
+        "en": "I think, in my view"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "emir",
+        "why": "An order tells you what to do, but you must do it; it is not just what someone thinks."
+      },
+      {
+        "word": "tarif",
+        "why": "A recipe gives tips on what to do in the kitchen, but it is instructions for one dish, not help with your life."
+      },
+      {
+        "word": "kural",
+        "why": "A rule tells you what to do, but it is not a suggestion or someone's personal view."
+      }
+    ],
+    "why": "Advice is help when someone suggests what you should do, with useful tips, often starting with 'bence' (I think)."
+  },
+  "b1-048": {
+    "answer": "dedikodu",
+    "clues": ["söylentiler", "konuşmak", "komşular", "sırlar"],
+    "decoys": ["haber", "sohbet", "yalan"]
+  },
+  "b1-049": {
+    "answer": "boşanma",
+    "clues": ["evlilik", "son", "avukat", "ayrılmak"],
+    "decoys": ["ayrılık", "düğün", "tartışma"]
+  },
+  "b1-050": {
+    "answer": "saygı",
+    "clues": ["kibar", "büyükler", "değer", "hayran olmak"],
+    "decoys": ["korku", "sevgi", "görgü"]
+  },
+  "b1-051": {
+    "answer": "lisans",
+    "clues": ["üniversite", "mezun olmak", "öğrenci", "yıllar"],
+    "decoys": ["sertifika", "diploma", "sınav"]
+  },
+  "b1-052": {
+    "answer": "burs",
+    "clues": ["para", "okumak", "üniversite", "yetenekli"],
+    "decoys": ["maaş", "kredi", "ödül"]
+  },
+  "b1-053": {
+    "answer": "başvurmak",
+    "clues": ["iş", "form", "özgeçmiş", "üniversite"],
+    "decoys": ["kaydolmak", "işe almak", "imzalamak"]
+  },
+  "b1-054": {
+    "answer": "işe almak",
+    "clues": ["işveren", "personel", "mülakat", "sözleşme"],
+    "decoys": ["kovmak", "kiralamak", "terfi ettirmek"]
+  },
+  "b1-055": {
+    "answer": "kazanmak",
+    "clues": ["maaş", "çalışmak", "para", "saat"],
+    "decoys": [
+      "harcamak",
+      {
+        "word": "ödül almak",
+        "en": "win a prize",
+        "why": "You can get money as a prize, but not by working for it every hour."
+      },
+      "biriktirmek"
+    ]
+  },
+  "b1-056": {
+    "answer": "biriktirmek",
+    "clues": ["para", "banka", "gelecek", "az harcamak"],
+    "decoys": ["kazanmak", "yatırım yapmak", "ödünç almak"]
+  },
+  "b1-057": {
+    "answer": "yatırım yapmak",
+    "clues": ["hisseler", "risk", "kâr", "para"],
+    "decoys": ["biriktirmek", "kumar oynamak", "ödünç vermek"]
+  },
+  "b1-058": {
+    "answer": "oy vermek",
+    "clues": [
+      "seçim",
+      {
+        "word": "sandık",
+        "en": "ballot box"
+      },
+      "aday",
+      "tercih etmek"
+    ],
+    "decoys": [
+      {
+        "word": "seçmek",
+        "why": "People elect a candidate in an election, but you as one person only vote."
+      },
+      {
+        "word": "karar vermek",
+        "why": "You decide when you choose, but it isn't about an election or a ballot box."
+      },
+      {
+        "word": "kampanya yapmak",
+        "why": "A candidate campaigns before the election, but doesn't put a paper in the ballot box."
+      }
+    ],
+    "why": "In an election you vote by choosing a candidate and putting your paper in the ballot box."
+  },
+  "b1-059": {
+    "answer": "protesto etmek",
+    "clues": ["sokak", "pankartlar", "hükümet", "karşı"],
+    "decoys": ["yürüyüş yapmak", "şikâyet etmek", "grev yapmak"]
+  },
+  "b1-060": {
+    "answer": "şikâyet etmek",
+    "clues": ["sorun", "müdür", "mutsuz", "hizmet"],
+    "decoys": ["özür dilemek", "tartışmak", "bildirmek"]
+  },
+  "b1-061": {
+    "answer": "özür dilemek",
+    "clues": ["üzgünüm", "hata", "affetmek", "kaba"],
+    "decoys": ["pişman olmak", "kabul etmek", "teşekkür etmek"]
+  },
+  "b1-062": {
+    "answer": "ikna etmek",
+    "clues": ["inandırmak", "argümanlar", "fikrini değiştirmek", "görüş"],
+    "decoys": ["tartışmak", "zorlamak", "açıklamak"]
+  },
+  "b1-063": {
+    "answer": "pazarlık etmek",
+    "clues": ["fiyat", "anlaşma", "uzlaşmak", "görüşmek"],
+    "decoys": ["satmak", "tartışmak", "satın almak"]
+  },
+  "b1-064": {
+    "answer": "tavsiye etmek",
+    "clues": ["önermek", "restoran", "iyi", "arkadaş"],
+    "decoys": ["reklam yapmak", "sipariş vermek", "yorum yazmak"]
+  },
+  "b1-065": {
+    "answer": "öngörmek",
+    "clues": ["gelecek", "hava", "tahmin etmek", "hava tahmini"],
+    "decoys": ["planlamak", "hatırlamak", "ölçmek"]
+  },
+  "b1-066": {
+    "answer": "geri dönüştürmek",
+    "clues": ["plastik", "çöp kutusu", "cam", "tekrar"],
+    "decoys": ["atmak", "tamir etmek", "toplamak"]
+  },
+  "b1-067": {
+    "answer": "kirletmek",
+    "clues": ["hava", "nehir", "fabrika", "kirli"],
+    "decoys": ["temizlemek", "inşa etmek", "su basmak"]
+  },
+  "b1-068": {
+    "answer": "önlemek",
+    "clues": ["durdurmak", "önce", "kaza", "kaçınmak"],
+    "decoys": ["sebep olmak", "iptal etmek", "kaçmak"]
+  },
+  "b1-069": {
+    "answer": "korumak",
+    "clues": ["güvenli", "tehlike", "nöbet tutmak", "kalkan"],
+    "decoys": ["kurtarmak", "saklamak", "saldırmak"]
+  },
+  "b1-070": {
+    "answer": "kurtarmak",
+    "clues": [
+      {
+        "word": "hayat",
+        "en": "life"
+      },
+      "yangın",
+      "tehlike",
+      "helikopter"
+    ],
+    "decoys": [
+      {
+        "word": "korumak",
+        "why": "You protect a life from danger, but before something happens."
+      },
+      {
+        "word": "kaçmak",
+        "why": "You escape from fire or danger yourself, nobody helps you."
+      },
+      {
+        "word": "savaşmak",
+        "why": "Firefighters fight a fire, but fighting is not saving a life."
+      }
+    ],
+    "why": "You rescue someone from fire or danger and save a life, maybe with a helicopter."
+  },
+  "b1-071": {
+    "answer": "hayatta kalmak",
+    "clues": [
+      "canlı",
+      "kaza",
+      "felaket",
+      {
+        "word": "dayanmak",
+        "en": "hold out, endure"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "ölmek",
+        "why": "You die in an accident, the opposite."
+      },
+      {
+        "word": "kaçmak",
+        "why": "You escape from a disaster, but it's about getting away, not holding out and staying alive."
+      },
+      {
+        "word": "iyileşmek",
+        "why": "You recover after an accident, but slowly, after you survived."
+      }
+    ],
+    "why": "You survive an accident or a disaster when you hold out and stay alive."
+  },
+  "b1-072": {
+    "answer": "yaralamak",
+    "clues": ["incitmek", "kaza", "kanamak", "kırık bacak"],
+    "decoys": ["düşmek", "öldürmek", "iyileşmek"]
+  },
+  "b1-073": {
+    "answer": "iyileşmek",
+    "clues": [
+      "hastalık",
+      {
+        "word": "geçmiş olsun",
+        "en": "get well soon"
+      },
+      "dinlenmek",
+      "yavaş yavaş"
+    ],
+    "decoys": [
+      {
+        "word": "kabuk bağlamak",
+        "en": "scab over",
+        "why": "A wound scabs over slowly while it heals, but that is only the skin, not getting over a whole illness."
+      },
+      {
+        "word": "uyumak",
+        "why": "You sleep and rest, but sleeping doesn't always make you well after an illness."
+      },
+      {
+        "word": "gelişmek",
+        "why": "You improve and get better slowly, but not after an illness, and nobody says 'get well soon'."
+      }
+    ],
+    "why": "After an illness you recover slowly: you rest, and people wish you 'geçmiş olsun' (get well soon)."
+  },
+  "b1-074": {
+    "answer": "soruşturmak",
+    "clues": ["polis", "suç", "dedektif", "kanıt"],
+    "decoys": ["tutuklamak", "bildirmek", "yargılamak"]
+  },
+  "b1-075": {
+    "answer": "tutuklamak",
+    "clues": ["polis", "kelepçe", "suçlu", "hapishane"],
+    "decoys": ["yakalamak", "cezalandırmak", "serbest bırakmak"]
+  },
+  "b1-076": {
+    "answer": "cezalandırmak",
+    "clues": ["suç", "hapishane", "para cezası", "yanlış"],
+    "decoys": ["affetmek", "tutuklamak", "suçlamak"]
+  },
+  "b1-077": {
+    "answer": "affetmek",
+    "clues": ["üzgünüm", "hata", "kızgın", "özür"],
+    "decoys": ["özür dilemek", "unutmak", "görmezden gelmek"]
+  },
+  "b1-078": {
+    "answer": "ihanet etmek",
+    "clues": ["güven", "sır", "arkadaş", "düşman"],
+    "decoys": ["yalan söylemek", "casusluk yapmak", "terk etmek"]
+  },
+  "b1-079": {
+    "answer": "inkâr etmek",
+    "clues": ["hayır", "yapmadım", "suçlamak", "gerçek"],
+    "decoys": ["kabul etmek", "reddetmek", "yalan söylemek"]
+  },
+  "b1-080": {
+    "answer": "kabul etmek",
+    "clues": ["itiraf etmek", "suçlu", "gerçek", "hata"],
+    "decoys": ["inkâr etmek", "açıklamak", "özür dilemek"]
+  },
+  "b1-081": {
+    "answer": "başarmak",
+    "clues": ["hedef", "başarı", "sıkı çalışma", "hayal"],
+    "decoys": ["denemek", "ummak", "kazanmak"]
+  },
+  "b1-082": {
+    "answer": "geliştirmek",
+    "clues": ["daha iyi", "pratik yapmak", "ilerleme", "beceriler"],
+    "decoys": ["öğrenmek", "tamir etmek", "değiştirmek"]
+  },
+  "b1-083": {
+    "answer": "rekabet etmek",
+    "clues": ["yarış", "rakipler", "kazanmak", "karşı"],
+    "decoys": ["kavga etmek", "oynamak", "antrenman yapmak"]
+  },
+  "b1-084": {
+    "answer": "sözünü kesmek",
+    "clues": ["konuşmak", "durdurmak", "kaba", "cümle"],
+    "decoys": ["bağırmak", "bitirmek", "fısıldamak"]
+  },
+  "b1-085": {
+    "answer": "tereddüt etmek",
+    "clues": ["beklemek", "kararsız", "karar vermek", "an"],
+    "decoys": ["duraklamak", "endişelenmek", "reddetmek"]
+  },
+  "b1-086": {
+    "answer": "gönüllü olmak",
+    "clues": ["bedava", "yardım etmek", "hayır kurumu", "karşılıksız"],
+    "decoys": ["bağış yapmak", "çalışmak", "çocuk bakmak"]
+  },
+  "b1-087": {
+    "answer": "çevirmek",
+    "clues": ["dil", "kelimeler", "sözlük", "yabancı"],
+    "decoys": ["öğrenmek", "açıklamak", "okumak"]
+  },
+  "b1-088": {
+    "answer": "işsizlik",
+    "clues": [
+      {
+        "word": "kovulmak",
+        "en": "get fired"
+      },
+      "sosyal yardım",
+      {
+        "word": "özgeçmiş",
+        "en": "CV"
+      },
+      "ekonomi"
+    ],
+    "decoys": [
+      {
+        "word": "emeklilik",
+        "why": "In retirement you stop working and get money from the state, but because you are old, not because you were fired."
+      },
+      {
+        "word": "tatil",
+        "why": "On holiday you have no work, but you still have a job, and you don't send out CVs."
+      },
+      {
+        "word": "yoksulluk",
+        "why": "Poverty can mean living on benefits in a weak economy, but it doesn't always mean having no job."
+      }
+    ],
+    "why": "Unemployment means you were fired or can't find work: you send out CVs, get benefits, and it says a lot about the economy."
+  },
+  "b1-089": {
+    "answer": "sözleşme",
+    "clues": ["imzalamak", "anlaşma", "işveren", "kâğıt"],
+    "decoys": ["söz", "fiş", "mektup"]
+  },
+  "b1-090": {
+    "answer": "kariyer",
+    "clues": ["iş", "terfi", "yıllar", "meslek"],
+    "decoys": ["deneyim", "hobi", "eğitim"]
+  },
+  "b1-091": {
+    "answer": "meslektaş",
+    "clues": ["iş", "ofis", "ekip", "birlikte"],
+    "decoys": ["arkadaş", "patron", "müşteri"]
+  },
+  "b1-092": {
+    "answer": "şirket",
+    "clues": ["çalışanlar", "ticaret", "patron", "ofis"],
+    "decoys": ["fabrika", "mağaza", "takım"]
+  },
+  "b1-093": {
+    "answer": "fabrika",
+    "clues": ["işçiler", "makineler", "ürünler", "üretim"],
+    "decoys": ["atölye", "ofis", "çiftlik"]
+  },
+  "b1-094": {
+    "answer": "müşteri",
+    "clues": ["mağaza", "satın almak", "ödemek", "hizmet"],
+    "decoys": [
+      "satıcı",
+      "misafir",
+      {
+        "word": "müvekkil",
+        "en": "client (of a lawyer)",
+        "why": "A client pays a lawyer for a service, but doesn't buy anything in a shop."
+      }
+    ]
+  },
+  "b1-095": {
+    "answer": "kâr",
+    "clues": ["işletme", "para", "kazanmak", "zarar"],
+    "decoys": ["maaş", "fiyat", "gelir"]
+  },
+  "b1-096": {
+    "answer": "vergi",
+    "clues": ["devlet", "ödemek", "gelir", "yüzde"],
+    "decoys": ["kira", "para cezası", "ücret"]
+  },
+  "b1-097": {
+    "answer": "bütçe",
+    "clues": ["plan", "harcama", "para", "ay"],
+    "decoys": ["maaş", "fatura", "hesap"]
+  },
+  "b1-098": {
+    "answer": "borç",
+    "clues": [
+      {
+        "word": "faiz",
+        "en": "interest"
+      },
+      "kredi",
+      "geri ödemek",
+      "banka"
+    ],
+    "decoys": [
+      {
+        "word": "kredi kartı",
+        "why": "With a credit card you spend the bank's money and pay it back with interest, but it is the card, not what you owe."
+      },
+      {
+        "word": "birikim",
+        "why": "A saving is money in the bank that earns interest, the opposite of owing."
+      },
+      {
+        "word": "konut kredisi",
+        "why": "A mortgage is a loan from the bank to buy a house, so it is one kind of debt, not debt in general."
+      }
+    ],
+    "why": "A debt is money you owe the bank after a loan; you must pay it back, with interest."
+  },
+  "b1-099": {
+    "answer": "kira",
+    "clues": ["daire", "ev sahibi", "ay", "ödemek"],
+    "decoys": ["maaş", "konut kredisi", "depozito"]
+  },
+  "b1-100": {
+    "answer": "sigorta",
+    "clues": ["kaza", "hasar", "ödemek", "korumak"],
+    "decoys": ["garanti", "güvenlik", "emekli maaşı"]
+  },
+  "b1-101": {
+    "answer": "emeklilik",
+    "clues": [
+      "yaşlı",
+      {
+        "word": "torunlar",
+        "en": "grandchildren"
+      },
+      "çalışmayı bırakmak",
+      "boş zaman"
+    ],
+    "decoys": [
+      {
+        "word": "tatil",
+        "why": "A holiday gives free time with family, but you don't stop working."
+      },
+      {
+        "word": "işsizlik",
+        "why": "Unemployment means you stop working, but not because you are old."
+      },
+      {
+        "word": "yaşlılık",
+        "why": "Old age brings free time and grandchildren, but it is a time of life, not stopping work."
+      }
+    ],
+    "why": "Retirement is when you are old and stop working: you get a pension and have free time, often for your grandchildren."
+  },
+  "b1-102": {
+    "answer": "grev",
+    "clues": ["işçiler", "sendika", "işi bırakmak", "talep"],
+    "decoys": ["protesto", "tatil", "toplantı"]
+  },
+  "b1-103": {
+    "answer": "hırslı",
+    "clues": ["kariyer", "hedefler", "başarı", "çalışkan"],
+    "decoys": ["meşgul", "başarılı", "açgözlü"]
+  },
+  "b1-104": {
+    "answer": "dürüst",
+    "clues": ["gerçek", "yalan", "güven", "açık"],
+    "decoys": ["sadık", "kibar", "cesur"]
+  },
+  "b1-105": {
+    "answer": "kıskanç",
+    "clues": ["haset", "partner", "başkası", "kızgın"],
+    "decoys": ["küskün", "şüpheci", "sahiplenici"]
+  },
+  "b1-106": {
+    "answer": "cömert",
+    "clues": ["vermek", "paylaşmak", "hediye", "iyi kalpli"],
+    "decoys": ["yardımsever", "zengin", "cana yakın"]
+  },
+  "b1-107": {
+    "answer": "bencil",
+    "clues": ["kendini düşünmek", "paylaşmak", "başkaları", "açgözlü"],
+    "decoys": ["cimri", "yalnız", "gururlu"]
+  },
+  "b1-108": {
+    "answer": "sabırlı",
+    "clues": ["beklemek", "sakin", "ağır ağır", "öğretmen"],
+    "decoys": ["rahat", "yavaş", "nazik"]
+  },
+  "b1-109": {
+    "answer": "kibar",
+    "clues": ["lütfen", "teşekkürler", "görgü", "saygı"],
+    "decoys": ["cana yakın", "resmi", "minnettar"]
+  },
+  "b1-110": {
+    "answer": "kaba",
+    "clues": ["terbiyesiz", "bağırmak", "sözünü kesmek", "görgü"],
+    "decoys": ["gürültülü", "kızgın", "dürüst"]
+  },
+  "b1-111": {
+    "answer": "cesur",
+    "clues": ["cesaret", "kahraman", "korku", "tehlike"],
+    "decoys": ["güçlü", "deli", "tehlikeli"]
+  },
+  "b1-112": {
+    "answer": "utangaç",
+    "clues": ["sessiz", "kızarmak", "yabancılar", "gergin"],
+    "decoys": ["suskun", "mahcup", "yalnız"]
+  },
+  "b1-113": {
+    "answer": "meraklı",
+    "clues": ["sorular", "neden", "keşfetmek", "ilgili"],
+    "decoys": [
+      {
+        "word": "işgüzar",
+        "en": "meddling, nosy",
+        "why": "A meddling person asks questions and wants to discover things about others, but in a rude way."
+      },
+      "akıllı",
+      "garip"
+    ]
+  },
+  "b1-114": {
+    "answer": "özgüvenli",
+    "clues": ["inanmak", "kendi", "emin", "konuşma"],
+    "decoys": ["gururlu", "kibirli", "cesur"]
+  },
+  "b1-115": {
+    "answer": "bağımsız",
+    "clues": ["tek başına", "kendi", "özgür", "karar vermek"],
+    "decoys": ["yalnız", "bekâr", "bencil"]
+  },
+  "b1-116": {
+    "answer": "güvenilir",
+    "clues": ["güven", "her zaman", "zamanında", "söz"],
+    "decoys": ["dakik", "dürüst", "sadık"]
+  },
+  "b1-117": {
+    "answer": "sorumlu",
+    "clues": ["görev", "dikkatli", "hatalar", "yetişkin"],
+    "decoys": ["olgun", "suçlu", "ciddi"]
+  },
+  "b1-118": {
+    "answer": "suçlu",
+    "clues": [
+      {
+        "word": "hırsızlık",
+        "en": "theft"
+      },
+      "mahkeme",
+      "yanlış",
+      "hapishane"
+    ],
+    "decoys": [
+      {
+        "word": "masum",
+        "why": "An innocent person did nothing wrong, the opposite."
+      },
+      {
+        "word": "utanmış",
+        "why": "An ashamed person did something wrong, but ashamed is a feeling."
+      },
+      {
+        "word": "tutuklu",
+        "why": "An arrested person is taken to court, but may not be guilty."
+      }
+    ],
+    "why": "A guilty person did something wrong, such as a theft; the court can send them to prison."
+  },
+  "b1-119": {
+    "answer": "masum",
+    "clues": ["suç", "hâkim", "çocuk", "hiçbir yanlış"],
+    "decoys": ["suçlu", "saf", "serbest"]
+  },
+  "b1-120": {
+    "answer": "adil",
+    "clues": ["eşit", "kurallar", "hakem", "adalet"],
+    "decoys": ["dürüst", "yasal", "katı"]
+  },
+  "b1-121": {
+    "answer": "yasa dışı",
+    "clues": [
+      "kanun",
+      "polis",
+      {
+        "word": "izinsiz",
+        "en": "without permission"
+      },
+      "suç"
+    ],
+    "decoys": [
+      {
+        "word": "tehlikeli",
+        "why": "A dangerous thing may need permission, but dangerous is about risk."
+      },
+      {
+        "word": "yanlış",
+        "why": "A wrong thing is not right, but not always a crime."
+      },
+      {
+        "word": "gizli",
+        "why": "A secret thing is hidden from the police, but secret is not about law."
+      }
+    ],
+    "why": "Illegal means against the law, done without permission; it is a crime and the police come."
+  },
+  "b1-122": {
+    "answer": "acil",
+    "clues": [
+      "şimdi",
+      "hemen",
+      {
+        "word": "ambulans",
+        "en": "ambulance"
+      },
+      "önemli"
+    ],
+    "decoys": [
+      {
+        "word": "ciddi",
+        "why": "A serious problem is important, but serious is about how bad it is, not how soon you must act."
+      },
+      {
+        "word": "hızlı",
+        "why": "An ambulance is fast, but fast is about speed."
+      },
+      {
+        "word": "tehlikeli",
+        "why": "A dangerous situation may need an ambulance, but dangerous is about risk."
+      }
+    ],
+    "why": "Urgent means very important, now: like when you need an ambulance immediately."
+  },
+  "b1-123": {
+    "answer": "antik",
+    "clues": ["tarih", "binlerce yıl", "kalıntılar", "Mısır"],
+    "decoys": ["eski", "tarihi", "kırık"]
+  },
+  "b1-124": {
+    "answer": "modern",
+    "clues": ["yeni", "teknoloji", "bugün", "tasarım"],
+    "decoys": ["dijital", "pahalı", "modaya uygun"]
+  },
+  "b1-125": {
+    "answer": "özel",
+    "clues": ["kişisel", "gizli", "girilmez", "kendi"],
+    "decoys": ["saklı", "yalnız", "kapalı"]
+  },
+  "b1-126": {
+    "answer": "profesyonel",
+    "clues": ["uzman", "iş", "kalite", "ücretli"],
+    "decoys": ["yetenekli", "ciddi", "pahalı"]
+  },
+  "b1-127": {
+    "answer": "geçici",
+    "clues": ["kısa süre", "kalıcı değil", "şimdilik", "sözleşme"],
+    "decoys": ["kısa", "yeni", "yarı zamanlı"]
+  },
+  "b1-128": {
+    "answer": "verimli",
+    "clues": ["hızlı", "israfsız", "planlı", "iş"],
+    "decoys": ["düzenli", "ucuz", "meşgul"]
+  },
+  "b1-129": {
+    "answer": "bitkin",
+    "clues": ["çok yorgun", "uyku", "maraton", "enerji"],
+    "decoys": ["uykulu", "aç", "zayıf"]
+  },
+  "b1-130": {
+    "answer": "hayal kırıklığına uğramış",
+    "clues": ["beklenti", "üzgün", "yüzüstü bırakılmak", "umut"],
+    "decoys": ["mutsuz", "şaşırmış", "kızgın"]
+  },
+  "b1-131": {
+    "answer": "mahcup",
+    "clues": ["kızarmak", "kırmızı", "utanmış", "hata"],
+    "decoys": ["utangaç", "suçlu", "kızgın"]
+  },
+  "b1-132": {
+    "answer": "minnettar",
+    "clues": ["teşekkür etmek", "yardım", "hediye", "takdir etmek"],
+    "decoys": ["kibar", "mutlu", "şanslı"]
+  },
+  "b1-133": {
+    "answer": "kaygılı",
+    "clues": ["endişe", "gelecek", "gergin", "kalp"],
+    "decoys": ["stresli", "korkmuş", "meraklı"]
+  },
+  "b1-134": {
+    "answer": "rahatlamış",
+    "clues": ["sonunda", "endişe", "bitti", "sakin"],
+    "decoys": ["memnun", "mutlu", "yorgun"]
+  },
+  "b1-135": {
+    "answer": "öfkeli",
+    "clues": ["çok kızgın", "bağırmak", "kırmızı", "hiddet"],
+    "decoys": ["kırgın", "gürültülü", "mahcup"]
+  },
+  "b1-136": {
+    "answer": "yaratıcı",
+    "clues": ["fikirler", "sanat", "hayal gücü", "özgün"],
+    "decoys": ["akıllı", "sanatsal", "komik"]
+  },
+  "b1-137": {
+    "answer": "inatçı",
+    "clues": [
+      "fikrini değiştirmek",
+      "asla",
+      {
+        "word": "keçi",
+        "en": "goat"
+      },
+      "görüş"
+    ],
+    "decoys": [
+      {
+        "word": "güçlü",
+        "why": "A strong person keeps their opinion, but strong is about power."
+      },
+      {
+        "word": "sadık",
+        "why": "A loyal person never leaves, but loyal is about friendship."
+      },
+      {
+        "word": "bağımsız",
+        "why": "An independent person has their own opinion, but listens."
+      }
+    ],
+    "why": "A stubborn person never changes their mind or opinion; in Turkish they are stubborn as a goat (keçi gibi inatçı)."
+  },
+  "b1-138": {
+    "answer": "hükümet",
+    "clues": ["bakan", "yasalar", "ülke", "karar vermek"],
+    "decoys": ["meclis", "kral", "polis"]
+  },
+  "b1-139": {
+    "answer": "kanun",
+    "clues": ["kurallar", "mahkeme", "yasa dışı", "meclis"],
+    "decoys": ["politikacı", "suç", "sözleşme"]
+  },
+  "b1-140": {
+    "answer": "mahkeme",
+    "clues": ["hâkim", "dava", "avukat", "karar"],
+    "decoys": ["hapishane", "karakol", "meclis"]
+  },
+  "b1-141": {
+    "answer": "hâkim",
+    "clues": ["mahkeme", "karar vermek", "suçlu", "cüppe"],
+    "decoys": ["avukat", "hakem", "jüri"]
+  },
+  "b1-142": {
+    "answer": "suç",
+    "clues": [
+      "polis",
+      {
+        "word": "hırsız",
+        "en": "thief"
+      },
+      "yasa dışı",
+      "hapishane"
+    ],
+    "decoys": [
+      {
+        "word": "kaza",
+        "why": "An accident is investigated by the police, but it isn't illegal."
+      },
+      {
+        "word": "günah",
+        "why": "A sin is wrong, but in religion, not the law and prison."
+      },
+      {
+        "word": "hata",
+        "why": "A mistake is wrong, but not illegal, and it doesn't make you a thief."
+      }
+    ],
+    "why": "A crime is something illegal, like what a thief does; the thief goes to prison."
+  },
+  "b1-143": {
+    "answer": "hapishane",
+    "clues": ["hücre", "gardiyan", "ceza", "parmaklıklar"],
+    "decoys": ["hayvanat bahçesi", "hastane", "kale"]
+  },
+  "b1-144": {
+    "answer": "sınır",
+    "clues": ["pasaport", "ülke", "gümrük", "geçiş"],
+    "decoys": ["havalimanı", "harita", "köprü"]
+  },
+  "b1-145": {
+    "answer": "mülteci",
+    "clues": ["savaş", "kaçmak", "kamp", "anavatan"],
+    "decoys": ["turist", "asker", "göçmen"]
+  },
+  "b1-146": {
+    "answer": "demokrasi",
+    "clues": ["oy", "özgürlük", "meclis", "halk"],
+    "decoys": ["diktatörlük", "seçim", "krallık"]
+  },
+  "b1-147": {
+    "answer": "cumhurbaşkanı",
+    "clues": ["ülke", "lider", "seçilmiş", "saray"],
+    "decoys": ["kral", "belediye başkanı", "general"]
+  },
+  "b1-148": {
+    "answer": "meclis",
+    "clues": ["politikacılar", "yasalar", "tartışma", "oylama"],
+    "decoys": ["hükümet", "mahkeme", "okul"]
+  },
+  "b1-149": {
+    "answer": "özgürlük",
+    "clues": ["kafes", "seçmek", "hapishane", "haklar"],
+    "decoys": ["demokrasi", "kaçış", "bağımsızlık"]
+  },
+  "b1-150": {
+    "answer": "savaş",
+    "clues": ["askerler", "silahlar", "düşman", "muharebe"],
+    "decoys": ["kavga", "ordu", "oyun"]
+  },
+  "b1-151": {
+    "answer": "barış",
+    "clues": ["savaş", "son", "sessiz", "anlaşma"],
+    "decoys": ["ateşkes", "sessizlik", "zafer"]
+  },
+  "b1-152": {
+    "answer": "ordu",
+    "clues": ["askerler", "tanklar", "general", "üniforma"],
+    "decoys": ["polis", "donanma", "takım"]
+  },
+  "b1-153": {
+    "answer": "asker",
+    "clues": ["ordu", "silah", "üniforma", "savaş"],
+    "decoys": ["polis memuru", "avcı", "gazi"]
+  },
+  "b1-154": {
+    "answer": "tarih",
+    "clues": [
+      "geçmiş",
+      "krallar",
+      "savaşlar",
+      {
+        "word": "yüzyıllar",
+        "en": "centuries"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "anı",
+        "why": "A memory is about the past, but it is yours, not kings, wars and centuries."
+      },
+      {
+        "word": "efsane",
+        "why": "A legend tells about kings and wars, but it isn't true."
+      },
+      {
+        "word": "takvim",
+        "why": "A calendar shows days and years, but about the future."
+      }
+    ],
+    "why": "History is the past: kings and wars across the centuries. In Turkish, tarih also means date."
+  },
+  "b1-155": {
+    "answer": "kültür",
+    "clues": ["gelenekler", "sanat", "dil", "adetler"],
+    "decoys": ["millet", "din", "eğitim"]
+  },
+  "b1-156": {
+    "answer": "gelenek",
+    "clues": ["adetler", "eski", "her yıl", "nesiller"],
+    "decoys": ["alışkanlık", "bayram", "tarih"]
+  },
+  "b1-157": {
+    "answer": "hayır kurumu",
+    "clues": ["bağış yapmak", "yardım etmek", "fakirler", "gönüllüler"],
+    "decoys": [
+      "banka",
+      {
+        "word": "cami",
+        "en": "mosque",
+        "why": "A mosque helps the poor and collects donations, but it is mainly a place of faith."
+      },
+      "hastane"
+    ]
+  },
+  "b1-158": {
+    "answer": "yoksulluk",
+    "clues": ["fakir", "açlık", "parasız", "evsiz"],
+    "decoys": ["işsizlik", "kıtlık", "borç"]
+  },
+  "b1-159": {
+    "answer": "servet",
+    "clues": ["zengin", "para", "lüks", "milyoner"],
+    "decoys": ["maaş", "başarı", "hazine"]
+  },
+  "b1-160": {
+    "answer": "bilim insanı",
+    "clues": ["laboratuvar", "araştırma", "keşif", "deneyler"],
+    "decoys": ["doktor", "mucit", "profesör"]
+  },
+  "b1-161": {
+    "answer": "araştırma",
+    "clues": ["inceleme", "üniversite", "sonuçlar", "veriler"],
+    "decoys": ["ödev", "anket", "deney"]
+  },
+  "b1-162": {
+    "answer": "aşı",
+    "clues": ["iğne", "hastalık", "korumak", "virüs"],
+    "decoys": ["ilaç", "maske", "test"]
+  },
+  "b1-163": {
+    "answer": "astronot",
+    "clues": ["uzay", "roket", "ay", "giysi"],
+    "decoys": ["pilot", "uzaylı", "dalgıç"]
+  },
+  "b1-164": {
+    "answer": "uzay",
+    "clues": ["gezegenler", "yıldızlar", "roket", "evren"],
+    "decoys": ["gökyüzü", "galaksi", "bilim kurgu"]
+  },
+  "b1-165": {
+    "answer": "elektrik",
+    "clues": ["güç", "kablo", "priz", "ışık"],
+    "decoys": ["pil", "doğalgaz", "internet"]
+  },
+  "b1-166": {
+    "answer": "kaza",
+    "clues": ["çarpışma", "ambulans", "yaralı", "sigorta"],
+    "decoys": ["acil durum", "kavga", "felaket"]
+  },
+  "b1-167": {
+    "answer": "acil durum",
+    "clues": [
+      {
+        "word": "telaş",
+        "en": "rush, panic"
+      },
+      "ambulans",
+      "yardım",
+      "aramak"
+    ],
+    "decoys": [
+      {
+        "word": "kaza",
+        "why": "An accident brings an ambulance, but it is what happened."
+      },
+      {
+        "word": "alarm",
+        "why": "An alarm calls for help and causes panic, but it is just the sound."
+      },
+      {
+        "word": "sorun",
+        "why": "A problem needs help, but it isn't always a rush."
+      }
+    ],
+    "why": "An emergency is something urgent: in the rush and panic you call for help, and the ambulance comes."
+  },
+  "b1-168": {
+    "answer": "macera",
+    "clues": ["heyecanlı", "tehlike", "yolculuk", "keşfetmek"],
+    "decoys": ["tatil", "risk", "keşif gezisi"]
+  },
+  "b1-169": {
+    "answer": "hediyelik eşya",
+    "clues": ["tatil", "dükkân", "anı", "satın almak"],
+    "decoys": ["hediye", "fotoğraf", "kartpostal"]
+  },
+  "b1-170": {
+    "answer": "gümrük",
+    "clues": ["sınır", "kontrol", "çantalar", "beyan etmek"],
+    "decoys": ["güvenlik", "polis", "pasaport kontrolü"]
+  },
+  "b1-171": {
+    "answer": "konaklama",
+    "clues": ["otel", "oda", "kalmak", "yer ayırtmak"],
+    "decoys": ["rezervasyon", "tatil", "daire"]
+  },
+  "b1-172": {
+    "answer": "bagaj",
+    "clues": ["bavul", "havalimanı", "ağır", "çantalar"],
+    "decoys": ["bagaj arabası", "paket", "sırt çantası"]
+  },
+  "b1-173": {
+    "answer": "gecikme",
+    "clues": ["geç", "tren", "beklemek", "iptal edilmiş"],
+    "decoys": ["kuyruk", "tarife", "trafik"]
+  },
+  "b1-174": {
+    "answer": "mahalle",
+    "clues": ["bölge", "sokaklar", "topluluk", "yerel"],
+    "decoys": ["köy", "şehir", "adres"]
+  },
+  "b1-175": {
+    "answer": "mobilya",
+    "clues": ["masa", "sandalyeler", "kanepe", "gardırop"],
+    "decoys": ["oda", "ahşap", "dekorasyon"]
+  },
+  "b1-176": {
+    "answer": "rutin",
+    "clues": ["her gün", "aynı", "alışkanlık", "sabah"],
+    "decoys": ["ritüel", "program", "can sıkıntısı"]
+  },
+  "b1-177": {
+    "answer": "beceri",
+    "clues": ["kabiliyet", "pratik yapmak", "iyi olmak", "öğrenmek"],
+    "decoys": ["yetenek", "bilgi", "hobi"]
+  },
+  "b1-178": {
+    "answer": "bilgi",
+    "clues": ["kitaplar", "gerçekler", "öğrenmek", "eğitim"],
+    "decoys": [
+      {
+        "word": "veri",
+        "en": "data",
+        "why": "Data are facts you collect, but raw numbers, not what you know after you learn."
+      },
+      "bilgelik",
+      "hafıza"
+    ]
+  },
+  "b1-179": {
+    "answer": "hata",
+    "clues": ["yanlış", "yanılmak", "üzgünüm", "düzeltmek"],
+    "decoys": ["kaza", "yalan", "sorun"]
+  },
+  "b1-180": {
+    "answer": "mezuniyet",
+    "clues": ["üniversite", "tören", "diploma", "kep"],
+    "decoys": ["düğün", "sınav", "balo"]
+  },
+  "b1-181": {
+    "answer": "ilişki",
+    "clues": ["çift", "partner", "aşk", "birlikte"],
+    "decoys": ["arkadaşlık", "evlilik", "randevu"]
+  },
+  "b1-182": {
+    "answer": "sır",
+    "clues": ["saklamak", "söylemek", "kimse", "fısıldamak"],
+    "decoys": ["yalan", "sürpriz", "dedikodu"]
+  },
+  "b1-183": {
+    "answer": "anı",
+    "clues": ["hatırlamak", "geçmiş", "çocukluk", "unutmak"],
+    "decoys": ["tarih", "fotoğraf", "rüya"]
+  },
+  "b1-184": {
+    "answer": "nesil",
+    "clues": ["yaş", "anne baba", "büyükanne ve büyükbaba", "genç"],
+    "decoys": ["aile", "yüzyıl", "gençlik"]
+  },
+  "b1-185": {
+    "answer": "çocukluk",
+    "clues": ["küçük", "oyuncaklar", "okul", "anılar"],
+    "decoys": ["anaokulu", "gençlik", "geçmiş"]
+  },
+  "b1-186": {
+    "answer": "nüfus",
+    "clues": ["insanlar", "ülke", "milyon", "sayım"],
+    "decoys": ["kalabalık", "millet", "istatistik"]
+  },
+  "b1-187": {
+    "answer": "turizm",
+    "clues": ["ziyaretçiler", "oteller", "gezmek", "ekonomi"],
+    "decoys": ["seyahat", "tatil", "ticaret"]
+  },
+  "b1-188": {
+    "answer": "çevre",
+    "clues": ["doğa", "kirlilik", "korumak", "gezegen"],
+    "decoys": ["iklim", "manzara", "ekoloji"]
+  },
+  "b1-189": {
+    "answer": "yaban hayatı",
+    "clues": ["hayvanlar", "safari", "doğa", "korumak"],
+    "decoys": ["hayvanat bahçesi", "evcil hayvan", "orman"]
+  },
+  "b1-190": {
+    "answer": "kanıt",
+    "clues": ["ispat", "suç", "polis", "mahkeme"],
+    "decoys": ["tanık", "ipucu", "parmak izi"]
+  },
+  "b1-191": {
+    "answer": "tanık",
+    "clues": ["görmek", "mahkeme", "suç", "ifade vermek"],
+    "decoys": ["kurban", "seyirci", "hâkim"]
+  },
+  "b1-192": {
+    "answer": "kurban",
+    "clues": ["suç", "incinmek", "yardım", "saldırı"],
+    "decoys": ["hasta", "tanık", "şüpheli"]
+  },
+  "b1-193": {
+    "answer": "mimari",
+    "clues": ["binalar", "tasarım", "tarz", "planlar"],
+    "decoys": ["inşaat", "sanat", "mühendislik"]
+  },
+  "b1-194": {
+    "answer": "yarışma",
+    "clues": ["kazanmak", "ödül", "kurallar", "rakipler"],
+    "decoys": ["oyun", "piyango", "seçim"]
+  },
+  "b1-195": {
+    "answer": "fırsat",
+    "clues": ["şans", "yakalamak", "olasılık", "şanslı"],
+    "decoys": ["risk", "talih", "teklif"]
+  },
+  "b1-196": {
+    "answer": "konferans",
+    "clues": ["konuşmacılar", "toplantı", "konu", "salon"],
+    "decoys": ["ders", "parti", "konser"]
+  },
+  "b1-197": {
+    "answer": "manşet",
+    "clues": ["gazete", "büyük harfler", "başlık", "haberler"],
+    "decoys": ["slogan", "afiş", "özet"]
+  },
+  "b1-198": {
+    "answer": "emekli maaşı",
+    "clues": [
+      {
+        "word": "çalışmayı bırakmak",
+        "en": "stop working"
+      },
+      "yaşlı",
+      "para",
+      "aylık"
+    ],
+    "decoys": [
+      {
+        "word": "maaş",
+        "why": "A salary is money monthly, but for work, not after you stop working."
+      },
+      {
+        "word": "birikim",
+        "why": "Savings are money for when you are old, but you saved them yourself."
+      },
+      {
+        "word": "sosyal yardım",
+        "why": "Benefits are money monthly from the state, but not because you are old and stopped working."
+      }
+    ],
+    "why": "A pension is the money you get monthly when you are old and have stopped working."
+  },
+  "b1-199": {
+    "answer": "biyografi",
+    "clues": ["hayat", "ünlü", "kitap", "doğmak"],
+    "decoys": ["roman", "günlük", "ölüm ilanı"]
+  },
+  "b1-200": {
+    "answer": "son tarih",
+    "clues": [
+      {
+        "word": "gün",
+        "en": "day"
+      },
+      "bitirmek",
+      "geç",
+      "proje"
+    ],
+    "decoys": [
+      {
+        "word": "randevu",
+        "why": "An appointment is on a certain day, but it is a meeting."
+      },
+      {
+        "word": "takvim",
+        "why": "A calendar shows the days, but doesn't say when to finish."
+      },
+      {
+        "word": "gecikme",
+        "why": "A delay makes a project late, but it is the problem."
+      }
+    ],
+    "why": "A deadline is the last day when you must finish a project, or you are late."
+  }
+}

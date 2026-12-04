@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { AppShell } from './components/AppShell';
 import { AboutPage } from './pages/AboutPage';
+import { AssociationsIndexPage, AssociationsPage } from './pages/AssociationsPage';
 import { LangLayout } from './components/LangLayout';
 import { HomePage } from './pages/HomePage';
 import { HubPage } from './pages/HubPage';
@@ -47,6 +48,11 @@ export function App() {
           <Route path="saga/:lang" element={<LangLayout />}>
             <Route index element={<LevelPage saga />} />
             <Route path=":id" element={<ReaderPage saga />} />
+            <Route path="*" element={<NotFoundPage />} />
+          </Route>
+          <Route path="associations" element={<AssociationsIndexPage />} />
+          <Route path="associations/:lang" element={<LangLayout />}>
+            <Route index element={<AssociationsPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Route>
           <Route path="progress" element={<ProgressPage />} />

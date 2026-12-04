@@ -47,6 +47,16 @@ const SECTIONS = [
     meta: `${SAGA_WORDS[0]}–${SAGA_WORDS[1]} words per chapter, in every language`,
     cta: 'Start the story',
   },
+  {
+    to: '/associations',
+    art: { src: artA2, width: 404, height: 167 },
+    chip: 'Word game · A1–B1',
+    title: 'Associations',
+    blurb:
+      'Four words point to a fifth: find it among the traps. After each answer you see what every word means and how they connect.',
+    meta: '8 to 16 options, more as the level rises',
+    cta: 'Play',
+  },
 ];
 
 export function HubPage() {

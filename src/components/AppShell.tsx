@@ -20,6 +20,7 @@ export function AppShell() {
     { to: '/phrases', label: 'Phrases', end: false },
     { to: '/pronunciation', label: 'Pronunciation', end: false },
     { to: '/saga', label: 'Saga', end: false },
+    { to: '/associations', label: 'Associations', end: false },
     { to: '/progress', label: 'Progress', end: false },
     { to: '/settings', label: 'Settings', end: false },
   ];
