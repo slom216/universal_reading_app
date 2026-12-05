@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import logoMark from '../assets/art/logo-mark.png';
 import { useProgress } from '../store/progress';
@@ -27,6 +27,9 @@ export function AppShell() {
   const { pathname } = useLocation();
   const mainRef = useRef<HTMLElement>(null);
   const first = useRef(true);
+  // The narrow-screen menu is open for the page it was opened on, so navigating closes it.
+  const [menuFor, setMenuFor] = useState<string | null>(null);
+  const menuOpen = menuFor === pathname;
 
   // Announce page changes to screen readers and start each page at the top.
   useEffect(() => {
@@ -59,7 +62,10 @@ export function AppShell() {
       <a className="skip-link" href="#main-content">
         Skip to main content
       </a>
-      <header className="app-header">
+      <header
+        className="app-header"
+        onKeyDown={(e) => e.key === 'Escape' && menuOpen && setMenuFor(null)}
+      >
         <div className="app-header__inner">
           <div className="app-header__bar">
             <NavLink to="/" className="app-brand">
@@ -73,15 +79,49 @@ export function AppShell() {
               <span className="app-brand__word">DeuLern</span>{' '}
               <span className="app-brand__app">Polyglot</span>
             </NavLink>
-            <nav className="app-nav" aria-label="Main">
-              {NAV.map((n) => (
-                <NavLink key={n.to} to={n.to} end={n.end} className="app-nav__link">
-                  {n.label}
-                </NavLink>
-              ))}
+            <nav
+              id="app-nav"
+              className={menuOpen ? 'app-nav is-open' : 'app-nav'}
+              aria-label="Main"
+              onClick={() => setMenuFor(null)}
+            >
+              {/* Layout-neutral on wide screens; the narrow-screen menu animates its height. */}
+              <div className="app-nav__list">
+                {NAV.map((n) => (
+                  <NavLink key={n.to} to={n.to} end={n.end} className="app-nav__link">
+                    {n.label}
+                  </NavLink>
+                ))}
+                {/* The header's deulern.com button does not fit beside the menu button. */}
+                <a className="app-nav__link app-nav__external" href="https://deulern.com">
+                  deulern.com →
+                </a>
+              </div>
             </nav>
             <div className="app-header__end">
               <ThemeToggle />
+              <button
+                type="button"
+                className="menu-toggle"
+                aria-expanded={menuOpen}
+                aria-controls="app-nav"
+                aria-label="Menu"
+                onClick={() => setMenuFor(menuOpen ? null : pathname)}
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    d={menuOpen ? 'M5 5l14 14M19 5L5 19' : 'M3 6h18M3 12h18M3 18h18'}
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  />
+                </svg>
+              </button>
               <a
                 className="button button--secondary button--arrow app-header__home"
                 href="https://deulern.com"

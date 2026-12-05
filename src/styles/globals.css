@@ -155,6 +155,7 @@ a:hover {
 .app-header__bar {
   display: flex;
   flex: 1;
+  min-width: 0; /* else it grows to the nav's one-row width and the page scrolls sideways */
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-3) var(--space-5);
@@ -534,6 +535,16 @@ a.button--primary::after,
 
 .theme-toggle:hover {
   color: var(--color-headline-accent);
+}
+
+/* Narrow screens only; see the 48rem block. */
+.menu-toggle,
+.app-nav__external {
+  display: none;
+}
+
+.app-nav__list {
+  display: contents;
 }
 
 .app-header__home.button {
@@ -1768,21 +1779,94 @@ label.button:has(input:focus-visible) {
 }
 
 @media (max-width: 48rem) {
+  /* No min-height: centring one row in it made the row jump when the menu opened. */
   .app-header__bar {
-    padding-bottom: var(--space-2);
+    gap: 0 var(--space-3);
+    min-height: 0;
+    padding-block: var(--space-2);
   }
 
+  /* The links fold into a menu under the bar, opened by the burger. */
+  /* Height slides 0fr -> 1fr; visibility keeps the closed links out of tab order and
+     only flips once the close has finished. */
   .app-nav {
+    display: grid;
+    grid-template-rows: 0fr;
     order: 3;
     width: 100%;
     margin-inline: 0;
-    /* Six links outgrow a phone screen; let the row scroll instead of clipping. */
-    overflow-x: auto;
+    visibility: hidden;
+    opacity: 0;
+    transition:
+      grid-template-rows var(--transition-medium),
+      opacity var(--transition-medium),
+      visibility 0s 220ms;
   }
 
-  /* The toggle and the link wrap as one pair, pushed to the right. */
+  .app-nav.is-open {
+    grid-template-rows: 1fr;
+    visibility: visible;
+    opacity: 1;
+    transition:
+      grid-template-rows var(--transition-medium),
+      opacity var(--transition-medium);
+  }
+
+  .app-nav__list {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  /* A margin, not the list's padding: padding would stay showing when closed. */
+  .app-nav__link:first-child {
+    margin-top: var(--space-2);
+  }
+
+  /* Inset, so the list's overflow clip does not cut the ring. */
+  .app-nav__link:focus-visible {
+    outline-offset: -3px;
+  }
+
+  .app-nav__link {
+    padding: var(--space-2) var(--space-3);
+    border-top: var(--border-width) solid var(--color-border);
+  }
+
+  /* The red rule stands at the left of a full-width row. */
+  .app-nav__link[aria-current='page']::after {
+    top: var(--space-2);
+    bottom: var(--space-2);
+    right: auto;
+    width: 3px;
+    height: auto;
+  }
+
+  .app-nav__external {
+    display: inline-flex;
+  }
+
+  .app-header__home.button {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: grid;
+    place-items: center;
+    width: var(--tap-target);
+    height: var(--tap-target);
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--color-text);
+    cursor: pointer;
+  }
+
+  /* The theme toggle and the burger, pushed to the right. */
   .app-header__end {
     margin-left: auto;
+    gap: var(--space-1);
   }
 
   .app-brand__word {
@@ -1803,6 +1887,13 @@ label.button:has(input:focus-visible) {
 
   .app-footer__brand {
     border-right: 0;
+  }
+}
+
+@media (max-width: 48rem) and (prefers-reduced-motion: reduce) {
+  .app-nav,
+  .app-nav.is-open {
+    transition: none;
   }
 }
 
