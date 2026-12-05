@@ -54,7 +54,7 @@ const SECTIONS = [
     title: 'Associations',
     blurb:
       'Four words point to a fifth: find it among the traps. After each answer you see what every word means and how they connect.',
-    meta: '8 to 16 options, more as the level rises',
+    meta: '9 to 15 options, more as the level rises',
     cta: 'Play',
   },
 ];

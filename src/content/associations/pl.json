@@ -543,6 +543,436 @@
     "clues": ["szybki", "wyścig", "nogi", "park"],
     "decoys": ["chodzić", "prowadzić", "skakać"]
   },
+  "a1-101": {
+    "answer": "słoń",
+    "clues": ["szary", "trąba", "duży", "uszy"],
+    "decoys": ["mysz", "nosorożec", "wieloryb"]
+  },
+  "a1-102": {
+    "answer": "owca",
+    "clues": ["wełna", "trawa", "farma", "jagnię"],
+    "decoys": ["koza", "krowa", "królik"]
+  },
+  "a1-103": {
+    "answer": "pszczoła",
+    "clues": ["miód", "kwiat", "skrzydła", "owad"],
+    "decoys": ["motyl", "komar", "mrówka"]
+  },
+  "a1-104": {
+    "answer": "pomarańcza",
+    "clues": ["owoc", "sok", "słodki", "skórka"],
+    "decoys": ["cytryna", "banan", "cukier"]
+  },
+  "a1-105": {
+    "answer": "ziemniak",
+    "clues": ["warzywo", "ziemia", "gotować", "frytki"],
+    "decoys": ["marchewka", "cebula", "sól"]
+  },
+  "a1-106": {
+    "answer": "sok",
+    "clues": ["pomarańcza", "szklanka", "pić", "owoc"],
+    "decoys": ["mleko", "wino", "cytryna"]
+  },
+  "a1-107": {
+    "answer": "filiżanka",
+    "clues": ["herbata", "kawa", "ucho", "pić"],
+    "decoys": ["szklanka", "łyżeczka", "śniadanie"]
+  },
+  "a1-108": {
+    "answer": "łyżka",
+    "clues": ["zupa", "lody", "cukier", "herbata"],
+    "decoys": ["miska", "filiżanka", "ciasto"]
+  },
+  "a1-109": {
+    "answer": "lampa",
+    "clues": ["światło", "włącznik", "stół", "noc"],
+    "decoys": ["świeca", "księżyc", "telewizor"]
+  },
+  "a1-110": {
+    "answer": "poduszka",
+    "clues": ["łóżko", "głowa", "miękki", "spać"],
+    "decoys": ["koc", "kanapa", "czapka"]
+  },
+  "a1-111": {
+    "answer": "ręcznik",
+    "clues": ["łazienka", "prysznic", "suchy", "plaża"],
+    "decoys": ["mydło", "słońce", "suszarka do włosów"]
+  },
+  "a1-112": {
+    "answer": "mydło",
+    "clues": ["myć", "ręce", "woda", "bańki"],
+    "decoys": ["szampon", "umywalka", "ręcznik"]
+  },
+  "a1-113": {
+    "answer": "pociąg",
+    "clues": ["dworzec", "szyny", "bilet", "podróżować"],
+    "decoys": ["autobus", "tramwaj", "samolot"]
+  },
+  "a1-114": {
+    "answer": "taksówka",
+    "clues": ["samochód", "kierowca", "płacić", "lotnisko"],
+    "decoys": ["autobus", "samolot", "garaż"]
+  },
+  "a1-115": {
+    "answer": "pingwin",
+    "clues": ["lód", "zimny", "ptak", "czarno-biały"],
+    "decoys": ["zebra", "niedźwiedź polarny", "foka"]
+  },
+  "a1-116": {
+    "answer": "marchewka",
+    "clues": ["pomarańczowy", "królik", "warzywo", "ziemia"],
+    "decoys": ["dynia", "trawa", "ziemniak"]
+  },
+  "a1-117": {
+    "answer": "chmura",
+    "clues": ["niebo", "deszcz", "biały", "szary"],
+    "decoys": ["śnieg", "ptak", "parasol"]
+  },
+  "a1-118": {
+    "answer": "piasek",
+    "clues": ["plaża", "pustynia", "żółty", "drobny"],
+    "decoys": ["słońce", "kamień", "wielbłąd"]
+  },
+  "a1-119": {
+    "answer": "małpa",
+    "clues": ["banan", "drzewo", "dżungla", "ogon"],
+    "decoys": ["papuga", "wąż", "słoń"]
+  },
+  "a1-120": {
+    "answer": "świeczka",
+    "clues": ["ogień", "światło", "urodziny", "wosk"],
+    "decoys": ["lampa", "tort", "zapałka"]
+  },
+  "a1-121": {
+    "answer": "pianino",
+    "clues": ["muzyka", "klawisze", "czarno-biały", "grać"],
+    "decoys": ["gitara", "komputer", "radio"]
+  },
+  "a1-122": {
+    "answer": "obiad",
+    "clues": ["południe", "jeść", "jedzenie", "przerwa"],
+    "decoys": ["śniadanie", "kawa", "kolacja"]
+  },
+  "a1-123": {
+    "answer": "ucho",
+    "clues": ["słyszeć", "muzyka", "głowa", "dwa"],
+    "decoys": ["oko", "radio", "włosy"]
+  },
+  "a1-124": {
+    "answer": "włosy",
+    "clues": ["głowa", "szczotka", "długi", "grzebień"],
+    "decoys": ["czapka", "zęby", "ogon"]
+  },
+  "a1-125": {
+    "answer": "stopa",
+    "clues": ["but", "skarpetka", "chodzić", "palce"],
+    "decoys": ["sandał", "noga", "kozak"]
+  },
+  "a1-126": {
+    "answer": "sukienka",
+    "clues": ["nosić", "kobieta", "impreza", "długi"],
+    "decoys": ["spódnica", "kapelusz", "płaszcz"]
+  },
+  "a1-127": {
+    "answer": "skarpetka",
+    "clues": ["stopa", "but", "para", "wełna"],
+    "decoys": ["rękawiczka", "kozak", "szalik"]
+  },
+  "a1-128": {
+    "answer": "gniazdo",
+    "clues": ["ptak", "jajka", "drzewo", "dom"],
+    "decoys": ["kura", "klatka", "gałąź"]
+  },
+  "a1-129": {
+    "answer": "masło",
+    "clues": ["chleb", "żółty", "mleko", "nóż"],
+    "decoys": ["musztarda", "miód", "dżem"]
+  },
+  "a1-130": {
+    "answer": "długopis",
+    "clues": ["pisać", "papier", "atrament", "szkoła"],
+    "decoys": ["ołówek", "książka", "biurko"]
+  },
+  "a1-131": {
+    "answer": "pić",
+    "clues": ["woda", "szklanka", "spragniony", "sok"],
+    "decoys": ["nalewać", "myć", "pływać"]
+  },
+  "a1-132": {
+    "answer": "czytać",
+    "clues": ["książka", "gazeta", "litery", "okulary"],
+    "decoys": ["pisać", "kupować", "drukować"]
+  },
+  "a1-133": {
+    "answer": "chodzić",
+    "clues": ["stopy", "park", "powoli", "pies"],
+    "decoys": ["biegać", "siedzieć", "prowadzić"]
+  },
+  "a1-134": {
+    "answer": "bawić się",
+    "clues": ["dzieci", "gra", "piłka", "zabawki"],
+    "decoys": ["rzucać", "kupować", "wygrywać"]
+  },
+  "a1-135": {
+    "answer": "otwierać",
+    "clues": ["drzwi", "okno", "oczy", "prezent"],
+    "decoys": ["zamykać", "pukać", "malować"]
+  },
+  "a1-136": {
+    "answer": "gorący",
+    "clues": ["słońce", "lato", "ogień", "zupa"],
+    "decoys": ["ciepły", "czerwony", "jasny"]
+  },
+  "a1-137": {
+    "answer": "chory",
+    "clues": ["lekarz", "łóżko", "lekarstwo", "gorączka"],
+    "decoys": ["zmęczony", "smutny", "gorący"]
+  },
+  "a1-138": {
+    "answer": "słodki",
+    "clues": ["cukier", "ciasto", "czekolada", "miód"],
+    "decoys": ["brązowy", "pyszny", "miękki"]
+  },
+  "a1-139": {
+    "answer": "młody",
+    "clues": ["niemowlę", "dziecko", "kotek", "nastolatek"],
+    "decoys": ["mały", "uroczy", "słaby"]
+  },
+  "a1-140": {
+    "answer": "powolny",
+    "clues": ["ślimak", "żółw", "stary", "chodzić"],
+    "decoys": ["mały", "zmęczony", "cichy"]
+  },
+  "a1-141": {
+    "answer": "lew",
+    "clues": ["grzywa", "ryczeć", "Afryka", "zoo"],
+    "decoys": ["tygrys", "zebra", "krokodyl"]
+  },
+  "a1-142": {
+    "answer": "krowa",
+    "clues": ["mleko", "wołowina", "farma", "trawa"],
+    "decoys": ["koza", "koń", "ser"]
+  },
+  "a1-143": {
+    "answer": "królik",
+    "clues": ["marchewka", "długie uszy", "futro", "skakać"],
+    "decoys": ["osioł", "kot", "kangur"]
+  },
+  "a1-144": {
+    "answer": "żaba",
+    "clues": ["zielony", "skakać", "staw", "owady"],
+    "decoys": ["ryba", "konik polny", "kaczka"]
+  },
+  "a1-145": {
+    "answer": "niedźwiedź",
+    "clues": ["miód", "las", "futro", "zima"],
+    "decoys": ["pszczoła", "wiewiórka", "lis"]
+  },
+  "a1-146": {
+    "answer": "pająk",
+    "clues": ["pajęczyna", "osiem nóg", "kąt", "owady"],
+    "decoys": ["ośmiornica", "jaszczurka", "nietoperz"]
+  },
+  "a1-147": {
+    "answer": "pomidor",
+    "clues": ["czerwony", "sałatka", "pizza", "sos"],
+    "decoys": ["truskawka", "ser", "oliwka"]
+  },
+  "a1-148": {
+    "answer": "cukier",
+    "clues": ["słodki", "biały", "ciasto", "kawa"],
+    "decoys": ["sól", "miód", "mleko"]
+  },
+  "a1-149": {
+    "answer": "makaron",
+    "clues": ["Włochy", "spaghetti", "gotować", "sos"],
+    "decoys": ["pizza", "ryż", "ziemniak"]
+  },
+  "a1-150": {
+    "answer": "lody",
+    "clues": ["zimny", "słodki", "lato", "zamrażarka"],
+    "decoys": ["lemoniada", "ciasto", "arbuz"]
+  },
+  "a1-151": {
+    "answer": "dach",
+    "clues": [
+      "dom",
+      {
+        "word": "rynna",
+        "en": "gutter"
+      },
+      "komin",
+      "deszcz"
+    ],
+    "decoys": [
+      {
+        "word": "parasol",
+        "why": "An umbrella keeps the rain off, but it is not part of a house and has no chimney or gutter."
+      },
+      {
+        "word": "ściana",
+        "why": "A wall is part of a house, but the chimney and the gutter are not on it and it does not keep the rain off from above."
+      },
+      {
+        "word": "łazienka",
+        "why": "A bathroom is in a house and full of water, but it has no chimney or gutter and does not keep out the rain."
+      }
+    ],
+    "why": "A roof is on top of a house, has the chimney on it, keeps the rain out and sends it down the gutter."
+  },
+  "a1-152": {
+    "answer": "talerz",
+    "clues": ["płaski", "okrągły", "jedzenie", "zmywarka"],
+    "decoys": ["miska", "pizza", "moneta"]
+  },
+  "a1-153": {
+    "answer": "butelka",
+    "clues": ["woda", "mleko", "wino", "plastik"],
+    "decoys": ["kubek", "lodówka", "torba"]
+  },
+  "a1-154": {
+    "answer": "ołówek",
+    "clues": ["rysować", "pisać", "gumka", "drewno"],
+    "decoys": ["długopis", "kredka", "kreda"]
+  },
+  "a1-155": {
+    "answer": "szafa",
+    "clues": ["ubrania", "sypialnia", "wieszaki", "drzwi"],
+    "decoys": ["szuflada", "sklep", "walizka"]
+  },
+  "a1-156": {
+    "answer": "usta",
+    "clues": ["wargi", "język", "zęby", "jeść"],
+    "decoys": ["dentysta", "gardło", "szczoteczka do zębów"]
+  },
+  "a1-157": {
+    "answer": "palec",
+    "clues": ["ręka", "pierścionek", "paznokieć", "rękawiczka"],
+    "decoys": [
+      {
+        "word": "stopa",
+        "en": "foot",
+        "why": "Your toes on the foot have nails too, but the foot is not part of the hand, wears no ring and goes into a sock, not a glove."
+      },
+      "nadgarstek",
+      "bransoletka"
+    ]
+  },
+  "a1-158": {
+    "answer": "noga",
+    "clues": ["kolano", "stopa", "spodnie", "chodzić"],
+    "decoys": ["but", "skarpetka", "spódnica"]
+  },
+  "a1-159": {
+    "answer": "babcia",
+    "clues": ["stary", "wnuki", "rodzina", "opowieści"],
+    "decoys": ["ciocia", "nauczycielka", "mama"]
+  },
+  "a1-160": {
+    "answer": "park",
+    "clues": ["drzewa", "ławka", "trawa", "plac zabaw"],
+    "decoys": ["ogród", "las", "szkoła"]
+  },
+  "a1-161": {
+    "answer": "kura",
+    "clues": ["jajka", "pióra", "kogut", "farma"],
+    "decoys": ["kaczka", "papuga", "gniazdo"]
+  },
+  "a1-162": {
+    "answer": "ulica",
+    "clues": ["samochody", "domy", "chodnik", "światła"],
+    "decoys": ["parking", "garaż", "most"]
+  },
+  "a1-163": {
+    "answer": "spodnie",
+    "clues": ["nogi", "pasek", "kieszenie", "dżinsy"],
+    "decoys": ["spódnica", "szorty", "kurtka"]
+  },
+  "a1-164": {
+    "answer": "kozaki",
+    "clues": ["stopy", "zima", "skóra", "błoto"],
+    "decoys": ["skarpetki", "sandały", "rękawiczki"]
+  },
+  "a1-165": {
+    "answer": "niebo",
+    "clues": ["niebieski", "chmury", "gwiazdy", "słońce"],
+    "decoys": ["noc", "kosmos", "morze"]
+  },
+  "a1-166": {
+    "answer": "trawa",
+    "clues": ["zielony", "krowa", "ogród", "piłka nożna"],
+    "decoys": ["drzewo", "pole", "żaba"]
+  },
+  "a1-167": {
+    "answer": "liść",
+    "clues": ["drzewo", "zielony", "jesień", "roślina"],
+    "decoys": ["kwiat", "jabłko", "trawa"]
+  },
+  "a1-168": {
+    "answer": "wieczór",
+    "clues": ["kolacja", "zachód słońca", "po pracy", "ciemno"],
+    "decoys": ["noc", "restauracja", "jesień"]
+  },
+  "a1-169": {
+    "answer": "muzyka",
+    "clues": ["piosenka", "radio", "koncert", "taniec"],
+    "decoys": ["impreza", "teatr", "pianino"]
+  },
+  "a1-170": {
+    "answer": "pierścionek",
+    "clues": ["palec", "złoto", "ślub", "diament"],
+    "decoys": ["naszyjnik", "zegarek", "korona"]
+  },
+  "a1-171": {
+    "answer": "siedzieć",
+    "clues": ["krzesło", "ławka", "kanapa", "odpoczywać"],
+    "decoys": ["spać", "leżeć", "czekać"]
+  },
+  "a1-172": {
+    "answer": "mówić",
+    "clues": ["usta", "język", "słowa", "telefon"],
+    "decoys": ["słuchać", "pisać", "śpiewać"]
+  },
+  "a1-173": {
+    "answer": "rysować",
+    "clues": ["ołówek", "papier", "obrazek", "kredka"],
+    "decoys": ["pisać", "malować", "czytać"]
+  },
+  "a1-174": {
+    "answer": "kroić",
+    "clues": ["nóż", "nożyczki", "chleb", "cebula"],
+    "decoys": ["jeść", "gotować", "otwierać"]
+  },
+  "a1-175": {
+    "answer": "rzucać",
+    "clues": ["piłka", "kamień", "ręka", "daleko"],
+    "decoys": ["kopać", "łapać", "nosić"]
+  },
+  "a1-176": {
+    "answer": "duży",
+    "clues": ["słoń", "wieloryb", "góra", "olbrzym"],
+    "decoys": ["wysoki", "szary", "silny"]
+  },
+  "a1-177": {
+    "answer": "zielony",
+    "clues": ["trawa", "żaba", "liść", "sałata"],
+    "decoys": ["świeży", "mokry", "brązowy"]
+  },
+  "a1-178": {
+    "answer": "biały",
+    "clues": ["śnieg", "mleko", "chmura", "zęby"],
+    "decoys": ["zimny", "czysty", "miękki"]
+  },
+  "a1-179": {
+    "answer": "długi",
+    "clues": ["wąż", "rzeka", "włosy", "pociąg"],
+    "decoys": ["szybki", "cienki", "mokry"]
+  },
+  "a1-180": {
+    "answer": "miękki",
+    "clues": ["poduszka", "koc", "kot", "łóżko"],
+    "decoys": ["ciepły", "czysty", "biały"]
+  },
   "a2-001": {
     "answer": "wakacje",
     "clues": ["walizka", "plaża", "hotel", "odpoczywać"],
@@ -1716,6 +2146,765 @@
     "answer": "hotel",
     "clues": ["pokój", "recepcja", "klucz", "noc"],
     "decoys": ["hostel", "dom", "szpital"]
+  },
+  "a2-151": {
+    "answer": "piekarnik",
+    "clues": ["piec", "gorący", "kuchnia", "chleb"],
+    "decoys": ["lodówka", "piekarnia", "toster"]
+  },
+  "a2-152": {
+    "answer": "czajnik",
+    "clues": ["gotować", "woda", "herbata", "gwizdek"],
+    "decoys": ["filiżanka", "imbryk", "garnek"]
+  },
+  "a2-153": {
+    "answer": "koc",
+    "clues": ["ciepły", "łóżko", "wełna", "przykrywać"],
+    "decoys": ["sweter", "poduszka", "prześcieradło"]
+  },
+  "a2-154": {
+    "answer": "zasłona",
+    "clues": ["okno", "zasuwać", "ciemny", "materiał"],
+    "decoys": ["drzwi", "roleta", "noc"]
+  },
+  "a2-155": {
+    "answer": "balkon",
+    "clues": ["mieszkanie", "na zewnątrz", "kwiaty", "widok"],
+    "decoys": ["ogród", "okno", "dach"]
+  },
+  "a2-156": {
+    "answer": "drabina",
+    "clues": ["wspinać się", "stopnie", "wysoki", "dach"],
+    "decoys": ["schody", "drzewo", "winda"]
+  },
+  "a2-157": {
+    "answer": "nożyczki",
+    "clues": ["ciąć", "papier", "włosy", "ostry"],
+    "decoys": ["nóż", "grzebień", "klej"]
+  },
+  "a2-158": {
+    "answer": "koperta",
+    "clues": ["list", "znaczek", "adres", "poczta"],
+    "decoys": ["paczka", "pocztówka", "skrzynka pocztowa"]
+  },
+  "a2-159": {
+    "answer": "przepis",
+    "clues": ["gotować", "składniki", "kroki", "książka"],
+    "decoys": ["menu", "lista zakupów", "kucharz"]
+  },
+  "a2-160": {
+    "answer": "moneta",
+    "clues": ["pieniądze", "okrągły", "metal", "kieszeń"],
+    "decoys": ["banknot", "klucz", "medal"]
+  },
+  "a2-161": {
+    "answer": "słownik",
+    "clues": ["słowa", "znaczenie", "język", "alfabet"],
+    "decoys": ["książka", "nauczyciel", "tłumacz"]
+  },
+  "a2-162": {
+    "answer": "zadanie domowe",
+    "clues": ["szkoła", "nauczyciel", "wieczór", "ćwiczenia"],
+    "decoys": ["lekcja", "egzamin", "siłownia"]
+  },
+  "a2-163": {
+    "answer": "rozkład jazdy",
+    "clues": [
+      "pociąg",
+      "godziny",
+      {
+        "word": "autobus",
+        "en": "bus"
+      },
+      {
+        "word": "przystanek",
+        "en": "bus stop"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "zegar",
+        "why": "A clock shows the hours at the station, but not a list of trains or buses."
+      },
+      {
+        "word": "bilet",
+        "why": "You need a ticket for a train or a bus, but it does not show the times."
+      },
+      {
+        "word": "kalendarz",
+        "why": "A calendar shows days and dates, but not the times of trains and buses at a stop."
+      }
+    ],
+    "why": "A timetable shows the times of trains and buses, for example at the bus stop."
+  },
+  "a2-164": {
+    "answer": "karetka",
+    "clues": ["szpital", "syrena", "wypadek", "nagły przypadek"],
+    "decoys": ["policja", "lekarz", "wóz strażacki"]
+  },
+  "a2-165": {
+    "answer": "złodziej",
+    "clues": ["kraść", "policja", "noc", "maska"],
+    "decoys": ["policjant", "alarm", "superbohater"]
+  },
+  "a2-166": {
+    "answer": "hydraulik",
+    "clues": ["woda", "rura", "łazienka", "przeciek"],
+    "decoys": ["elektryk", "sprzątaczka", "mechanik"]
+  },
+  "a2-167": {
+    "answer": "listonosz",
+    "clues": [
+      {
+        "word": "koperty",
+        "en": "envelopes"
+      },
+      "torba",
+      "mundur",
+      "drzwi"
+    ],
+    "decoys": [
+      {
+        "word": "pilot",
+        "why": "A pilot wears a uniform, but does not bring envelopes to your door."
+      },
+      {
+        "word": "sąsiad",
+        "why": "A neighbour comes to your door and may bring your envelopes, but wears no uniform."
+      },
+      {
+        "word": "kurier",
+        "why": "A courier comes to your door with a bag, but brings parcels, not your daily envelopes."
+      }
+    ],
+    "why": "A postman brings envelopes (letters) in his bag to your door and wears a uniform."
+  },
+  "a2-168": {
+    "answer": "bliźniaki",
+    "clues": ["bracia", "taki sam", "urodziny", "matka"],
+    "decoys": ["kuzyni", "przyjaciele", "rodzice"]
+  },
+  "a2-169": {
+    "answer": "dżungla",
+    "clues": ["małpa", "drzewa", "gorący", "deszcz"],
+    "decoys": ["pustynia", "zoo", "las"]
+  },
+  "a2-170": {
+    "answer": "wybrzeże",
+    "clues": ["morze", "plaża", "ląd", "fale"],
+    "decoys": ["wyspa", "port", "rzeka"]
+  },
+  "a2-171": {
+    "answer": "wąż",
+    "clues": ["długi", "jad", "syczeć", "bez nóg"],
+    "decoys": ["robak", "pająk", "ryba"]
+  },
+  "a2-172": {
+    "answer": "delfin",
+    "clues": ["morze", "mądry", "skakać", "pływać"],
+    "decoys": ["rekin", "żaba", "wieloryb"]
+  },
+  "a2-173": {
+    "answer": "sowa",
+    "clues": ["noc", "ptak", "oczy", "mądry"],
+    "decoys": ["nietoperz", "papuga", "kot"]
+  },
+  "a2-174": {
+    "answer": "grzyb",
+    "clues": ["las", "jesień", "zupa", "trucizna"],
+    "decoys": ["jagoda", "liść", "cebula"]
+  },
+  "a2-175": {
+    "answer": "truskawka",
+    "clues": ["czerwony", "lato", "śmietana", "nasionka"],
+    "decoys": ["wiśnia", "pomidor", "lody"]
+  },
+  "a2-176": {
+    "answer": "mąka",
+    "clues": ["biały", "chleb", "ciasto", "piec"],
+    "decoys": ["cukier", "piekarnik", "sól"]
+  },
+  "a2-177": {
+    "answer": "dżem",
+    "clues": ["owoce", "cukier", "chleb", "słoik"],
+    "decoys": ["miód", "sok", "masło"]
+  },
+  "a2-178": {
+    "answer": "kaszel",
+    "clues": ["przeziębienie", "gardło", "lekarz", "lekarstwo"],
+    "decoys": ["ból głowy", "gorączka", "szalik"]
+  },
+  "a2-179": {
+    "answer": "lekarstwo",
+    "clues": ["apteka", "lekarz", "chory", "tabletki"],
+    "decoys": ["pielęgniarka", "szpital", "witaminy"]
+  },
+  "a2-180": {
+    "answer": "broda",
+    "clues": ["twarz", "włosy", "mężczyzna", "golić się"],
+    "decoys": ["wąsy", "maszynka do golenia", "brwi"]
+  },
+  "a2-181": {
+    "answer": "naszyjnik",
+    "clues": ["szyja", "złoto", "biżuteria", "perły"],
+    "decoys": ["szalik", "pierścionek", "kolczyki"]
+  },
+  "a2-182": {
+    "answer": "rękawiczki",
+    "clues": ["ręce", "zima", "palce", "para"],
+    "decoys": ["skarpetki", "szalik", "pierścionki"]
+  },
+  "a2-183": {
+    "answer": "piżama",
+    "clues": ["spać", "łóżko", "noc", "nosić"],
+    "decoys": ["koc", "sen", "kapcie"]
+  },
+  "a2-184": {
+    "answer": "cyrk",
+    "clues": ["klaun", "namiot", "zwierzęta", "akrobata"],
+    "decoys": ["zoo", "teatr", "kemping"]
+  },
+  "a2-185": {
+    "answer": "latawiec",
+    "clues": ["wiatr", "niebo", "sznurek", "latać"],
+    "decoys": ["balon", "ptak", "samolot"]
+  },
+  "a2-186": {
+    "answer": "balon",
+    "clues": ["impreza", "powietrze", "kolorowy", "pękać"],
+    "decoys": ["bańka", "opona", "flaga"]
+  },
+  "a2-187": {
+    "answer": "skrzypce",
+    "clues": ["muzyka", "struny", "orkiestra", "smyczek"],
+    "decoys": ["gitara", "pianino", "bęben"]
+  },
+  "a2-188": {
+    "answer": "medal",
+    "clues": ["złoto", "wygrywać", "sport", "szyja"],
+    "decoys": ["puchar", "naszyjnik", "moneta"]
+  },
+  "a2-189": {
+    "answer": "stadion",
+    "clues": ["piłka nożna", "kibice", "mecz", "miejsca"],
+    "decoys": ["kino", "piłka", "telewizor"]
+  },
+  "a2-190": {
+    "answer": "słuchawki",
+    "clues": ["muzyka", "uszy", "słuchać", "telefon"],
+    "decoys": ["radio", "kolczyki", "głośnik"]
+  },
+  "a2-191": {
+    "answer": "myć",
+    "clues": ["brudny", "mydło", "podłoga", "okno"],
+    "decoys": ["malować", "naprawiać", "zamiatać"]
+  },
+  "a2-192": {
+    "answer": "sprzedawać",
+    "clues": ["sklep", "pieniądze", "cena", "klient"],
+    "decoys": ["kupować", "płacić", "pożyczać"]
+  },
+  "a2-193": {
+    "answer": "wysyłać",
+    "clues": ["list", "e-mail", "poczta", "wiadomość"],
+    "decoys": ["pisać", "czytać", "otrzymywać"]
+  },
+  "a2-194": {
+    "answer": "łapać",
+    "clues": ["piłka", "ryba", "autobus", "złodziej"],
+    "decoys": [
+      "rzucać",
+      {
+        "word": "spóźniać się",
+        "en": "be late",
+        "why": "You can be late for the bus, but you are not late for a ball, a fish or a thief."
+      },
+      "gonić"
+    ]
+  },
+  "a2-195": {
+    "answer": "całować",
+    "clues": ["miłość", "usta", "dobranoc", "policzek"],
+    "decoys": ["przytulać", "uśmiechać się", "szeptać"]
+  },
+  "a2-196": {
+    "answer": "krzyczeć",
+    "clues": ["głośny", "zły", "głos", "daleko"],
+    "decoys": ["śpiewać", "szeptać", "biegać"]
+  },
+  "a2-197": {
+    "answer": "skakać",
+    "clues": ["wysoko", "żaba", "kangur", "skakanka"],
+    "decoys": ["wspinać się", "pływać", "latać"]
+  },
+  "a2-198": {
+    "answer": "zapraszać",
+    "clues": ["impreza", "goście", "kartka", "wesele"],
+    "decoys": ["świętować", "tańczyć", "odwiedzać"]
+  },
+  "a2-199": {
+    "answer": "kraść",
+    "clues": ["złodziej", "pieniądze", "policja", "portfel"],
+    "decoys": ["gubić", "znajdować", "płacić"]
+  },
+  "a2-200": {
+    "answer": "piec",
+    "clues": ["piekarnik", "ciasto", "chleb", "mąka"],
+    "decoys": ["gotować", "jeść", "kupować"]
+  },
+  "a2-201": {
+    "answer": "bogaty",
+    "clues": ["pieniądze", "duży dom", "milioner", "drogi samochód"],
+    "decoys": ["sławny", "szczęśliwy", "dumny"]
+  },
+  "a2-202": {
+    "answer": "ciężki",
+    "clues": ["walizka", "kamień", "słoń", "nosić"],
+    "decoys": ["duży", "silny", "pełny"]
+  },
+  "a2-203": {
+    "answer": "ostry",
+    "clues": ["nóż", "nożyczki", "zęby", "ciąć"],
+    "decoys": ["niebezpieczny", "metalowy", "twardy"]
+  },
+  "a2-204": {
+    "answer": "pikantny",
+    "clues": ["pieprz", "curry", "piekący", "chili"],
+    "decoys": ["słony", "pyszny", "czerwony"]
+  },
+  "a2-205": {
+    "answer": "spragniony",
+    "clues": ["woda", "pić", "pustynia", "suchy"],
+    "decoys": ["głodny", "gorący", "zmęczony"]
+  },
+  "a2-206": {
+    "answer": "zaskoczony",
+    "clues": ["niespodziewany", "impreza", "prezent", "wielkie oczy"],
+    "decoys": ["szczęśliwy", "przestraszony", "podekscytowany"]
+  },
+  "a2-207": {
+    "answer": "zabawny",
+    "clues": ["dowcip", "śmiać się", "klaun", "komedia"],
+    "decoys": ["szczęśliwy", "głupi", "głośny"]
+  },
+  "a2-208": {
+    "answer": "leniwy",
+    "clues": ["kanapa", "spać", "praca", "kot"],
+    "decoys": ["zmęczony", "wygodny", "znudzony"]
+  },
+  "a2-209": {
+    "answer": "zepsuty",
+    "clues": [
+      {
+        "word": "zabawka",
+        "en": "toy"
+      },
+      "naprawiać",
+      {
+        "word": "samochód",
+        "en": "car"
+      },
+      "telefon"
+    ],
+    "decoys": [
+      {
+        "word": "drogi",
+        "why": "A phone or a car can be expensive, and so can a repair, but expensive does not mean it stopped working."
+      },
+      {
+        "word": "brudny",
+        "why": "A toy or a phone can be dirty, but you clean it; you do not repair it."
+      },
+      {
+        "word": "zgubiony",
+        "why": "A phone or a toy can be lost, but then you look for it; you cannot repair it."
+      }
+    ],
+    "why": "A toy, a phone or a car can be broken; then you need to repair it."
+  },
+  "a2-210": {
+    "answer": "słoneczny",
+    "clues": [
+      "lato",
+      "plaża",
+      {
+        "word": "opalać się",
+        "en": "sunbathe"
+      },
+      "pogoda"
+    ],
+    "decoys": [
+      {
+        "word": "gorący",
+        "why": "Summer and the beach are hot, but hot is about temperature; you sunbathe because the sun shines."
+      },
+      {
+        "word": "suchy",
+        "why": "Summer weather can be dry, but dry means no rain, not sunshine for sunbathing."
+      },
+      {
+        "word": "pochmurny",
+        "why": "Cloudy is weather too, but then you cannot sunbathe on the beach."
+      }
+    ],
+    "why": "Sunny weather in summer means going to the beach and sunbathing."
+  },
+  "a2-211": {
+    "answer": "piekarnia",
+    "clues": ["chleb", "ciasto", "piec", "mąka"],
+    "decoys": ["supermarket", "kuchnia", "restauracja"]
+  },
+  "a2-212": {
+    "answer": "kasjer",
+    "clues": ["supermarket", "pieniądze", "paragon", "kolejka"],
+    "decoys": ["kelner", "klient", "bank"]
+  },
+  "a2-213": {
+    "answer": "kawiarnia",
+    "clues": ["kawa", "ciasto", "kelner", "przyjaciele"],
+    "decoys": ["piekarnia", "kuchnia", "śniadanie"]
+  },
+  "a2-214": {
+    "answer": "księgarnia",
+    "clues": ["powieści", "półki", "kupować", "autor"],
+    "decoys": ["biblioteka", "supermarket", "kiosk"]
+  },
+  "a2-215": {
+    "answer": "klasa",
+    "clues": ["tablica", "ławki", "uczniowie", "nauczyciel"],
+    "decoys": ["biuro", "biblioteka", "przedszkole"]
+  },
+  "a2-216": {
+    "answer": "weterynarz",
+    "clues": ["zwierzęta", "chory", "zastrzyk", "pies"],
+    "decoys": ["lekarz", "pielęgniarka", "sklep zoologiczny"]
+  },
+  "a2-217": {
+    "answer": "kierowca",
+    "clues": ["autobus", "taksówka", "kierownica", "prawo jazdy"],
+    "decoys": ["pasażer", "pilot", "mechanik"]
+  },
+  "a2-218": {
+    "answer": "nietoperz",
+    "clues": ["noc", "skrzydła", "jaskinia", "do góry nogami"],
+    "decoys": ["sowa", "pająk", "ćma"]
+  },
+  "a2-219": {
+    "answer": "krab",
+    "clues": ["morze", "szczypce", "plaża", "bokiem"],
+    "decoys": ["homar", "muszla", "mewa"]
+  },
+  "a2-220": {
+    "answer": "zachód słońca",
+    "clues": ["wieczór", "niebo", "czerwony", "plaża"],
+    "decoys": ["wschód słońca", "tęcza", "księżyc"]
+  },
+  "a2-221": {
+    "answer": "mgła",
+    "clues": ["szary", "gęsty", "poranek", "latarnia morska"],
+    "decoys": ["burza", "chmura", "dym"]
+  },
+  "a2-222": {
+    "answer": "grzmot",
+    "clues": ["błyskawica", "burza", "głośny", "niebo"],
+    "decoys": ["deszcz", "wiatr", "fajerwerki"]
+  },
+  "a2-223": {
+    "answer": "wilk",
+    "clues": ["las", "wyć", "księżyc", "szary"],
+    "decoys": ["pies", "sowa", "lis"]
+  },
+  "a2-224": {
+    "answer": "motyl",
+    "clues": ["skrzydła", "kwiat", "kolorowy", "gąsienica"],
+    "decoys": ["pszczoła", "ptak", "ćma"]
+  },
+  "a2-225": {
+    "answer": "rekin",
+    "clues": ["morze", "ostre zęby", "płetwa", "niebezpieczny"],
+    "decoys": ["delfin", "krokodyl", "wieloryb"]
+  },
+  "a2-226": {
+    "answer": "wielbłąd",
+    "clues": ["pustynia", "garb", "jeździć", "piasek"],
+    "decoys": ["wąż", "koń", "kaktus"]
+  },
+  "a2-227": {
+    "answer": "papuga",
+    "clues": ["kolorowy", "mówić", "klatka", "dżungla"],
+    "decoys": ["kanarek", "małpa", "motyl"]
+  },
+  "a2-228": {
+    "answer": "oparzenie słoneczne",
+    "clues": ["plaża", "czerwony", "skóra", "lato"],
+    "decoys": ["opalenizna", "wysypka", "gorączka"]
+  },
+  "a2-229": {
+    "answer": "kemping",
+    "clues": ["namiot", "ognisko", "śpiwór", "las"],
+    "decoys": ["piknik", "wędrówka", "festiwal"]
+  },
+  "a2-230": {
+    "answer": "puzzle",
+    "clues": ["kawałki", "obrazek", "układać", "cierpliwość"],
+    "decoys": ["gra", "egzamin", "szachy"]
+  },
+  "a2-231": {
+    "answer": "bateria",
+    "clues": ["telefon", "ładować", "pusty", "pilot"],
+    "decoys": ["ładowarka", "wtyczka", "prąd"]
+  },
+  "a2-232": {
+    "answer": "młotek",
+    "clues": ["gwóźdź", "narzędzie", "drewno", "uderzać"],
+    "decoys": ["piła", "śrubokręt", "siekiera"]
+  },
+  "a2-233": {
+    "answer": "lina",
+    "clues": ["węzeł", "wspinać się", "łódź", "gruby"],
+    "decoys": ["drabina", "sznurek", "łańcuch"]
+  },
+  "a2-234": {
+    "answer": "klej",
+    "clues": ["papier", "lepki", "naprawiać", "prace plastyczne"],
+    "decoys": ["taśma", "nożyczki", "znaczek"]
+  },
+  "a2-235": {
+    "answer": "naleśnik",
+    "clues": ["mąka", "jajka", "mleko", "przewracać"],
+    "decoys": ["ciasto", "omlet", "chleb"]
+  },
+  "a2-236": {
+    "answer": "cebula",
+    "clues": ["łzy", "warstwy", "zapach", "zupa"],
+    "decoys": ["czosnek", "kapusta", "papryczka chili"]
+  },
+  "a2-237": {
+    "answer": "popcorn",
+    "clues": ["kino", "sól", "masło", "chrupiący"],
+    "decoys": ["chipsy", "orzechy", "tost"]
+  },
+  "a2-238": {
+    "answer": "pasek",
+    "clues": ["spodnie", "skóra", "talia", "sprzączka"],
+    "decoys": ["but", "torba", "zegarek"]
+  },
+  "a2-239": {
+    "answer": "kieszeń",
+    "clues": ["płaszcz", "dżinsy", "ręka", "klucze"],
+    "decoys": ["torba", "portfel", "rękaw"]
+  },
+  "a2-240": {
+    "answer": "znaczek",
+    "clues": ["koperta", "poczta", "list", "zbierać"],
+    "decoys": ["pocztówka", "naklejka", "moneta"]
+  },
+  "a2-241": {
+    "answer": "plecak",
+    "clues": ["ramiona", "wędrówka", "szkoła", "książki"],
+    "decoys": ["kurtka", "piórnik", "biblioteka"]
+  },
+  "a2-242": {
+    "answer": "pamiętnik",
+    "clues": ["sekret", "pisać", "strony", "kłódka"],
+    "decoys": ["książka", "list", "sejf"]
+  },
+  "a2-243": {
+    "answer": "odkurzacz",
+    "clues": [
+      {
+        "word": "okruchy",
+        "en": "crumbs"
+      },
+      "dywan",
+      "podłoga",
+      "hałas"
+    ],
+    "decoys": [
+      {
+        "word": "miotła",
+        "why": "A broom sweeps crumbs from the floor, but it makes no noise and does not clean carpets well."
+      },
+      {
+        "word": "mop",
+        "why": "A mop cleans the floor, but it uses water, makes no noise and is not for crumbs on the carpet."
+      },
+      {
+        "word": "kosiarka",
+        "why": "A lawn mower makes a lot of noise, but it cuts grass, not crumbs from a carpet."
+      }
+    ],
+    "why": "A vacuum cleaner sucks the crumbs from the carpet and the floor and makes a lot of noise."
+  },
+  "a2-244": {
+    "answer": "kosz",
+    "clues": ["śmieci", "pokrywa", "kuchnia", "zapach"],
+    "decoys": ["lodówka", "toaleta", "pudełko"]
+  },
+  "a2-245": {
+    "answer": "dywan",
+    "clues": ["podłoga", "miękki", "salon", "wzór"],
+    "decoys": ["kanapa", "koc", "płytki"]
+  },
+  "a2-246": {
+    "answer": "adres",
+    "clues": ["ulica", "numer", "koperta", "dom"],
+    "decoys": ["list", "mapa", "listonosz"]
+  },
+  "a2-247": {
+    "answer": "zlew",
+    "clues": ["kuchnia", "kran", "naczynia", "woda"],
+    "decoys": ["wanna", "zmywarka", "lodówka"]
+  },
+  "a2-248": {
+    "answer": "czereśnia",
+    "clues": ["czerwony", "drzewo", "mały", "pestka"],
+    "decoys": ["truskawka", "jabłko", "pomidor"]
+  },
+  "a2-249": {
+    "answer": "płot",
+    "clues": ["ogród", "drewno", "furtka", "sąsiad"],
+    "decoys": ["mur", "żywopłot", "drzwi"]
+  },
+  "a2-250": {
+    "answer": "pocztówka",
+    "clues": ["wakacje", "znaczek", "obrazek", "pisać"],
+    "decoys": ["list", "zdjęcie", "pamiątka"]
+  },
+  "a2-251": {
+    "answer": "nosić",
+    "clues": ["torba", "ciężki", "ręce", "zakupy"],
+    "decoys": ["trzymać", "podnosić", "kupować"]
+  },
+  "a2-252": {
+    "answer": "jeździć",
+    "clues": ["koń", "rower", "motocykl", "siodło"],
+    "decoys": ["pchać", "spadać", "siedzieć"]
+  },
+  "a2-253": {
+    "answer": "pukać",
+    "clues": ["drzwi", "gość", "ręka", "Proszę wejść!"],
+    "decoys": ["dzwonić", "wchodzić", "czekać"]
+  },
+  "a2-254": {
+    "answer": "płacić",
+    "clues": ["pieniądze", "rachunek", "kasjer", "karta"],
+    "decoys": ["kupować", "oszczędzać", "pożyczać"]
+  },
+  "a2-255": {
+    "answer": "gotować",
+    "clues": ["woda", "czajnik", "jajko", "gorący"],
+    "decoys": [
+      {
+        "word": "piec",
+        "en": "bake",
+        "why": "You bake a cake with eggs in a hot oven, but you don't bake water or use a kettle."
+      },
+      "smażyć",
+      "nalewać"
+    ]
+  },
+  "a2-256": {
+    "answer": "uśmiechać się",
+    "clues": ["szczęśliwy", "usta", "zdjęcie", "przyjazny"],
+    "decoys": ["śmiać się", "machać", "całować"]
+  },
+  "a2-257": {
+    "answer": "spotykać się",
+    "clues": ["przyjaciel", "kawiarnia", "uścisk dłoni", "randka"],
+    "decoys": ["odwiedzać", "dzwonić", "czekać"]
+  },
+  "a2-258": {
+    "answer": "przegrywać",
+    "clues": [
+      "mecz",
+      "drużyna",
+      {
+        "word": "rozczarowanie",
+        "en": "disappointment"
+      },
+      {
+        "word": "przeciwnik",
+        "en": "opponent"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "wygrywać",
+        "why": "A team can win a match against an opponent, but winning brings joy, not disappointment."
+      },
+      {
+        "word": "trenować",
+        "en": "train",
+        "why": "A team trains for a match, but training has no opponent and is not lost."
+      },
+      {
+        "word": "płakać",
+        "en": "cry",
+        "why": "You may cry from disappointment, but crying has nothing to do with a match, a team or an opponent."
+      }
+    ],
+    "why": "In Polish you lose a match (przegrywać) but lose keys with another verb (gubić), so here the clues are about sport: your team loses a match to an opponent, and that brings disappointment."
+  },
+  "a2-259": {
+    "answer": "liczyć",
+    "clues": ["liczby", "pieniądze", "palce", "jeden, dwa, trzy"],
+    "decoys": ["płacić", "obliczać", "pisać na klawiaturze"]
+  },
+  "a2-260": {
+    "answer": "spadać",
+    "clues": ["liście", "deszcz", "śnieg", "schody"],
+    "decoys": ["latać", "wiać", "rosnąć"]
+  },
+  "a2-261": {
+    "answer": "wietrzny",
+    "clues": ["latawiec", "burza", "jesień", "fale"],
+    "decoys": ["zimny", "pochmurny", "mokry"]
+  },
+  "a2-262": {
+    "answer": "pełny",
+    "clues": ["autobus", "szklanka", "żołądek", "hotel"],
+    "decoys": ["zatłoczony", "zajęty", "okrągły"]
+  },
+  "a2-263": {
+    "answer": "przyjazny",
+    "clues": ["uśmiech", "sąsiad", "pomoc", "cześć"],
+    "decoys": ["uprzejmy", "szczęśliwy", "zabawny"]
+  },
+  "a2-264": {
+    "answer": "wygodny",
+    "clues": ["kanapa", "łóżko", "kapcie", "fotel"],
+    "decoys": ["ciepły", "drogi", "zmęczony"]
+  },
+  "a2-265": {
+    "answer": "ostrożny",
+    "clues": ["lód", "nóż", "ruch uliczny", "powoli"],
+    "decoys": ["niebezpieczny", "powolny", "zdenerwowany"]
+  },
+  "a2-266": {
+    "answer": "kwaśny",
+    "clues": ["cytryna", "ocet", "zielone jabłko", "mleko"],
+    "decoys": ["słodki", "świeży", "gorzki"]
+  },
+  "a2-267": {
+    "answer": "świeży",
+    "clues": ["chleb", "ryba", "powietrze", "warzywa"],
+    "decoys": ["czysty", "zdrowy", "ciepły"]
+  },
+  "a2-268": {
+    "answer": "podekscytowany",
+    "clues": ["urodziny", "prezenty", "wakacje", "nie mogę zasnąć"],
+    "decoys": ["szczęśliwy", "zdenerwowany", "zaskoczony"]
+  },
+  "a2-269": {
+    "answer": "głęboki",
+    "clues": ["morze", "jezioro", "dziura", "nurek"],
+    "decoys": ["mokry", "ciemny", "zimny"]
+  },
+  "a2-270": {
+    "answer": "spóźniony",
+    "clues": ["korek", "opóźnienie", "zegar", "przepraszam"],
+    "decoys": ["zły", "powolny", "zdenerwowany"]
   },
   "b1-001": {
     "answer": "rozmowa kwalifikacyjna",
@@ -2950,5 +4139,1071 @@
     "answer": "termin",
     "clues": ["data", "skończyć", "spóźniony", "projekt"],
     "decoys": ["wizyta", "kalendarz", "opóźnienie"]
+  },
+  "b1-201": {
+    "answer": "paragon",
+    "clues": ["sklep", "papier", "dowód", "zwrot"],
+    "decoys": ["bilet", "torba", "gwarancja"]
+  },
+  "b1-202": {
+    "answer": "zwrot pieniędzy",
+    "clues": [
+      {
+        "word": "oddawać",
+        "en": "give back"
+      },
+      "sklep",
+      "reklamacja",
+      "zepsuty"
+    ],
+    "decoys": [
+      {
+        "word": "zniżka",
+        "why": "A shop gives a discount so you pay less, but not because something is broken or you complained."
+      },
+      {
+        "word": "paragon",
+        "why": "You show the receipt at the shop when something is broken, but the receipt is not the money given back."
+      },
+      {
+        "word": "naprawa",
+        "why": "A broken product can go back to the shop for repair, but then you get the product back, not your money."
+      }
+    ],
+    "why": "If a product is broken and you make a complaint, the shop gives you your money back: a refund."
+  },
+  "b1-203": {
+    "answer": "okazja",
+    "clues": ["tani", "targ", "cena", "dobry interes"],
+    "decoys": ["zniżka", "wyprzedaż", "pamiątka"]
+  },
+  "b1-204": {
+    "answer": "gospodarka",
+    "clues": ["kraj", "wzrost", "kryzys", "handel"],
+    "decoys": ["budżet", "ludność", "rynek"]
+  },
+  "b1-205": {
+    "answer": "zbiory",
+    "clues": ["jesień", "rolnik", "pole", "pszenica"],
+    "decoys": ["traktor", "chleb", "wieś"]
+  },
+  "b1-206": {
+    "answer": "huragan",
+    "clues": ["silny wiatr", "ocean", "zniszczenia", "tropikalny"],
+    "decoys": ["trzęsienie ziemi", "fala", "powódź"]
+  },
+  "b1-207": {
+    "answer": "lodowiec",
+    "clues": ["lód", "góry", "topnieć", "powolny"],
+    "decoys": ["śnieg", "góra lodowa", "lawina"]
+  },
+  "b1-208": {
+    "answer": "tlen",
+    "clues": ["powietrze", "oddychać", "rośliny", "gaz"],
+    "decoys": ["dym", "woda", "wiatr"]
+  },
+  "b1-209": {
+    "answer": "grawitacja",
+    "clues": ["spadać", "ciężar", "Ziemia", "przyciągać"],
+    "decoys": ["magnes", "wiatr", "waga"]
+  },
+  "b1-210": {
+    "answer": "teleskop",
+    "clues": ["gwiazdy", "planety", "soczewka", "daleko"],
+    "decoys": ["lornetka", "aparat", "astronauta"]
+  },
+  "b1-211": {
+    "answer": "satelita",
+    "clues": ["orbita", "kosmos", "sygnał", "telewizja"],
+    "decoys": ["rakieta", "księżyc", "antena"]
+  },
+  "b1-212": {
+    "answer": "laboratorium",
+    "clues": ["naukowiec", "eksperyment", "chemikalia", "biały fartuch"],
+    "decoys": ["szpital", "fabryka", "uniwersytet"]
+  },
+  "b1-213": {
+    "answer": "chirurg",
+    "clues": ["operacja", "szpital", "nóż", "lekarz"],
+    "decoys": ["pielęgniarka", "rzeźnik", "dentysta"]
+  },
+  "b1-214": {
+    "answer": "objaw",
+    "clues": ["gorączka", "kaszel", "oznaka", "choroba"],
+    "decoys": ["lekarstwo", "wirus", "diagnoza"]
+  },
+  "b1-215": {
+    "answer": "terapia",
+    "clues": ["rozmowa", "problemy", "sesje", "leczyć"],
+    "decoys": ["rada", "spotkanie", "lekarstwo"]
+  },
+  "b1-216": {
+    "answer": "żałoba",
+    "clues": ["śmierć", "łzy", "strata", "pogrzeb"],
+    "decoys": ["żal", "cmentarz", "ból"]
+  },
+  "b1-217": {
+    "answer": "zaufanie",
+    "clues": ["wierzyć", "przyjaźń", "obietnica", "tracić"],
+    "decoys": ["nadzieja", "miłość", "lojalność"]
+  },
+  "b1-218": {
+    "answer": "przysłowie",
+    "clues": ["mądry", "stary", "powiedzenie", "babcia"],
+    "decoys": ["rada", "bajka", "żart"]
+  },
+  "b1-219": {
+    "answer": "skandal",
+    "clues": ["polityk", "tajemnica", "gazeta", "wstyd"],
+    "decoys": ["wywiad", "wybory", "kłamstwo"]
+  },
+  "b1-220": {
+    "answer": "kampania",
+    "clues": ["wybory", "plakaty", "przemówienia", "miesiące"],
+    "decoys": ["reklama", "konferencja", "debata"]
+  },
+  "b1-221": {
+    "answer": "właściciel",
+    "clues": [
+      "czynsz",
+      "mieszkanie",
+      "najemca",
+      {
+        "word": "umowa",
+        "en": "contract"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "sąsiad",
+        "why": "Your neighbour lives next to your flat, but does not own it, take rent or sign a contract with you."
+      },
+      {
+        "word": "agent nieruchomości",
+        "why": "An estate agent helps you find a flat to rent, but is not the owner who takes the rent."
+      },
+      {
+        "word": "bank",
+        "why": "You pay a bank every month for a flat, but the bank is not the owner a tenant pays rent to."
+      }
+    ],
+    "why": "The landlord owns the flat; the tenant signs a contract with him and pays him rent."
+  },
+  "b1-222": {
+    "answer": "burmistrz",
+    "clues": ["miasto", "ratusz", "wybrany", "lokalny"],
+    "decoys": [
+      {
+        "word": "premier",
+        "en": "prime minister",
+        "why": "A prime minister leads the government of a whole country, not a city, and does not work in the town hall."
+      },
+      "policja",
+      "obywatel"
+    ]
+  },
+  "b1-223": {
+    "answer": "obywatel",
+    "clues": ["paszport", "głosować", "kraj", "prawa"],
+    "decoys": ["turysta", "uchodźca", "polityk"]
+  },
+  "b1-224": {
+    "answer": "wiza",
+    "clues": ["paszport", "ambasada", "pieczątka", "obcy kraj"],
+    "decoys": ["bilet", "granica", "pocztówka"]
+  },
+  "b1-225": {
+    "answer": "ambasada",
+    "clues": ["ambasador", "flaga", "wiza", "zagraniczny"],
+    "decoys": ["granica", "hotel", "lotnisko"]
+  },
+  "b1-226": {
+    "answer": "skarb",
+    "clues": ["złoto", "pirat", "ukryty", "mapa"],
+    "decoys": ["wyspa", "statek", "tajemnica"]
+  },
+  "b1-227": {
+    "answer": "bohater",
+    "clues": ["ratować", "odwaga", "podziwiać", "historia"],
+    "decoys": ["żołnierz", "celebryta", "ofiara"]
+  },
+  "b1-228": {
+    "answer": "pomnik",
+    "clues": ["posąg", "plac", "pamiętać", "historia"],
+    "decoys": ["muzeum", "fontanna", "grób"]
+  },
+  "b1-229": {
+    "answer": "imperium",
+    "clues": ["cesarz", "kolonie", "podbijać", "władza"],
+    "decoys": ["królestwo", "armia", "pałac"]
+  },
+  "b1-230": {
+    "answer": "rewolucja",
+    "clues": ["król", "lud", "zmiana", "obalać"],
+    "decoys": ["reforma", "protest", "wojna"]
+  },
+  "b1-231": {
+    "answer": "odkrycie",
+    "clues": ["znajdować", "nowy", "nieznany", "wyspa"],
+    "decoys": ["wynalazek", "wakacje", "skarb"]
+  },
+  "b1-232": {
+    "answer": "odkrywca",
+    "clues": ["mapa", "dżungla", "nieznany", "wyprawa"],
+    "decoys": ["turysta", "przewodnik", "żołnierz"]
+  },
+  "b1-233": {
+    "answer": "akcent",
+    "clues": ["wymowa", "region", "obcy", "mówić"],
+    "decoys": ["dialekt", "język", "głos"]
+  },
+  "b1-234": {
+    "answer": "słownictwo",
+    "clues": ["wyrazy", "uczyć się", "słownik", "lista"],
+    "decoys": ["gramatyka", "pisownia", "alfabet"]
+  },
+  "b1-235": {
+    "answer": "wypracowanie",
+    "clues": ["uczeń", "temat", "pisać", "strony"],
+    "decoys": ["powieść", "badania", "egzamin"]
+  },
+  "b1-236": {
+    "answer": "wykład",
+    "clues": ["profesor", "uniwersytet", "sala", "notatki"],
+    "decoys": ["lekcja", "koncert", "biblioteka"]
+  },
+  "b1-237": {
+    "answer": "napisy",
+    "clues": ["film", "zagraniczny", "czytać", "ekran"],
+    "decoys": ["tłumacz", "kino", "zwiastun"]
+  },
+  "b1-238": {
+    "answer": "awans",
+    "clues": ["szef", "pensja", "wyższy", "stanowisko"],
+    "decoys": ["premia", "kariera", "podwyżka"]
+  },
+  "b1-239": {
+    "answer": "pieszy",
+    "clues": ["chodzić", "przejście", "ulica", "ruch"],
+    "decoys": ["kierowca", "rowerzysta", "światła"]
+  },
+  "b1-240": {
+    "answer": "paliwo",
+    "clues": ["benzyna", "silnik", "bak", "spalać"],
+    "decoys": ["olej", "ogień", "samochód"]
+  },
+  "b1-241": {
+    "answer": "plastik",
+    "clues": ["butelka", "torba", "ocean", "recykling"],
+    "decoys": ["szkło", "śmieci", "papier"]
+  },
+  "b1-242": {
+    "answer": "wegetarianin",
+    "clues": ["mięso", "warzywa", "zwierzęta", "wybór"],
+    "decoys": ["rzeźnik", "rolnik", "dieta"]
+  },
+  "b1-243": {
+    "answer": "składnik",
+    "clues": ["przepis", "mąka", "lista", "mieszać"],
+    "decoys": ["danie", "łyżka", "ciasto"]
+  },
+  "b1-244": {
+    "answer": "uzależnienie",
+    "clues": ["palenie", "alkohol", "klinika", "nie móc przestać"],
+    "decoys": ["nawyk", "choroba", "impreza"]
+  },
+  "b1-245": {
+    "answer": "koszmar",
+    "clues": ["spać", "straszny", "sen", "budzić się"],
+    "decoys": ["duch", "budzik", "horror"]
+  },
+  "b1-246": {
+    "answer": "legenda",
+    "clues": ["opowieść", "bohater", "smok", "stary"],
+    "decoys": ["powieść", "muzeum", "zamek"]
+  },
+  "b1-247": {
+    "answer": "odcinek",
+    "clues": ["serial", "telewizja", "sezon", "w przyszłym tygodniu"],
+    "decoys": ["film", "kanał", "reklama"]
+  },
+  "b1-248": {
+    "answer": "prywatność",
+    "clues": ["osobisty", "dane", "zasłony", "sam"],
+    "decoys": ["tajemnica", "samotność", "hasło"]
+  },
+  "b1-249": {
+    "answer": "haker",
+    "clues": ["komputer", "hasło", "dane", "włamywać się"],
+    "decoys": ["programista", "włamywacz", "wirus"]
+  },
+  "b1-250": {
+    "answer": "robot",
+    "clues": ["maszyna", "fabryka", "metal", "program"],
+    "decoys": ["komputer", "samochód", "pracownik"]
+  },
+  "b1-251": {
+    "answer": "dziedziczyć",
+    "clues": ["testament", "dziadkowie", "dom", "śmierć"],
+    "decoys": ["kupować", "tęsknić", "sprzedawać"]
+  },
+  "b1-252": {
+    "answer": "oddawać",
+    "clues": ["organizacja charytatywna", "pieniądze", "krew", "pomagać"],
+    "decoys": ["pożyczać", "wydawać", "być wolontariuszem"]
+  },
+  "b1-253": {
+    "answer": "ostrzegać",
+    "clues": ["niebezpieczeństwo", "znak", "alarm", "ostrożny"],
+    "decoys": ["chronić", "straszyć", "zapobiegać"]
+  },
+  "b1-254": {
+    "answer": "odmawiać",
+    "clues": ["nie", "oferta", "zaproszenie", "praca"],
+    "decoys": ["przyjmować", "ignorować", "odwoływać"]
+  },
+  "b1-255": {
+    "answer": "odwoływać",
+    "clues": ["lot", "spotkanie", "rezerwacja", "anulować"],
+    "decoys": ["przekładać", "rezerwować", "potwierdzać"]
+  },
+  "b1-256": {
+    "answer": "przekładać",
+    "clues": ["później", "spotkanie", "opóźnienie", "termin"],
+    "decoys": ["odwoływać", "czekać", "zapominać"]
+  },
+  "b1-257": {
+    "answer": "dostarczać",
+    "clues": ["paczka", "pizza", "drzwi", "kurier"],
+    "decoys": ["zamawiać", "wysyłać", "pukać"]
+  },
+  "b1-258": {
+    "answer": "usuwać",
+    "clues": ["plik", "komputer", "wiadomość", "kosz"],
+    "decoys": ["zapisywać", "wysyłać", "drukować"]
+  },
+  "b1-259": {
+    "answer": "rozwiązywać",
+    "clues": ["problem", "zagadka", "odpowiedź", "matematyka"],
+    "decoys": ["zgadywać", "wyjaśniać", "uczyć się"]
+  },
+  "b1-260": {
+    "answer": "udawać",
+    "clues": ["aktor", "grać", "fałszywy", "dzieci"],
+    "decoys": ["kłamać", "naśladować", "występować"]
+  },
+  "b1-261": {
+    "answer": "zachęcać",
+    "clues": ["wspierać", "trener", "próbować", "pewność siebie"],
+    "decoys": ["chwalić", "uczyć", "naciskać"]
+  },
+  "b1-262": {
+    "answer": "krytykować",
+    "clues": ["negatywny", "błędy", "opinia", "dziennikarz"],
+    "decoys": ["narzekać", "chwalić", "poprawiać"]
+  },
+  "b1-263": {
+    "answer": "być winnym",
+    "clues": ["dług", "pieniądze", "pożyczać", "oddawać"],
+    "decoys": [
+      {
+        "word": "oszczędzać",
+        "en": "save",
+        "why": "You save money and keep it, but you have no debt and nothing to pay back."
+      },
+      "zarabiać",
+      "wydawać"
+    ]
+  },
+  "b1-264": {
+    "answer": "emigrować",
+    "clues": ["wyjeżdżać", "kraj", "nowe życie", "za granicą"],
+    "decoys": ["podróżować", "uciekać", "przeprowadzać się"]
+  },
+  "b1-265": {
+    "answer": "rezygnować",
+    "clues": ["praca", "odchodzić", "pismo", "szef"],
+    "decoys": ["zwalniać", "przechodzić na emeryturę", "ubiegać się"]
+  },
+  "b1-266": {
+    "answer": "kruchy",
+    "clues": ["szkło", "tłuc się", "ostrożny", "paczka"],
+    "decoys": ["ciężki", "drogi", "ostry"]
+  },
+  "b1-267": {
+    "answer": "obowiązkowy",
+    "clues": ["prawo", "szkoła", "musieć", "zasada"],
+    "decoys": ["ważny", "surowy", "nielegalny"]
+  },
+  "b1-268": {
+    "answer": "rzadki",
+    "clues": ["niezwykły", "diament", "zwierzę", "niewiele"],
+    "decoys": ["drogi", "mały", "cenny"]
+  },
+  "b1-269": {
+    "answer": "trujący",
+    "clues": ["wąż", "grzyb", "niebezpieczeństwo", "zabijać"],
+    "decoys": ["agresywny", "dziki", "ostry"]
+  },
+  "b1-270": {
+    "answer": "zagrożony",
+    "clues": ["gatunek", "wymarły", "chronić", "panda"],
+    "decoys": ["rzadki", "dziki", "uroczy"]
+  },
+  "b1-271": {
+    "answer": "punktualny",
+    "clues": ["czas", "spóźniony", "zegar", "pociąg"],
+    "decoys": ["wczesny", "powolny", "niezawodny"]
+  },
+  "b1-272": {
+    "answer": "wrażliwy",
+    "clues": ["skóra", "uczucia", "płakać", "łatwo"],
+    "decoys": ["emocjonalny", "miękki", "nieśmiały"]
+  },
+  "b1-273": {
+    "answer": "zawstydzony",
+    "clues": ["winny", "źle", "ukrywać się", "czerwona twarz"],
+    "decoys": ["zakłopotany", "zły", "przestraszony"]
+  },
+  "b1-274": {
+    "answer": "zdezorientowany",
+    "clues": ["rozumieć", "zagubiony", "pytania", "pomieszany"],
+    "decoys": ["ciekawy", "zmęczony", "zdenerwowany"]
+  },
+  "b1-275": {
+    "answer": "podejrzliwy",
+    "clues": ["policja", "wątpliwość", "dziwny", "zaufanie"],
+    "decoys": ["ciekawy", "przestraszony", "ostrożny"]
+  },
+  "b1-276": {
+    "answer": "lojalny",
+    "clues": ["pies", "przyjaciel", "wierny", "zawsze"],
+    "decoys": ["przyjazny", "uczciwy", "niezawodny"]
+  },
+  "b1-277": {
+    "answer": "starszy",
+    "clues": ["dziadkowie", "emerytura", "laska", "wiek"],
+    "decoys": ["emerytowany", "chory", "mądry"]
+  },
+  "b1-278": {
+    "answer": "płynny",
+    "clues": ["język", "mówić", "łatwo", "ojczysty"],
+    "decoys": ["dwujęzyczny", "mądry", "głośny"]
+  },
+  "b1-279": {
+    "answer": "wiejski",
+    "clues": [
+      "wieś",
+      "farma",
+      {
+        "word": "traktor",
+        "en": "tractor"
+      },
+      "pola"
+    ],
+    "decoys": [
+      {
+        "word": "cichy",
+        "why": "A village is quiet, but quiet is not about farms, tractors and fields."
+      },
+      {
+        "word": "tradycyjny",
+        "why": "A village can be traditional, but traditional is not about fields and tractors."
+      },
+      {
+        "word": "zielony",
+        "why": "Fields are green, but green is a colour, not about villages, farms and tractors."
+      }
+    ],
+    "why": "Rural means of the countryside, with villages, farms, fields and tractors."
+  },
+  "b1-280": {
+    "answer": "bezdomny",
+    "clues": ["ulica", "bieda", "schronisko", "spać na dworze"],
+    "decoys": ["biedny", "samotny", "głodny"]
+  },
+  "b1-281": {
+    "answer": "inflacja",
+    "clues": ["ceny", "rosnąć", "oszczędności", "wartość"],
+    "decoys": ["podatek", "pensja", "zysk"]
+  },
+  "b1-282": {
+    "answer": "równość",
+    "clues": ["prawa", "kobiety", "taki sam", "pensja"],
+    "decoys": ["wolność", "demokracja", "szacunek"]
+  },
+  "b1-283": {
+    "answer": "podcast",
+    "clues": ["odcinek", "słuchawki", "pobierać", "słuchać"],
+    "decoys": ["radio", "serial", "audiobook"]
+  },
+  "b1-284": {
+    "answer": "czasopismo",
+    "clues": ["strony", "co miesiąc", "moda", "prenumerata"],
+    "decoys": ["gazeta", "katalog", "kalendarz"]
+  },
+  "b1-285": {
+    "answer": "recepta",
+    "clues": ["lekarz", "apteka", "lekarstwo", "antybiotyki"],
+    "decoys": ["diagnoza", "tabletka", "pielęgniarka"]
+  },
+  "b1-286": {
+    "answer": "infekcja",
+    "clues": ["bakterie", "gorączka", "antybiotyki", "rana"],
+    "decoys": ["grypa", "szczepionka", "blizna"]
+  },
+  "b1-287": {
+    "answer": "fala upałów",
+    "clues": ["lato", "temperatura", "klimatyzacja", "pot"],
+    "decoys": ["susza", "gorączka", "sauna"]
+  },
+  "b1-288": {
+    "answer": "wyginięcie",
+    "clues": ["dinozaury", "gatunek", "na zawsze", "zagrożony"],
+    "decoys": ["ewolucja", "zanieczyszczenie", "skamielina"]
+  },
+  "b1-289": {
+    "answer": "mikroskop",
+    "clues": ["mały", "soczewka", "laboratorium", "komórki"],
+    "decoys": ["teleskop", "okulary", "aparat"]
+  },
+  "b1-290": {
+    "answer": "ewolucja",
+    "clues": ["Darwin", "gatunki", "zmiana", "miliony lat"],
+    "decoys": ["historia", "wyginięcie", "rewolucja"]
+  },
+  "b1-291": {
+    "answer": "kierownik",
+    "clues": ["zespół", "biuro", "decyzje", "pensja"],
+    "decoys": ["kolega z pracy", "prezydent", "trener"]
+  },
+  "b1-292": {
+    "answer": "staż",
+    "clues": ["student", "doświadczenie", "firma", "bezpłatny"],
+    "decoys": ["praca", "stypendium", "kurs"]
+  },
+  "b1-293": {
+    "answer": "prawnik",
+    "clues": ["sąd", "klient", "umowa", "porada"],
+    "decoys": ["sędzia", "księgowy", "agent nieruchomości"]
+  },
+  "b1-294": {
+    "answer": "pyłek",
+    "clues": ["wiosna", "kwiaty", "pszczoły", "alergia"],
+    "decoys": ["miód", "nasiono", "perfumy"]
+  },
+  "b1-295": {
+    "answer": "włamywacz",
+    "clues": ["okno", "noc", "kraść", "alarm"],
+    "decoys": ["haker", "ochroniarz", "kieszonkowiec"]
+  },
+  "b1-296": {
+    "answer": "jet lag",
+    "clues": ["lot", "strefa czasowa", "zmęczony", "sen"],
+    "decoys": ["bezsenność", "opóźnienie", "stres"]
+  },
+  "b1-297": {
+    "answer": "rezerwacja",
+    "clues": ["hotel", "stolik", "restauracja", "nazwisko"],
+    "decoys": ["menu", "paragon", "zaproszenie"]
+  },
+  "b1-298": {
+    "answer": "cel podróży",
+    "clues": [
+      {
+        "word": "wycieczka",
+        "en": "trip"
+      },
+      "przyjeżdżać",
+      "bilet",
+      "mapa"
+    ],
+    "decoys": [
+      {
+        "word": "wyjazd",
+        "why": "The departure is on your ticket and starts your trip, but it is where you leave, not where you arrive."
+      },
+      {
+        "word": "granica",
+        "why": "A border is on the map and you cross it on a trip, but it is not where you want to arrive."
+      },
+      {
+        "word": "paszport",
+        "why": "You need a passport for a trip, but it is a document, not a place to arrive at."
+      }
+    ],
+    "why": "The destination is the place you arrive at the end of your trip, written on your ticket and marked on the map."
+  },
+  "b1-299": {
+    "answer": "hostel",
+    "clues": ["tani", "młodzi podróżnicy", "łóżka piętrowe", "wspólny pokój"],
+    "decoys": ["pole namiotowe", "więzienie", "internat"]
+  },
+  "b1-300": {
+    "answer": "nadzieja",
+    "clues": ["przyszłość", "życzenie", "wierzyć", "lepszy"],
+    "decoys": ["marzenie", "zaufanie", "ambicja"]
+  },
+  "b1-301": {
+    "answer": "ciekawość",
+    "clues": ["pytania", "dlaczego", "odkrywać", "dzieci"],
+    "decoys": ["wiedza", "dzieciństwo", "badania"]
+  },
+  "b1-302": {
+    "answer": "smartfon",
+    "clues": ["aplikacje", "ekran dotykowy", "ładowarka", "kieszeń"],
+    "decoys": ["komputer", "aparat", "portfel"]
+  },
+  "b1-303": {
+    "answer": "certyfikat",
+    "clues": ["kurs", "zdać", "papier", "podpis"],
+    "decoys": ["dyplom", "umowa", "paragon"]
+  },
+  "b1-304": {
+    "answer": "korepetytor",
+    "clues": ["lekcje", "prywatny", "uczeń", "pomoc"],
+    "decoys": ["trener", "kolega z klasy", "opiekunka do dziecka"]
+  },
+  "b1-305": {
+    "answer": "wizyta",
+    "clues": ["lekarz", "godzina", "kalendarz", "dentysta"],
+    "decoys": ["ostateczny termin", "rozmowa kwalifikacyjna", "poczekalnia"]
+  },
+  "b1-306": {
+    "answer": "zaproszenie",
+    "clues": ["impreza", "kartka", "gość", "wesele"],
+    "decoys": ["prezent", "bilet", "menu"]
+  },
+  "b1-307": {
+    "answer": "skarga",
+    "clues": ["klient", "zły", "kierownik", "problem"],
+    "decoys": ["kłótnia", "zwrot pieniędzy", "przeprosiny"]
+  },
+  "b1-308": {
+    "answer": "ceremonia",
+    "clues": ["ślub", "przemówienie", "oficjalny", "goście"],
+    "decoys": ["impreza", "konferencja", "przyjęcie"]
+  },
+  "b1-309": {
+    "answer": "ryzyko",
+    "clues": ["niebezpieczeństwo", "szansa", "ubezpieczenie", "inwestycja"],
+    "decoys": ["wypadek", "okazja", "przygoda"]
+  },
+  "b1-310": {
+    "answer": "gol",
+    "clues": ["piłka nożna", "siatka", "strzelać", "kibicować"],
+    "decoys": ["mecz", "punkt", "kosz"]
+  },
+  "b1-311": {
+    "answer": "rozwiązanie",
+    "clues": ["problem", "pomysł", "znajdować", "matematyka"],
+    "decoys": ["pytanie", "błąd", "wzór"]
+  },
+  "b1-312": {
+    "answer": "tłumacz",
+    "clues": ["języki", "słownik", "książka", "obcy"],
+    "decoys": ["autor", "turysta", "bibliotekarz"]
+  },
+  "b1-313": {
+    "answer": "waluta",
+    "clues": ["euro", "dolar", "wymiana", "monety"],
+    "decoys": ["bank", "cena", "pensja"]
+  },
+  "b1-314": {
+    "answer": "witamina",
+    "clues": ["owoce", "tabletka", "zdrowie", "warzywa"],
+    "decoys": ["lekarstwo", "białko", "cukier"]
+  },
+  "b1-315": {
+    "answer": "małżeństwo",
+    "clues": ["mąż", "żona", "obrączka", "razem"],
+    "decoys": ["rozwód", "zaręczyny", "przyjaźń"]
+  },
+  "b1-316": {
+    "answer": "nagroda",
+    "clues": [
+      {
+        "word": "zasłużyć",
+        "en": "deserve"
+      },
+      "premia",
+      "pochwała",
+      "ciężka praca"
+    ],
+    "decoys": [
+      {
+        "word": "pensja",
+        "why": "A salary is paid for hard work and can include a bonus, but it is your regular pay, not something extra you deserve."
+      },
+      {
+        "word": "medal",
+        "why": "A medal is something you deserve for hard work, but it is a thing you win, not praise or a bonus."
+      },
+      {
+        "word": "napiwek",
+        "why": "A tip is a small bonus for good work, but it is money from a customer, not praise."
+      }
+    ],
+    "why": "A reward is what you deserve for hard work: a bonus or praise."
+  },
+  "b1-317": {
+    "answer": "krajobraz",
+    "clues": [
+      {
+        "word": "malarz",
+        "en": "painter"
+      },
+      "góry",
+      "widok",
+      "wieś"
+    ],
+    "decoys": [
+      {
+        "word": "portret",
+        "why": "A portrait is painted by a painter, but it shows a person's face, not mountains or the countryside."
+      },
+      {
+        "word": "mapa",
+        "why": "A map shows mountains and the countryside, but it is a drawing for finding your way, not a view."
+      },
+      {
+        "word": "pocztówka",
+        "why": "A postcard can show a view of mountains, but it is a card you send, not the countryside itself."
+      }
+    ],
+    "why": "A landscape is the view of the countryside with its mountains, and a painter often paints it."
+  },
+  "b1-318": {
+    "answer": "najemca",
+    "clues": ["czynsz", "mieszkanie", "właściciel", "umowa"],
+    "decoys": [
+      {
+        "word": "kupujący",
+        "en": "buyer",
+        "why": "A buyer signs a contract for a flat, but then owns it and pays no rent to a landlord."
+      },
+      "sąsiad",
+      "współlokator"
+    ]
+  },
+  "b1-319": {
+    "answer": "diagnoza",
+    "clues": ["lekarz", "objaw", "choroba", "test"],
+    "decoys": ["recepta", "terapia", "badanie kontrolne"]
+  },
+  "b1-320": {
+    "answer": "ruch uliczny",
+    "clues": ["godziny szczytu", "samochody", "piesi", "hałas"],
+    "decoys": ["zanieczyszczenie", "droga", "tłum"]
+  },
+  "b1-321": {
+    "answer": "przedmieście",
+    "clues": ["miasto", "skraj", "domy", "dojeżdżać"],
+    "decoys": ["wieś", "dzielnica", "lotnisko"]
+  },
+  "b1-322": {
+    "answer": "wieżowiec",
+    "clues": ["wysoki", "biuro", "miasto", "piętra"],
+    "decoys": ["wieża", "latarnia morska", "hotel"]
+  },
+  "b1-323": {
+    "answer": "rejs",
+    "clues": ["statek", "morze", "pasażerowie", "wakacje"],
+    "decoys": ["prom", "plaża", "lot"]
+  },
+  "b1-324": {
+    "answer": "napiwek",
+    "clues": ["kelner", "dodatkowy", "pieniądze", "obsługa"],
+    "decoys": ["rachunek", "pensja", "zniżka"]
+  },
+  "b1-325": {
+    "answer": "szpieg",
+    "clues": ["tajemnica", "wróg", "przebranie", "informacje"],
+    "decoys": ["detektyw", "żołnierz", "haker"]
+  },
+  "b1-326": {
+    "answer": "chór",
+    "clues": ["śpiewać", "głosy", "dyrygent", "koncert"],
+    "decoys": ["orkiestra", "zespół", "publiczność"]
+  },
+  "b1-327": {
+    "answer": "wiersz",
+    "clues": ["rym", "poeta", "zwrotki", "wersy"],
+    "decoys": ["piosenka", "przysłowie", "powieść"]
+  },
+  "b1-328": {
+    "answer": "tsunami",
+    "clues": ["fala", "trzęsienie ziemi", "wybrzeże", "ostrzeżenie"],
+    "decoys": ["powódź", "huragan", "surfing"]
+  },
+  "b1-329": {
+    "answer": "panel słoneczny",
+    "clues": ["słońce", "dach", "energia", "prąd"],
+    "decoys": ["turbina wiatrowa", "akumulator", "szklarnia"]
+  },
+  "b1-330": {
+    "answer": "marka",
+    "clues": ["logo", "produkt", "znany", "firma"],
+    "decoys": ["reklama", "celebryta", "fabryka"]
+  },
+  "b1-331": {
+    "answer": "pożyczać",
+    "clues": [
+      {
+        "word": "dług",
+        "en": "debt"
+      },
+      "oddawać",
+      "przyjaciel",
+      "hojny"
+    ],
+    "decoys": [
+      {
+        "word": "być winnym",
+        "en": "owe",
+        "why": "You owe a debt to your friend and must give the money back, but it doesn't make you generous."
+      },
+      {
+        "word": "darować",
+        "en": "donate, let off",
+        "why": "You donate or forgive a debt when you are generous, but you don't get it back."
+      },
+      {
+        "word": "dzielić się",
+        "en": "share",
+        "why": "You share with a friend when you are generous, but you don't ask for it back and there is no debt."
+      }
+    ],
+    "why": "When you lend money or a thing to a friend, they have a debt to you and give it back later; it is a generous thing to do. (In Polish pożyczać means both lend and borrow.)"
+  },
+  "b1-332": {
+    "answer": "marnować",
+    "clues": ["śmieci", "czas", "jedzenie", "wyrzucać"],
+    "decoys": [
+      {
+        "word": "segregować",
+        "en": "sort (rubbish for recycling)",
+        "why": "You sort rubbish for recycling so you don't throw it all away, but you can't sort time."
+      },
+      "wydawać",
+      "oszczędzać"
+    ]
+  },
+  "b1-333": {
+    "answer": "pozwalać sobie",
+    "clues": ["pieniądze", "drogi", "budżet", "wystarczająco"],
+    "decoys": ["kupować", "oszczędzać", "zarabiać"]
+  },
+  "b1-334": {
+    "answer": "kłócić się",
+    "clues": ["nie zgadzać się", "krzyczeć", "opinia", "dyskusja"],
+    "decoys": ["narzekać", "przekonywać", "bić się"]
+  },
+  "b1-335": {
+    "answer": "organizować",
+    "clues": ["impreza", "plan", "lista", "wydarzenie"],
+    "decoys": ["zapraszać", "świętować", "dekorować"]
+  },
+  "b1-336": {
+    "answer": "porównywać",
+    "clues": ["ceny", "lepszy", "gorszy", "różnica"],
+    "decoys": ["wybierać", "poprawiać", "obliczać"]
+  },
+  "b1-337": {
+    "answer": "oskarżać",
+    "clues": ["winny", "obwiniać", "sąd", "przestępstwo"],
+    "decoys": ["aresztować", "karać", "zaprzeczać"]
+  },
+  "b1-338": {
+    "answer": "instalować",
+    "clues": ["oprogramowanie", "aplikacja", "pralka", "hydraulik"],
+    "decoys": ["pobierać", "naprawiać", "usuwać"]
+  },
+  "b1-339": {
+    "answer": "oddychać",
+    "clues": ["płuca", "powietrze", "tlen", "nos"],
+    "decoys": ["kaszleć", "kichać", "wąchać"]
+  },
+  "b1-340": {
+    "answer": "być posłusznym",
+    "clues": ["zasady", "rozkazy", "żołnierz", "prawo"],
+    "decoys": ["łamać", "rozkazywać", "protestować"]
+  },
+  "b1-341": {
+    "answer": "mierzyć",
+    "clues": ["metry", "rozmiar", "temperatura", "linijka"],
+    "decoys": ["ważyć", "porównywać", "rysować"]
+  },
+  "b1-342": {
+    "answer": "topnieć",
+    "clues": ["lód", "śnieg", "słońce", "czekolada"],
+    "decoys": ["zamarzać", "wrzeć", "palić się"]
+  },
+  "b1-343": {
+    "answer": "uciekać",
+    "clues": [
+      "więzienie",
+      {
+        "word": "strażnik",
+        "en": "guard"
+      },
+      "tunel",
+      "wolność"
+    ],
+    "decoys": [
+      {
+        "word": "chować się",
+        "en": "hide",
+        "why": "You can hide in a tunnel from a guard, but hiding is staying, not getting free."
+      },
+      {
+        "word": "ratować",
+        "en": "rescue",
+        "why": "You rescue someone to give them freedom, but you are helping, not running away yourself."
+      },
+      {
+        "word": "aresztować",
+        "en": "arrest",
+        "why": "A guard can arrest someone and take them to prison, the opposite of escaping."
+      }
+    ],
+    "why": "You escape from prison past the guards and through a tunnel to freedom."
+  },
+  "b1-344": {
+    "answer": "szeptać",
+    "clues": ["cicho", "sekret", "ucho", "biblioteka"],
+    "decoys": ["słuchać", "czytać", "chować się"]
+  },
+  "b1-345": {
+    "answer": "przesadzać",
+    "clues": ["historia", "większy", "prawda", "dramat"],
+    "decoys": ["kłamać", "udawać", "przechwalać się"]
+  },
+  "b1-346": {
+    "answer": "optymistyczny",
+    "clues": ["nadzieja", "przyszłość", "pozytywny", "uśmiech"],
+    "decoys": ["pewny siebie", "ambitny", "cierpliwy"]
+  },
+  "b1-347": {
+    "answer": "brutalny",
+    "clues": ["bójka", "broń", "wojna", "film"],
+    "decoys": ["odważny", "nielegalny", "straszny"]
+  },
+  "b1-348": {
+    "answer": "tajemniczy",
+    "clues": ["sekret", "nieznany", "nieznajomy", "mgła"],
+    "decoys": ["podejrzliwy", "niebezpieczny", "cichy"]
+  },
+  "b1-349": {
+    "answer": "bezrobotny",
+    "clues": ["urząd pracy", "CV", "podania", "wolny czas"],
+    "decoys": ["emerytowany", "ambitny", "znudzony"]
+  },
+  "b1-350": {
+    "answer": "w ciąży",
+    "clues": ["dziecko", "dziewięć miesięcy", "brzuch", "położna"],
+    "decoys": ["po ślubie", "zmęczony", "głodny"]
+  },
+  "b1-351": {
+    "answer": "ekologiczny",
+    "clues": ["farma", "warzywa", "bez pestycydów", "naturalny"],
+    "decoys": ["świeży", "zdrowy", "lokalny"]
+  },
+  "b1-352": {
+    "answer": "gadatliwy",
+    "clues": ["rozmawiać", "dużo słów", "plotki", "papuga"],
+    "decoys": ["hałaśliwy", "ciekawski", "przyjazny"]
+  },
+  "b1-353": {
+    "answer": "wygodny",
+    "clues": ["blisko", "łatwy", "szybki", "praktyczny"],
+    "decoys": [
+      "wydajny",
+      {
+        "word": "przytulny",
+        "en": "cosy",
+        "why": "A cosy place is pleasant and easy to be in, but cosiness is about warmth, not about being near, quick or practical."
+      },
+      "tani"
+    ]
+  },
+  "b1-354": {
+    "answer": "spokojny",
+    "clues": [
+      {
+        "word": "relaks",
+        "en": "relaxation"
+      },
+      "przyroda",
+      "bez wojny",
+      "cisza"
+    ],
+    "decoys": [
+      {
+        "word": "samotny",
+        "why": "A lonely place in nature can be silent, but lonely means sad and alone, not relaxing."
+      },
+      {
+        "word": "bezpieczny",
+        "why": "A country with no war is safe, but safe is about danger, not silence or relaxation."
+      },
+      {
+        "word": "pusty",
+        "why": "An empty room is silent, but empty means nobody is there, not calm."
+      }
+    ],
+    "why": "A peaceful place is quiet and silent, in nature, good for relaxation, and a peaceful country has no war. (In Polish spokojny also means calm.)"
+  },
+  "b1-355": {
+    "answer": "romantyczny",
+    "clues": ["świece", "róże", "miłość", "kolacja"],
+    "decoys": ["piękny", "drogi", "zazdrosny"]
+  },
+  "b1-356": {
+    "answer": "elastyczny",
+    "clues": ["joga", "guma", "zginać", "godziny pracy"],
+    "decoys": ["miękki", "wyluzowany", "niezależny"]
+  },
+  "b1-357": {
+    "answer": "modny",
+    "clues": ["ubrania", "trend", "modelka", "nowy"],
+    "decoys": ["nowoczesny", "drogi", "sławny"]
+  },
+  "b1-358": {
+    "answer": "niewidzialny",
+    "clues": [
+      "powietrze",
+      "duch",
+      "magia",
+      {
+        "word": "wiatr",
+        "en": "wind"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "tajemniczy",
+        "why": "A ghost and magic are mysterious, but you can see a mysterious thing."
+      },
+      {
+        "word": "ciemny",
+        "why": "Dark things are hard to see, but air and wind are not dark."
+      },
+      {
+        "word": "pusty",
+        "why": "An empty room seems full of nothing but air, but you can see an empty room."
+      }
+    ],
+    "why": "Air and wind are invisible, a ghost can be invisible, and magic can make things invisible."
+  },
+  "b1-359": {
+    "answer": "bezużyteczny",
+    "clues": ["zepsuty", "śmieci", "bez sensu", "strata czasu"],
+    "decoys": ["stary", "nudny", "tani"]
+  },
+  "b1-360": {
+    "answer": "surowy",
+    "clues": ["zasady", "nauczyciel", "dyscyplina", "kara"],
+    "decoys": ["sprawiedliwy", "poważny", "zły"]
   }
 }

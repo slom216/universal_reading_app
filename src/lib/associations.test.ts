@@ -18,9 +18,9 @@ const files = Object.fromEntries(
 );
 
 describe('associations master', () => {
-  it('has 100 A1, 150 A2 and 200 B1 puzzles with unique answers', () => {
+  it('has 180 A1, 270 A2 and 360 B1 puzzles with unique answers', () => {
     const count = (l: string) => master.filter((p) => p.level === l).length;
-    expect([count('A1'), count('A2'), count('B1')]).toEqual([100, 150, 200]);
+    expect([count('A1'), count('A2'), count('B1')]).toEqual([180, 270, 360]);
     const answers = master.map((p) => p.answer.toLowerCase());
     expect(new Set(answers).size).toBe(answers.length);
   });

@@ -658,6 +658,493 @@
     "clues": ["schnell", "das Rennen", "die Beine", "der Park"],
     "decoys": ["gehen", "fahren", "springen"]
   },
+  "a1-101": {
+    "answer": "der Elefant",
+    "clues": ["grau", "der Rüssel", "groß", "die Ohren"],
+    "decoys": ["die Maus", "das Nashorn", "der Wal"]
+  },
+  "a1-102": {
+    "answer": "das Schaf",
+    "clues": ["die Wolle", "das Gras", "der Bauernhof", "das Lamm"],
+    "decoys": ["die Ziege", "die Kuh", "das Kaninchen"]
+  },
+  "a1-103": {
+    "answer": "die Biene",
+    "clues": ["der Honig", "die Blume", "die Flügel", "das Insekt"],
+    "decoys": ["der Schmetterling", "die Mücke", "die Ameise"]
+  },
+  "a1-104": {
+    "answer": "die Orange",
+    "clues": ["das Obst", "der Saft", "süß", "die Schale"],
+    "decoys": ["die Zitrone", "die Banane", "der Zucker"]
+  },
+  "a1-105": {
+    "answer": "die Kartoffel",
+    "clues": ["das Gemüse", "die Erde", "kochen", "die Pommes"],
+    "decoys": ["die Karotte", "die Zwiebel", "das Salz"]
+  },
+  "a1-106": {
+    "answer": "der Saft",
+    "clues": ["die Orange", "das Glas", "trinken", "das Obst"],
+    "decoys": ["die Milch", "der Wein", "die Zitrone"]
+  },
+  "a1-107": {
+    "answer": "die Tasse",
+    "clues": ["der Tee", "der Kaffee", "der Henkel", "trinken"],
+    "decoys": ["das Glas", "der Löffel", "das Frühstück"]
+  },
+  "a1-108": {
+    "answer": "der Löffel",
+    "clues": ["die Suppe", "das Eis", "der Zucker", "der Tee"],
+    "decoys": ["die Schüssel", "die Tasse", "der Kuchen"]
+  },
+  "a1-109": {
+    "answer": "die Lampe",
+    "clues": ["das Licht", "der Schalter", "der Tisch", "die Nacht"],
+    "decoys": ["die Kerze", "der Mond", "der Fernseher"]
+  },
+  "a1-110": {
+    "answer": "das Kissen",
+    "clues": ["das Bett", "der Kopf", "weich", "schlafen"],
+    "decoys": ["die Decke", "das Sofa", "der Hut"]
+  },
+  "a1-111": {
+    "answer": "das Handtuch",
+    "clues": ["das Badezimmer", "die Dusche", "trocken", "der Strand"],
+    "decoys": ["die Seife", "die Sonne", "der Föhn"]
+  },
+  "a1-112": {
+    "answer": "die Seife",
+    "clues": ["waschen", "die Hände", "das Wasser", "die Blasen"],
+    "decoys": ["das Shampoo", "das Waschbecken", "das Handtuch"]
+  },
+  "a1-113": {
+    "answer": "der Zug",
+    "clues": ["der Bahnhof", "die Schienen", "die Fahrkarte", "reisen"],
+    "decoys": ["der Bus", "die Straßenbahn", "das Flugzeug"]
+  },
+  "a1-114": {
+    "answer": "das Taxi",
+    "clues": ["das Auto", "der Fahrer", "bezahlen", "der Flughafen"],
+    "decoys": ["der Bus", "das Flugzeug", "die Garage"]
+  },
+  "a1-115": {
+    "answer": "der Pinguin",
+    "clues": ["das Eis", "kalt", "der Vogel", "schwarz-weiß"],
+    "decoys": ["das Zebra", "der Eisbär", "die Robbe"]
+  },
+  "a1-116": {
+    "answer": "die Karotte",
+    "clues": ["orange", "das Kaninchen", "das Gemüse", "die Erde"],
+    "decoys": ["der Kürbis", "das Gras", "die Kartoffel"]
+  },
+  "a1-117": {
+    "answer": "die Wolke",
+    "clues": ["der Himmel", "der Regen", "weiß", "grau"],
+    "decoys": ["der Schnee", "der Vogel", "der Regenschirm"]
+  },
+  "a1-118": {
+    "answer": "der Sand",
+    "clues": ["der Strand", "die Wüste", "gelb", "klein"],
+    "decoys": ["die Sonne", "der Stein", "das Kamel"]
+  },
+  "a1-119": {
+    "answer": "der Affe",
+    "clues": ["die Banane", "der Baum", "der Dschungel", "der Schwanz"],
+    "decoys": ["der Papagei", "die Schlange", "der Elefant"]
+  },
+  "a1-120": {
+    "answer": "die Kerze",
+    "clues": ["das Feuer", "das Licht", "der Geburtstag", "das Wachs"],
+    "decoys": ["die Lampe", "der Kuchen", "das Streichholz"]
+  },
+  "a1-121": {
+    "answer": "das Klavier",
+    "clues": ["die Musik", "die Tasten", "schwarz-weiß", "spielen"],
+    "decoys": ["die Gitarre", "der Computer", "das Radio"]
+  },
+  "a1-122": {
+    "answer": "das Mittagessen",
+    "clues": [
+      {
+        "word": "zwölf Uhr",
+        "en": "twelve o'clock"
+      },
+      {
+        "word": "der Hunger",
+        "en": "hunger"
+      },
+      {
+        "word": "der Teller",
+        "en": "plate"
+      },
+      "die Pause"
+    ],
+    "decoys": [
+      {
+        "word": "das Frühstück",
+        "why": "You eat breakfast from a plate when you are hungry, but in the morning, not at twelve o'clock in your break."
+      },
+      {
+        "word": "der Kaffee",
+        "why": "People drink coffee in their break, but coffee is a drink, not a meal on a plate."
+      },
+      {
+        "word": "das Abendessen",
+        "why": "At dinner you are hungry and eat from a plate too, but in the evening, not at twelve o'clock."
+      }
+    ],
+    "why": "Lunch is the meal you eat at twelve o'clock when you are hungry, often on a plate in your break."
+  },
+  "a1-123": {
+    "answer": "das Ohr",
+    "clues": ["hören", "die Musik", "der Kopf", "zwei"],
+    "decoys": ["das Auge", "das Radio", "die Haare"]
+  },
+  "a1-124": {
+    "answer": "die Haare",
+    "clues": ["der Kopf", "die Bürste", "lang", "der Kamm"],
+    "decoys": ["der Hut", "die Zähne", "der Schwanz"]
+  },
+  "a1-125": {
+    "answer": "der Fuß",
+    "clues": ["der Schuh", "die Socke", "gehen", "die Zehen"],
+    "decoys": ["die Sandale", "das Bein", "der Stiefel"]
+  },
+  "a1-126": {
+    "answer": "das Kleid",
+    "clues": ["tragen", "die Frau", "die Party", "lang"],
+    "decoys": ["der Rock", "der Hut", "der Mantel"]
+  },
+  "a1-127": {
+    "answer": "die Socke",
+    "clues": ["der Fuß", "der Schuh", "das Paar", "die Wolle"],
+    "decoys": ["der Handschuh", "der Stiefel", "der Schal"]
+  },
+  "a1-128": {
+    "answer": "das Nest",
+    "clues": ["der Vogel", "die Eier", "der Baum", "das Zuhause"],
+    "decoys": ["das Huhn", "der Käfig", "der Ast"]
+  },
+  "a1-129": {
+    "answer": "die Butter",
+    "clues": ["das Brot", "gelb", "die Milch", "das Messer"],
+    "decoys": ["der Senf", "der Honig", "die Marmelade"]
+  },
+  "a1-130": {
+    "answer": "der Kugelschreiber",
+    "clues": ["schreiben", "das Papier", "die Tinte", "die Schule"],
+    "decoys": ["der Bleistift", "das Buch", "der Schreibtisch"]
+  },
+  "a1-131": {
+    "answer": "trinken",
+    "clues": ["das Wasser", "das Glas", "durstig", "der Saft"],
+    "decoys": ["gießen", "waschen", "schwimmen"]
+  },
+  "a1-132": {
+    "answer": "lesen",
+    "clues": ["das Buch", "die Zeitung", "die Buchstaben", "die Brille"],
+    "decoys": ["schreiben", "kaufen", "drucken"]
+  },
+  "a1-133": {
+    "answer": "spazieren gehen",
+    "clues": ["die Füße", "der Park", "langsam", "der Hund"],
+    "decoys": ["rennen", "sitzen", "fahren"]
+  },
+  "a1-134": {
+    "answer": "spielen",
+    "clues": [
+      "die Kinder",
+      "das Spiel",
+      "der Ball",
+      {
+        "word": "die Puppe",
+        "en": "doll"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "werfen",
+        "why": "Children throw a ball, but you do not throw a game, and a doll is not for throwing."
+      },
+      {
+        "word": "kaufen",
+        "why": "You can buy a game, a ball or a doll for children, but buying is not what children do with them all day."
+      },
+      {
+        "word": "gewinnen",
+        "why": "Children can win a game, but you do not win a ball or a doll."
+      }
+    ],
+    "why": "Children play games, with a ball and with their dolls."
+  },
+  "a1-135": {
+    "answer": "öffnen",
+    "clues": ["die Tür", "das Fenster", "die Augen", "das Geschenk"],
+    "decoys": ["schließen", "klopfen", "streichen"]
+  },
+  "a1-136": {
+    "answer": "heiß",
+    "clues": ["die Sonne", "der Sommer", "das Feuer", "die Suppe"],
+    "decoys": ["warm", "rot", "hell"]
+  },
+  "a1-137": {
+    "answer": "krank",
+    "clues": ["der Arzt", "das Bett", "das Medikament", "das Fieber"],
+    "decoys": ["müde", "traurig", "heiß"]
+  },
+  "a1-138": {
+    "answer": "süß",
+    "clues": ["der Zucker", "der Kuchen", "die Schokolade", "der Honig"],
+    "decoys": ["braun", "lecker", "weich"]
+  },
+  "a1-139": {
+    "answer": "jung",
+    "clues": ["das Baby", "das Kind", "das Kätzchen", "der Teenager"],
+    "decoys": ["klein", "süß", "schwach"]
+  },
+  "a1-140": {
+    "answer": "langsam",
+    "clues": ["die Schnecke", "die Schildkröte", "alt", "gehen"],
+    "decoys": ["klein", "müde", "leise"]
+  },
+  "a1-141": {
+    "answer": "der Löwe",
+    "clues": ["die Mähne", "brüllen", "Afrika", "der Zoo"],
+    "decoys": ["der Tiger", "das Zebra", "das Krokodil"]
+  },
+  "a1-142": {
+    "answer": "die Kuh",
+    "clues": ["die Milch", "das Rindfleisch", "der Bauernhof", "das Gras"],
+    "decoys": ["die Ziege", "das Pferd", "der Käse"]
+  },
+  "a1-143": {
+    "answer": "der Hase",
+    "clues": ["die Karotte", "lange Ohren", "das Fell", "springen"],
+    "decoys": ["der Esel", "die Katze", "das Känguru"]
+  },
+  "a1-144": {
+    "answer": "der Frosch",
+    "clues": ["grün", "springen", "der Teich", "die Insekten"],
+    "decoys": ["der Fisch", "die Heuschrecke", "die Ente"]
+  },
+  "a1-145": {
+    "answer": "der Bär",
+    "clues": ["der Honig", "der Wald", "das Fell", "der Winter"],
+    "decoys": ["die Biene", "das Eichhörnchen", "der Fuchs"]
+  },
+  "a1-146": {
+    "answer": "die Spinne",
+    "clues": ["das Netz", "acht Beine", "die Ecke", "die Insekten"],
+    "decoys": ["der Tintenfisch", "die Eidechse", "die Fledermaus"]
+  },
+  "a1-147": {
+    "answer": "die Tomate",
+    "clues": ["rot", "der Salat", "die Pizza", "die Soße"],
+    "decoys": ["die Erdbeere", "der Käse", "die Olive"]
+  },
+  "a1-148": {
+    "answer": "der Zucker",
+    "clues": ["süß", "weiß", "der Kuchen", "der Kaffee"],
+    "decoys": ["das Salz", "der Honig", "die Milch"]
+  },
+  "a1-149": {
+    "answer": "die Nudeln",
+    "clues": ["Italien", "die Spaghetti", "kochen", "die Soße"],
+    "decoys": ["die Pizza", "der Reis", "die Kartoffel"]
+  },
+  "a1-150": {
+    "answer": "das Eis",
+    "clues": ["kalt", "süß", "der Sommer", "der Gefrierschrank"],
+    "decoys": ["die Limonade", "der Kuchen", "die Wassermelone"]
+  },
+  "a1-151": {
+    "answer": "das Dach",
+    "clues": ["das Haus", "die Ziegel", "der Schornstein", "der Regen"],
+    "decoys": ["der Schirm", "die Wand", "das Badezimmer"]
+  },
+  "a1-152": {
+    "answer": "der Teller",
+    "clues": ["flach", "rund", "das Essen", "die Spülmaschine"],
+    "decoys": ["die Schüssel", "die Pizza", "die Münze"]
+  },
+  "a1-153": {
+    "answer": "die Flasche",
+    "clues": ["das Wasser", "die Milch", "der Wein", "das Plastik"],
+    "decoys": ["die Tasse", "der Kühlschrank", "die Tasche"]
+  },
+  "a1-154": {
+    "answer": "der Bleistift",
+    "clues": ["zeichnen", "schreiben", "der Radiergummi", "das Holz"],
+    "decoys": ["der Kugelschreiber", "der Wachsmalstift", "die Kreide"]
+  },
+  "a1-155": {
+    "answer": "der Schrank",
+    "clues": ["die Kleidung", "das Schlafzimmer", "die Kleiderbügel", "die Türen"],
+    "decoys": ["die Schublade", "das Geschäft", "der Koffer"]
+  },
+  "a1-156": {
+    "answer": "der Mund",
+    "clues": ["die Lippen", "die Zunge", "die Zähne", "essen"],
+    "decoys": ["der Zahnarzt", "der Hals", "die Zahnbürste"]
+  },
+  "a1-157": {
+    "answer": "der Finger",
+    "clues": ["die Hand", "der Ring", "der Nagel", "der Handschuh"],
+    "decoys": ["der Zeh", "das Handgelenk", "das Armband"]
+  },
+  "a1-158": {
+    "answer": "das Bein",
+    "clues": ["das Knie", "der Fuß", "die Hose", "gehen"],
+    "decoys": ["der Schuh", "die Socke", "der Rock"]
+  },
+  "a1-159": {
+    "answer": "die Oma",
+    "clues": ["alt", "die Enkel", "die Familie", "die Geschichten"],
+    "decoys": ["die Tante", "die Lehrerin", "die Mutter"]
+  },
+  "a1-160": {
+    "answer": "der Park",
+    "clues": ["die Bäume", "die Bank", "das Gras", "der Spielplatz"],
+    "decoys": ["der Garten", "der Wald", "die Schule"]
+  },
+  "a1-161": {
+    "answer": "das Huhn",
+    "clues": ["die Eier", "die Federn", "der Hahn", "der Bauernhof"],
+    "decoys": ["die Ente", "der Papagei", "das Nest"]
+  },
+  "a1-162": {
+    "answer": "die Straße",
+    "clues": ["die Autos", "die Häuser", "der Gehweg", "die Lichter"],
+    "decoys": ["der Parkplatz", "die Garage", "die Brücke"]
+  },
+  "a1-163": {
+    "answer": "die Hose",
+    "clues": ["die Beine", "der Gürtel", "die Taschen", "die Jeans"],
+    "decoys": ["der Rock", "die Shorts", "die Jacke"]
+  },
+  "a1-164": {
+    "answer": "die Stiefel",
+    "clues": ["die Füße", "der Winter", "das Leder", "der Schlamm"],
+    "decoys": ["die Socken", "die Sandalen", "die Handschuhe"]
+  },
+  "a1-165": {
+    "answer": "der Himmel",
+    "clues": ["blau", "die Wolken", "die Sterne", "die Sonne"],
+    "decoys": ["die Nacht", "der Weltraum", "das Meer"]
+  },
+  "a1-166": {
+    "answer": "das Gras",
+    "clues": ["grün", "die Kuh", "der Garten", "der Fußball"],
+    "decoys": ["der Baum", "das Feld", "der Frosch"]
+  },
+  "a1-167": {
+    "answer": "das Blatt",
+    "clues": ["der Baum", "grün", "der Herbst", "die Pflanze"],
+    "decoys": ["die Blume", "der Apfel", "das Gras"]
+  },
+  "a1-168": {
+    "answer": "der Abend",
+    "clues": [
+      {
+        "word": "die Nachrichten",
+        "en": "the news"
+      },
+      "der Sonnenuntergang",
+      "nach der Arbeit",
+      "dunkel"
+    ],
+    "decoys": [
+      {
+        "word": "die Nacht",
+        "why": "It is dark at night and you are home after work, but the news and the sunset come before the night."
+      },
+      {
+        "word": "das Restaurant",
+        "why": "People go to a restaurant after work, but a restaurant is a place, not a time of day."
+      },
+      {
+        "word": "der Herbst",
+        "why": "In autumn it gets dark early and the sunset comes early, but autumn is a season, not a part of every day."
+      }
+    ],
+    "why": "In the evening people watch the news, see the sunset, rest after work and watch it get dark."
+  },
+  "a1-169": {
+    "answer": "die Musik",
+    "clues": ["das Lied", "das Radio", "das Konzert", "tanzen"],
+    "decoys": ["die Party", "das Theater", "das Klavier"]
+  },
+  "a1-170": {
+    "answer": "der Ring",
+    "clues": ["der Finger", "das Gold", "die Hochzeit", "der Diamant"],
+    "decoys": ["die Halskette", "die Uhr", "die Krone"]
+  },
+  "a1-171": {
+    "answer": "sitzen",
+    "clues": ["der Stuhl", "die Bank", "das Sofa", "sich ausruhen"],
+    "decoys": ["schlafen", "liegen", "warten"]
+  },
+  "a1-172": {
+    "answer": "sprechen",
+    "clues": ["der Mund", "die Sprache", "die Wörter", "das Telefon"],
+    "decoys": ["zuhören", "schreiben", "singen"]
+  },
+  "a1-173": {
+    "answer": "zeichnen",
+    "clues": ["der Bleistift", "das Papier", "das Bild", "der Wachsmalstift"],
+    "decoys": [
+      "schreiben",
+      {
+        "word": "malen",
+        "why": "You paint (malen) a picture on paper, and children often paint with crayons, but with a pencil you draw (zeichnen), not paint."
+      },
+      "lesen"
+    ]
+  },
+  "a1-174": {
+    "answer": "schneiden",
+    "clues": ["das Messer", "die Schere", "das Brot", "die Zwiebel"],
+    "decoys": ["essen", "kochen", "öffnen"]
+  },
+  "a1-175": {
+    "answer": "werfen",
+    "clues": ["der Ball", "der Stein", "der Arm", "weit"],
+    "decoys": ["treten", "fangen", "tragen"]
+  },
+  "a1-176": {
+    "answer": "groß",
+    "clues": ["der Elefant", "der Wal", "der Berg", "der Riese"],
+    "decoys": [
+      {
+        "word": "hoch",
+        "en": "high",
+        "why": "A mountain is high (hoch), but elephants, whales and giants are called groß, not hoch."
+      },
+      "grau",
+      "stark"
+    ]
+  },
+  "a1-177": {
+    "answer": "grün",
+    "clues": ["das Gras", "der Frosch", "das Blatt", "der Salat"],
+    "decoys": ["frisch", "nass", "braun"]
+  },
+  "a1-178": {
+    "answer": "weiß",
+    "clues": ["der Schnee", "die Milch", "die Wolke", "die Zähne"],
+    "decoys": ["kalt", "sauber", "weich"]
+  },
+  "a1-179": {
+    "answer": "lang",
+    "clues": ["die Schlange", "der Fluss", "die Haare", "der Zug"],
+    "decoys": ["schnell", "dünn", "nass"]
+  },
+  "a1-180": {
+    "answer": "weich",
+    "clues": ["das Kissen", "die Decke", "die Katze", "das Bett"],
+    "decoys": ["warm", "sauber", "weiß"]
+  },
   "a2-001": {
     "answer": "der Urlaub",
     "clues": ["der Koffer", "der Strand", "das Hotel", "sich entspannen"],
@@ -1756,6 +2243,887 @@
     "answer": "das Hotel",
     "clues": ["das Zimmer", "die Rezeption", "der Schlüssel", "die Nacht"],
     "decoys": ["die Jugendherberge", "das Haus", "das Krankenhaus"]
+  },
+  "a2-151": {
+    "answer": "der Ofen",
+    "clues": ["backen", "heiß", "die Küche", "das Brot"],
+    "decoys": ["der Kühlschrank", "die Bäckerei", "der Toaster"]
+  },
+  "a2-152": {
+    "answer": "der Wasserkocher",
+    "clues": [
+      "kochen",
+      {
+        "word": "der Stecker",
+        "en": "plug"
+      },
+      "der Tee",
+      {
+        "word": "heiß",
+        "en": "hot"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "die Tasse",
+        "why": "You drink hot tea from a cup, but a cup does not boil anything and has no plug."
+      },
+      {
+        "word": "die Teekanne",
+        "why": "A teapot holds hot tea, but it does not boil water and has no plug."
+      },
+      {
+        "word": "die Pfanne",
+        "why": "A pan gets hot and you can boil things in it, but it has no plug and is not for tea."
+      }
+    ],
+    "why": "A kettle has a plug; you switch it on to boil water, and it gets hot for your tea."
+  },
+  "a2-153": {
+    "answer": "die Decke",
+    "clues": [
+      "warm",
+      "das Bett",
+      "die Wolle",
+      {
+        "word": "das Sofa",
+        "en": "sofa"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "der Pullover",
+        "why": "A sweater is warm and can be made of wool, but it does not lie on a bed or a sofa."
+      },
+      {
+        "word": "das Kissen",
+        "why": "A pillow is on the bed or the sofa, but you put your head on it; it does not cover you."
+      },
+      {
+        "word": "das Laken",
+        "why": "A sheet is on a bed, but it is thin cotton, not warm wool, and it is not for the sofa."
+      }
+    ],
+    "why": "A blanket is a warm cover, often made of wool, for your bed or your sofa."
+  },
+  "a2-154": {
+    "answer": "der Vorhang",
+    "clues": ["das Fenster", "schließen", "dunkel", "der Stoff"],
+    "decoys": ["die Tür", "das Rollo", "die Nacht"]
+  },
+  "a2-155": {
+    "answer": "der Balkon",
+    "clues": ["die Wohnung", "draußen", "die Blumen", "die Aussicht"],
+    "decoys": ["der Garten", "das Fenster", "das Dach"]
+  },
+  "a2-156": {
+    "answer": "die Leiter",
+    "clues": ["klettern", "die Stufen", "hoch", "das Dach"],
+    "decoys": ["die Treppe", "der Baum", "der Aufzug"]
+  },
+  "a2-157": {
+    "answer": "die Schere",
+    "clues": ["schneiden", "das Papier", "die Haare", "scharf"],
+    "decoys": ["das Messer", "der Kamm", "der Kleber"]
+  },
+  "a2-158": {
+    "answer": "der Umschlag",
+    "clues": ["der Brief", "die Briefmarke", "die Adresse", "die Post"],
+    "decoys": ["das Paket", "die Postkarte", "der Briefkasten"]
+  },
+  "a2-159": {
+    "answer": "das Rezept",
+    "clues": ["kochen", "die Zutaten", "die Schritte", "das Buch"],
+    "decoys": ["die Speisekarte", "die Einkaufsliste", "der Koch"]
+  },
+  "a2-160": {
+    "answer": "die Münze",
+    "clues": ["das Geld", "rund", "das Metall", "die Hosentasche"],
+    "decoys": ["der Geldschein", "der Schlüssel", "die Medaille"]
+  },
+  "a2-161": {
+    "answer": "das Wörterbuch",
+    "clues": [
+      {
+        "word": "nachschlagen",
+        "en": "to look up"
+      },
+      "die Bedeutung",
+      "die Sprache",
+      "das Alphabet"
+    ],
+    "decoys": [
+      {
+        "word": "das Buch",
+        "why": "A book is written in a language, but it is not in alphabet order and you don't look up meanings in it."
+      },
+      {
+        "word": "der Lehrer",
+        "why": "A language teacher explains the meaning of words, but you don't look things up in a teacher, and a teacher is not in alphabet order."
+      },
+      {
+        "word": "der Übersetzer",
+        "why": "A translator changes words from one language to another, but is a person, not a list from A to Z where you look things up."
+      }
+    ],
+    "why": "You look up a word in a dictionary to find its meaning in a language; the words are in alphabet order."
+  },
+  "a2-162": {
+    "answer": "die Hausaufgaben",
+    "clues": ["die Schule", "der Lehrer", "der Abend", "die Übungen"],
+    "decoys": ["der Unterricht", "die Prüfung", "das Fitnessstudio"]
+  },
+  "a2-163": {
+    "answer": "der Stundenplan",
+    "clues": [
+      {
+        "word": "der Montag",
+        "en": "Monday"
+      },
+      "die Zeiten",
+      "die Schule",
+      {
+        "word": "die Fächer",
+        "en": "school subjects"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "die Uhr",
+        "why": "A clock shows the time at school, but not which subjects you have on Monday."
+      },
+      {
+        "word": "das Zeugnis",
+        "en": "school report",
+        "why": "A school report lists your school subjects, but not their times or what you have on Monday."
+      },
+      {
+        "word": "der Kalender",
+        "why": "A calendar shows Monday and other dates, but not the times of your school subjects."
+      }
+    ],
+    "why": "A school timetable shows the times of your subjects at school, for Monday and every other day."
+  },
+  "a2-164": {
+    "answer": "der Krankenwagen",
+    "clues": ["das Krankenhaus", "die Sirene", "der Unfall", "der Notfall"],
+    "decoys": ["die Polizei", "der Arzt", "das Feuerwehrauto"]
+  },
+  "a2-165": {
+    "answer": "der Dieb",
+    "clues": ["stehlen", "die Polizei", "die Nacht", "die Maske"],
+    "decoys": ["der Polizist", "die Alarmanlage", "der Superheld"]
+  },
+  "a2-166": {
+    "answer": "der Klempner",
+    "clues": ["das Wasser", "das Rohr", "das Badezimmer", "das Leck"],
+    "decoys": ["der Elektriker", "die Putzkraft", "der Mechaniker"]
+  },
+  "a2-167": {
+    "answer": "der Postbote",
+    "clues": ["die Briefe", "die Tasche", "die Uniform", "die Tür"],
+    "decoys": ["der Pilot", "der Nachbar", "der Kurier"]
+  },
+  "a2-168": {
+    "answer": "die Zwillinge",
+    "clues": ["die Brüder", "gleich", "der Geburtstag", "die Mutter"],
+    "decoys": ["die Cousins", "die Freunde", "die Eltern"]
+  },
+  "a2-169": {
+    "answer": "der Dschungel",
+    "clues": ["der Affe", "die Bäume", "heiß", "der Regen"],
+    "decoys": ["die Wüste", "der Zoo", "der Wald"]
+  },
+  "a2-170": {
+    "answer": "die Küste",
+    "clues": ["das Meer", "der Strand", "das Land", "die Wellen"],
+    "decoys": ["die Insel", "der Hafen", "der Fluss"]
+  },
+  "a2-171": {
+    "answer": "die Schlange",
+    "clues": ["lang", "das Gift", "zischen", "keine Beine"],
+    "decoys": ["der Wurm", "die Spinne", "der Fisch"]
+  },
+  "a2-172": {
+    "answer": "der Delfin",
+    "clues": ["das Meer", "klug", "springen", "schwimmen"],
+    "decoys": ["der Hai", "der Frosch", "der Wal"]
+  },
+  "a2-173": {
+    "answer": "die Eule",
+    "clues": ["die Nacht", "der Vogel", "die Augen", "weise"],
+    "decoys": ["die Fledermaus", "der Papagei", "die Katze"]
+  },
+  "a2-174": {
+    "answer": "der Pilz",
+    "clues": ["der Wald", "der Herbst", "die Suppe", "das Gift"],
+    "decoys": ["die Beere", "das Blatt", "die Zwiebel"]
+  },
+  "a2-175": {
+    "answer": "die Erdbeere",
+    "clues": ["rot", "der Sommer", "die Sahne", "die Kerne"],
+    "decoys": ["die Kirsche", "die Tomate", "das Eis"]
+  },
+  "a2-176": {
+    "answer": "das Mehl",
+    "clues": ["weiß", "das Brot", "der Kuchen", "backen"],
+    "decoys": ["der Zucker", "der Ofen", "das Salz"]
+  },
+  "a2-177": {
+    "answer": "die Marmelade",
+    "clues": ["das Obst", "der Zucker", "das Brot", "das Glas"],
+    "decoys": ["der Honig", "der Saft", "die Butter"]
+  },
+  "a2-178": {
+    "answer": "der Husten",
+    "clues": ["die Erkältung", "der Hals", "der Arzt", "das Medikament"],
+    "decoys": ["die Kopfschmerzen", "das Fieber", "der Schal"]
+  },
+  "a2-179": {
+    "answer": "das Medikament",
+    "clues": ["die Apotheke", "der Arzt", "krank", "die Tabletten"],
+    "decoys": ["die Krankenschwester", "das Krankenhaus", "die Vitamine"]
+  },
+  "a2-180": {
+    "answer": "der Bart",
+    "clues": ["das Gesicht", "die Haare", "der Mann", "rasieren"],
+    "decoys": ["der Schnurrbart", "der Rasierer", "die Augenbrauen"]
+  },
+  "a2-181": {
+    "answer": "die Kette",
+    "clues": ["der Hals", "das Gold", "der Schmuck", "die Perlen"],
+    "decoys": ["der Schal", "der Ring", "die Ohrringe"]
+  },
+  "a2-182": {
+    "answer": "die Handschuhe",
+    "clues": ["die Hände", "der Winter", "die Finger", "das Paar"],
+    "decoys": ["die Socken", "der Schal", "die Ringe"]
+  },
+  "a2-183": {
+    "answer": "der Schlafanzug",
+    "clues": ["schlafen", "das Bett", "die Nacht", "tragen"],
+    "decoys": ["die Decke", "der Traum", "die Hausschuhe"]
+  },
+  "a2-184": {
+    "answer": "der Zirkus",
+    "clues": ["der Clown", "das Zelt", "die Tiere", "der Akrobat"],
+    "decoys": ["der Zoo", "das Theater", "das Camping"]
+  },
+  "a2-185": {
+    "answer": "der Drachen",
+    "clues": ["der Wind", "der Himmel", "die Schnur", "fliegen"],
+    "decoys": ["der Luftballon", "der Vogel", "das Flugzeug"]
+  },
+  "a2-186": {
+    "answer": "der Ballon",
+    "clues": ["die Party", "die Luft", "bunt", "platzen"],
+    "decoys": ["die Seifenblase", "der Reifen", "die Fahne"]
+  },
+  "a2-187": {
+    "answer": "die Geige",
+    "clues": ["die Musik", "die Saiten", "das Orchester", "der Bogen"],
+    "decoys": ["die Gitarre", "das Klavier", "die Trommel"]
+  },
+  "a2-188": {
+    "answer": "die Medaille",
+    "clues": ["das Gold", "gewinnen", "der Sport", "der Hals"],
+    "decoys": ["der Pokal", "die Halskette", "die Münze"]
+  },
+  "a2-189": {
+    "answer": "das Stadion",
+    "clues": ["der Fußball", "die Fans", "das Spiel", "die Sitzplätze"],
+    "decoys": ["das Kino", "der Ball", "der Fernseher"]
+  },
+  "a2-190": {
+    "answer": "die Kopfhörer",
+    "clues": ["die Musik", "die Ohren", "hören", "das Handy"],
+    "decoys": ["das Radio", "die Ohrringe", "der Lautsprecher"]
+  },
+  "a2-191": {
+    "answer": "putzen",
+    "clues": ["schmutzig", "die Seife", "der Boden", "das Fenster"],
+    "decoys": ["streichen", "reparieren", "fegen"]
+  },
+  "a2-192": {
+    "answer": "verkaufen",
+    "clues": ["das Geschäft", "das Geld", "der Preis", "der Kunde"],
+    "decoys": ["kaufen", "bezahlen", "ausleihen"]
+  },
+  "a2-193": {
+    "answer": "schicken",
+    "clues": ["der Brief", "die E-Mail", "die Post", "die Nachricht"],
+    "decoys": ["schreiben", "lesen", "bekommen"]
+  },
+  "a2-194": {
+    "answer": "fangen",
+    "clues": [
+      "der Ball",
+      "der Fisch",
+      {
+        "word": "die Maus",
+        "en": "mouse"
+      },
+      "der Dieb"
+    ],
+    "decoys": [
+      {
+        "word": "werfen",
+        "why": "You throw a ball, but you do not throw a fish, a thief or a mouse."
+      },
+      {
+        "word": "angeln",
+        "en": "to fish",
+        "why": "You fish to get a fish, but you do not fish for a ball, a thief or a mouse."
+      },
+      {
+        "word": "jagen",
+        "why": "You chase a thief or a mouse, but you do not chase a fish or a ball to hold it."
+      }
+    ],
+    "why": "You catch a ball, a fish, a thief or, if you are a cat, a mouse."
+  },
+  "a2-195": {
+    "answer": "küssen",
+    "clues": ["die Liebe", "die Lippen", "gute Nacht", "die Wange"],
+    "decoys": ["umarmen", "lächeln", "flüstern"]
+  },
+  "a2-196": {
+    "answer": "schreien",
+    "clues": ["laut", "wütend", "die Stimme", "weit"],
+    "decoys": ["singen", "flüstern", "rennen"]
+  },
+  "a2-197": {
+    "answer": "springen",
+    "clues": ["hoch", "der Frosch", "das Känguru", "das Seil"],
+    "decoys": ["klettern", "schwimmen", "fliegen"]
+  },
+  "a2-198": {
+    "answer": "einladen",
+    "clues": ["die Party", "die Gäste", "die Karte", "die Hochzeit"],
+    "decoys": ["feiern", "tanzen", "besuchen"]
+  },
+  "a2-199": {
+    "answer": "stehlen",
+    "clues": ["der Dieb", "das Geld", "die Polizei", "das Portemonnaie"],
+    "decoys": ["verlieren", "finden", "bezahlen"]
+  },
+  "a2-200": {
+    "answer": "backen",
+    "clues": ["der Ofen", "der Kuchen", "das Brot", "das Mehl"],
+    "decoys": ["kochen", "essen", "kaufen"]
+  },
+  "a2-201": {
+    "answer": "reich",
+    "clues": ["das Geld", "das große Haus", "der Millionär", "das teure Auto"],
+    "decoys": ["berühmt", "Glück haben", "stolz"]
+  },
+  "a2-202": {
+    "answer": "schwer",
+    "clues": ["der Koffer", "der Stein", "der Elefant", "tragen"],
+    "decoys": ["groß", "stark", "voll"]
+  },
+  "a2-203": {
+    "answer": "scharf",
+    "clues": ["das Messer", "die Schere", "die Zähne", "schneiden"],
+    "decoys": ["gefährlich", "aus Metall", "hart"]
+  },
+  "a2-204": {
+    "answer": "scharf",
+    "clues": ["der Pfeffer", "das Curry", "brennend", "die Chili"],
+    "decoys": ["salzig", "lecker", "rot"]
+  },
+  "a2-205": {
+    "answer": "durstig",
+    "clues": ["das Wasser", "trinken", "die Wüste", "trocken"],
+    "decoys": ["hungrig", "heiß", "müde"]
+  },
+  "a2-206": {
+    "answer": "überrascht",
+    "clues": ["unerwartet", "die Party", "das Geschenk", "große Augen"],
+    "decoys": ["glücklich", "ängstlich", "aufgeregt"]
+  },
+  "a2-207": {
+    "answer": "lustig",
+    "clues": ["der Witz", "lachen", "der Clown", "die Komödie"],
+    "decoys": ["fröhlich", "albern", "laut"]
+  },
+  "a2-208": {
+    "answer": "faul",
+    "clues": ["das Sofa", "schlafen", "die Arbeit", "die Katze"],
+    "decoys": ["müde", "bequem", "gelangweilt"]
+  },
+  "a2-209": {
+    "answer": "kaputt",
+    "clues": ["das Glas", "reparieren", "das Bein", "das Handy"],
+    "decoys": ["teuer", "schmutzig", "verloren"]
+  },
+  "a2-210": {
+    "answer": "sonnig",
+    "clues": ["der Sommer", "der Strand", "die Sonnenbrille", "das Wetter"],
+    "decoys": ["heiß", "trocken", "bewölkt"]
+  },
+  "a2-211": {
+    "answer": "die Bäckerei",
+    "clues": ["das Brot", "der Kuchen", "der Ofen", "das Mehl"],
+    "decoys": ["der Supermarkt", "die Küche", "das Restaurant"]
+  },
+  "a2-212": {
+    "answer": "der Kassierer",
+    "clues": ["der Supermarkt", "das Geld", "die Quittung", "die Schlange"],
+    "decoys": ["der Kellner", "der Kunde", "die Bank"]
+  },
+  "a2-213": {
+    "answer": "das Café",
+    "clues": ["der Kaffee", "der Kuchen", "der Kellner", "die Freunde"],
+    "decoys": ["die Bäckerei", "die Küche", "das Frühstück"]
+  },
+  "a2-214": {
+    "answer": "die Buchhandlung",
+    "clues": ["die Romane", "die Regale", "kaufen", "der Autor"],
+    "decoys": ["die Bibliothek", "der Supermarkt", "der Kiosk"]
+  },
+  "a2-215": {
+    "answer": "das Klassenzimmer",
+    "clues": ["die Tafel", "die Tische", "die Schüler", "der Lehrer"],
+    "decoys": ["das Büro", "die Bibliothek", "der Kindergarten"]
+  },
+  "a2-216": {
+    "answer": "der Tierarzt",
+    "clues": [
+      {
+        "word": "die Katze",
+        "en": "cat"
+      },
+      "krank",
+      "die Spritze",
+      "der Hund"
+    ],
+    "decoys": [
+      {
+        "word": "der Arzt",
+        "why": "A doctor helps sick people and gives injections, but not to cats or dogs."
+      },
+      {
+        "word": "die Krankenschwester",
+        "why": "A nurse helps the sick and gives injections, but works with people, not cats or dogs."
+      },
+      {
+        "word": "die Zoohandlung",
+        "why": "A pet shop sells cats and things for your dog, but it does not treat them when they are sick."
+      }
+    ],
+    "why": "A vet is a doctor for animals: when your cat or dog is sick, the vet gives it an injection."
+  },
+  "a2-217": {
+    "answer": "der Fahrer",
+    "clues": ["der Bus", "das Taxi", "das Lenkrad", "der Führerschein"],
+    "decoys": ["der Fahrgast", "der Pilot", "der Mechaniker"]
+  },
+  "a2-218": {
+    "answer": "die Fledermaus",
+    "clues": ["die Nacht", "die Flügel", "die Höhle", "kopfüber"],
+    "decoys": ["die Eule", "die Spinne", "die Motte"]
+  },
+  "a2-219": {
+    "answer": "die Krabbe",
+    "clues": ["das Meer", "die Scheren", "der Strand", "seitwärts"],
+    "decoys": ["der Hummer", "die Muschel", "die Möwe"]
+  },
+  "a2-220": {
+    "answer": "der Sonnenuntergang",
+    "clues": ["der Abend", "der Himmel", "rot", "der Strand"],
+    "decoys": ["der Sonnenaufgang", "der Regenbogen", "der Mond"]
+  },
+  "a2-221": {
+    "answer": "der Nebel",
+    "clues": ["grau", "dicht", "der Morgen", "der Leuchtturm"],
+    "decoys": ["der Sturm", "die Wolke", "der Rauch"]
+  },
+  "a2-222": {
+    "answer": "der Donner",
+    "clues": ["der Blitz", "das Gewitter", "laut", "der Himmel"],
+    "decoys": ["der Regen", "der Wind", "das Feuerwerk"]
+  },
+  "a2-223": {
+    "answer": "der Wolf",
+    "clues": ["der Wald", "heulen", "der Mond", "grau"],
+    "decoys": ["der Hund", "die Eule", "der Fuchs"]
+  },
+  "a2-224": {
+    "answer": "der Schmetterling",
+    "clues": ["die Flügel", "die Blume", "bunt", "die Raupe"],
+    "decoys": ["die Biene", "der Vogel", "die Motte"]
+  },
+  "a2-225": {
+    "answer": "der Hai",
+    "clues": ["das Meer", "scharfe Zähne", "die Flosse", "gefährlich"],
+    "decoys": ["der Delfin", "das Krokodil", "der Wal"]
+  },
+  "a2-226": {
+    "answer": "das Kamel",
+    "clues": ["die Wüste", "der Höcker", "reiten", "der Sand"],
+    "decoys": ["die Schlange", "das Pferd", "der Kaktus"]
+  },
+  "a2-227": {
+    "answer": "der Papagei",
+    "clues": ["bunt", "sprechen", "der Käfig", "der Dschungel"],
+    "decoys": ["der Kanarienvogel", "der Affe", "der Schmetterling"]
+  },
+  "a2-228": {
+    "answer": "der Sonnenbrand",
+    "clues": ["der Strand", "rot", "die Haut", "der Sommer"],
+    "decoys": ["die Bräune", "der Ausschlag", "das Fieber"]
+  },
+  "a2-229": {
+    "answer": "das Camping",
+    "clues": ["das Zelt", "das Lagerfeuer", "der Schlafsack", "der Wald"],
+    "decoys": ["das Picknick", "das Wandern", "das Festival"]
+  },
+  "a2-230": {
+    "answer": "das Puzzle",
+    "clues": ["die Teile", "das Bild", "lösen", "die Geduld"],
+    "decoys": ["das Spiel", "die Prüfung", "das Schach"]
+  },
+  "a2-231": {
+    "answer": "die Batterie",
+    "clues": ["das Handy", "aufladen", "leer", "die Fernbedienung"],
+    "decoys": ["das Ladegerät", "der Stecker", "der Strom"]
+  },
+  "a2-232": {
+    "answer": "der Hammer",
+    "clues": ["der Nagel", "das Werkzeug", "das Holz", "schlagen"],
+    "decoys": ["die Säge", "der Schraubenzieher", "die Axt"]
+  },
+  "a2-233": {
+    "answer": "das Seil",
+    "clues": ["der Knoten", "klettern", "das Boot", "dick"],
+    "decoys": ["die Leiter", "die Schnur", "die Kette"]
+  },
+  "a2-234": {
+    "answer": "der Kleber",
+    "clues": ["das Papier", "klebrig", "reparieren", "das Basteln"],
+    "decoys": ["das Klebeband", "die Schere", "die Briefmarke"]
+  },
+  "a2-235": {
+    "answer": "der Pfannkuchen",
+    "clues": ["das Mehl", "die Eier", "die Milch", "wenden"],
+    "decoys": ["der Kuchen", "das Omelett", "das Brot"]
+  },
+  "a2-236": {
+    "answer": "die Zwiebel",
+    "clues": ["die Tränen", "die Schichten", "der Geruch", "die Suppe"],
+    "decoys": ["der Knoblauch", "der Kohl", "die Chili"]
+  },
+  "a2-237": {
+    "answer": "das Popcorn",
+    "clues": ["das Kino", "das Salz", "die Butter", "knusprig"],
+    "decoys": ["die Chips", "die Nüsse", "der Toast"]
+  },
+  "a2-238": {
+    "answer": "der Gürtel",
+    "clues": ["die Hose", "das Leder", "die Taille", "die Schnalle"],
+    "decoys": ["der Schuh", "die Tasche", "die Uhr"]
+  },
+  "a2-239": {
+    "answer": "die Tasche",
+    "clues": ["der Mantel", "die Jeans", "die Hand", "die Schlüssel"],
+    "decoys": [
+      {
+        "word": "der Rucksack",
+        "en": "backpack",
+        "why": "You can keep your keys in a backpack, but it is not part of your coat or jeans, and you do not put your hand in it to keep it warm."
+      },
+      "das Portemonnaie",
+      "der Ärmel"
+    ]
+  },
+  "a2-240": {
+    "answer": "die Briefmarke",
+    "clues": [
+      "der Umschlag",
+      "die Post",
+      {
+        "word": "kleben",
+        "en": "to stick"
+      },
+      "sammeln"
+    ],
+    "decoys": [
+      {
+        "word": "die Postkarte",
+        "why": "You send a postcard from the post office and some people collect postcards, but you do not stick a postcard on an envelope."
+      },
+      {
+        "word": "der Aufkleber",
+        "en": "sticker",
+        "why": "You stick stickers on things and children collect them, but stickers have nothing to do with envelopes or the post office."
+      },
+      {
+        "word": "die Münze",
+        "why": "People collect coins, but you do not stick a coin on an envelope or buy coins at the post office."
+      }
+    ],
+    "why": "You stick a stamp on an envelope at the post office, and many people collect stamps."
+  },
+  "a2-241": {
+    "answer": "der Rucksack",
+    "clues": ["die Schultern", "das Wandern", "die Schule", "die Bücher"],
+    "decoys": ["die Jacke", "das Federmäppchen", "die Bibliothek"]
+  },
+  "a2-242": {
+    "answer": "das Tagebuch",
+    "clues": ["geheim", "schreiben", "die Seiten", "das Schloss"],
+    "decoys": ["das Buch", "der Brief", "der Tresor"]
+  },
+  "a2-243": {
+    "answer": "der Staubsauger",
+    "clues": [
+      {
+        "word": "der Schmutz",
+        "en": "dirt"
+      },
+      "der Teppich",
+      "der Boden",
+      "der Lärm"
+    ],
+    "decoys": [
+      {
+        "word": "der Besen",
+        "why": "A broom sweeps dirt off the floor, but it is quiet and does not clean a carpet well."
+      },
+      {
+        "word": "der Wischmopp",
+        "en": "mop",
+        "why": "A mop cleans dirt off the floor, but it makes no noise and you do not use it on a carpet."
+      },
+      {
+        "word": "der Rasenmäher",
+        "why": "A lawn mower makes a lot of noise, but it cuts grass; it does not take dirt out of a carpet or off the floor."
+      }
+    ],
+    "why": "A vacuum cleaner sucks the dirt out of the carpet and off the floor, and it makes a lot of noise."
+  },
+  "a2-244": {
+    "answer": "der Mülleimer",
+    "clues": ["der Abfall", "der Deckel", "die Küche", "der Geruch"],
+    "decoys": ["der Kühlschrank", "die Toilette", "die Kiste"]
+  },
+  "a2-245": {
+    "answer": "der Teppich",
+    "clues": ["der Boden", "weich", "das Wohnzimmer", "das Muster"],
+    "decoys": ["das Sofa", "die Decke", "die Fliesen"]
+  },
+  "a2-246": {
+    "answer": "die Adresse",
+    "clues": ["die Straße", "die Nummer", "der Umschlag", "das Haus"],
+    "decoys": ["der Brief", "die Landkarte", "der Briefträger"]
+  },
+  "a2-247": {
+    "answer": "die Spüle",
+    "clues": ["die Küche", "der Wasserhahn", "das Geschirr", "das Wasser"],
+    "decoys": ["die Badewanne", "die Spülmaschine", "der Kühlschrank"]
+  },
+  "a2-248": {
+    "answer": "die Kirsche",
+    "clues": ["rot", "der Baum", "klein", "der Kern"],
+    "decoys": ["die Erdbeere", "der Apfel", "die Tomate"]
+  },
+  "a2-249": {
+    "answer": "der Zaun",
+    "clues": ["der Garten", "das Holz", "das Tor", "der Nachbar"],
+    "decoys": ["die Mauer", "die Hecke", "die Tür"]
+  },
+  "a2-250": {
+    "answer": "die Postkarte",
+    "clues": ["der Urlaub", "die Briefmarke", "das Bild", "schreiben"],
+    "decoys": ["der Brief", "das Foto", "das Souvenir"]
+  },
+  "a2-251": {
+    "answer": "tragen",
+    "clues": ["die Tasche", "schwer", "die Arme", "die Einkäufe"],
+    "decoys": ["halten", "heben", "kaufen"]
+  },
+  "a2-252": {
+    "answer": "reiten",
+    "clues": [
+      "das Pferd",
+      {
+        "word": "das Pony",
+        "en": "pony"
+      },
+      {
+        "word": "der Cowboy",
+        "en": "cowboy"
+      },
+      "der Sattel"
+    ],
+    "decoys": [
+      {
+        "word": "füttern",
+        "en": "to feed",
+        "why": "You feed a horse or a pony, and a cowboy feeds his horse, but feeding has nothing to do with the saddle."
+      },
+      {
+        "word": "fallen",
+        "why": "You can fall off a horse or a pony, but that is not what the saddle is for."
+      },
+      {
+        "word": "sitzen",
+        "why": "You sit in a saddle on a horse, but sitting alone does not move you along."
+      }
+    ],
+    "why": "You ride (reiten) a horse or a pony sitting in the saddle, like a cowboy. In German reiten is only for animals; on a bicycle or motorbike you say fahren."
+  },
+  "a2-253": {
+    "answer": "klopfen",
+    "clues": ["die Tür", "der Besucher", "die Hand", "„Herein!“"],
+    "decoys": ["klingeln", "eintreten", "warten"]
+  },
+  "a2-254": {
+    "answer": "bezahlen",
+    "clues": ["das Geld", "die Rechnung", "der Kassierer", "die Karte"],
+    "decoys": ["kaufen", "sparen", "ausleihen"]
+  },
+  "a2-255": {
+    "answer": "kochen",
+    "clues": [
+      "das Wasser",
+      {
+        "word": "der Topf",
+        "en": "pot"
+      },
+      "das Ei",
+      "heiß"
+    ],
+    "decoys": [
+      {
+        "word": "backen",
+        "en": "to bake",
+        "why": "You bake with eggs and the oven gets hot, but you do not bake water in a pot."
+      },
+      {
+        "word": "braten",
+        "why": "You fry an egg in hot oil, but in a pan, not in water in a pot."
+      },
+      {
+        "word": "gießen",
+        "why": "You pour hot water from a pot, but pouring does not make it hot."
+      }
+    ],
+    "why": "You boil water in a pot, or boil an egg until it is hot and hard. In German kochen means both to boil and to cook."
+  },
+  "a2-256": {
+    "answer": "lächeln",
+    "clues": ["glücklich", "der Mund", "das Foto", "freundlich"],
+    "decoys": ["lachen", "winken", "küssen"]
+  },
+  "a2-257": {
+    "answer": "sich treffen",
+    "clues": ["der Freund", "das Café", "der Händedruck", "die Verabredung"],
+    "decoys": ["besuchen", "anrufen", "warten"]
+  },
+  "a2-258": {
+    "answer": "verlieren",
+    "clues": ["das Spiel", "die Schlüssel", "das Portemonnaie", "die Mannschaft"],
+    "decoys": ["gewinnen", "vergessen", "stehlen"]
+  },
+  "a2-259": {
+    "answer": "zählen",
+    "clues": ["die Zahlen", "das Geld", "die Finger", "eins, zwei, drei"],
+    "decoys": ["bezahlen", "rechnen", "tippen"]
+  },
+  "a2-260": {
+    "answer": "fallen",
+    "clues": ["die Blätter", "der Regen", "der Schnee", "die Treppe"],
+    "decoys": ["fliegen", "wehen", "wachsen"]
+  },
+  "a2-261": {
+    "answer": "windig",
+    "clues": ["der Drachen", "der Sturm", "der Herbst", "die Wellen"],
+    "decoys": ["kalt", "bewölkt", "nass"]
+  },
+  "a2-262": {
+    "answer": "voll",
+    "clues": ["der Bus", "das Glas", "der Magen", "das Hotel"],
+    "decoys": [
+      "überfüllt",
+      {
+        "word": "belebt",
+        "en": "busy (full of people)",
+        "why": "A bus and a hotel can be busy, but not a glass or a stomach."
+      },
+      "rund"
+    ]
+  },
+  "a2-263": {
+    "answer": "freundlich",
+    "clues": ["das Lächeln", "der Nachbar", "helfen", "hallo"],
+    "decoys": ["höflich", "glücklich", "lustig"]
+  },
+  "a2-264": {
+    "answer": "bequem",
+    "clues": ["das Sofa", "das Bett", "die Hausschuhe", "der Sessel"],
+    "decoys": ["warm", "teuer", "müde"]
+  },
+  "a2-265": {
+    "answer": "vorsichtig",
+    "clues": ["das Eis", "das Messer", "der Verkehr", "langsam"],
+    "decoys": [
+      "gefährlich",
+      {
+        "word": "ruhig",
+        "en": "calm",
+        "why": "You stay calm in traffic and do things slowly and calmly, but ice and a knife are not calm."
+      },
+      "nervös"
+    ]
+  },
+  "a2-266": {
+    "answer": "sauer",
+    "clues": ["die Zitrone", "der Essig", "der grüne Apfel", "die Milch"],
+    "decoys": ["süß", "frisch", "bitter"]
+  },
+  "a2-267": {
+    "answer": "frisch",
+    "clues": ["das Brot", "der Fisch", "die Luft", "das Gemüse"],
+    "decoys": ["sauber", "gesund", "warm"]
+  },
+  "a2-268": {
+    "answer": "aufgeregt",
+    "clues": ["der Geburtstag", "die Geschenke", "der Urlaub", "nicht schlafen können"],
+    "decoys": ["glücklich", "nervös", "überrascht"]
+  },
+  "a2-269": {
+    "answer": "tief",
+    "clues": ["das Meer", "der See", "das Loch", "der Taucher"],
+    "decoys": ["nass", "dunkel", "kalt"]
+  },
+  "a2-270": {
+    "answer": "spät",
+    "clues": [
+      "der Stau",
+      {
+        "word": "warten",
+        "en": "to wait"
+      },
+      "die Uhr",
+      "„Entschuldigung!“"
+    ],
+    "decoys": [
+      {
+        "word": "wütend",
+        "why": "A traffic jam and waiting can make you angry, but you do not say \"Sorry!\" for being angry."
+      },
+      {
+        "word": "langsam",
+        "why": "A traffic jam is slow and a slow clock makes you wait, but you do not apologise for slow traffic."
+      },
+      {
+        "word": "nervös",
+        "why": "A traffic jam and a clock that runs on make you nervous, but being nervous is not why you say \"Sorry!\"."
+      }
+    ],
+    "why": "A traffic jam makes you late, people have to wait for you, you look at the clock and say \"Sorry!\"."
   },
   "b1-001": {
     "answer": "das Vorstellungsgespräch",
@@ -3043,5 +4411,1121 @@
     "answer": "die Frist",
     "clues": ["das Datum", "fertig werden", "spät", "das Projekt"],
     "decoys": ["der Termin", "der Kalender", "die Verspätung"]
+  },
+  "b1-201": {
+    "answer": "die Quittung",
+    "clues": ["das Geschäft", "das Papier", "der Beweis", "umtauschen"],
+    "decoys": ["das Ticket", "die Tüte", "die Garantie"]
+  },
+  "b1-202": {
+    "answer": "die Rückerstattung",
+    "clues": ["Geld zurück", "das Geschäft", "die Beschwerde", "kaputt"],
+    "decoys": ["der Rabatt", "die Quittung", "die Reparatur"]
+  },
+  "b1-203": {
+    "answer": "das Schnäppchen",
+    "clues": ["billig", "der Markt", "der Preis", "ein gutes Angebot"],
+    "decoys": ["der Rabatt", "der Ausverkauf", "das Souvenir"]
+  },
+  "b1-204": {
+    "answer": "die Wirtschaft",
+    "clues": ["das Land", "das Wachstum", "die Krise", "der Handel"],
+    "decoys": ["das Budget", "die Bevölkerung", "der Markt"]
+  },
+  "b1-205": {
+    "answer": "die Ernte",
+    "clues": ["der Herbst", "der Bauer", "das Feld", "der Weizen"],
+    "decoys": ["der Traktor", "das Brot", "das Dorf"]
+  },
+  "b1-206": {
+    "answer": "der Hurrikan",
+    "clues": ["starker Wind", "der Ozean", "der Schaden", "tropisch"],
+    "decoys": ["das Erdbeben", "die Welle", "die Überschwemmung"]
+  },
+  "b1-207": {
+    "answer": "der Gletscher",
+    "clues": ["das Eis", "der Berg", "schmelzen", "langsam"],
+    "decoys": ["der Schnee", "der Eisberg", "die Lawine"]
+  },
+  "b1-208": {
+    "answer": "der Sauerstoff",
+    "clues": ["die Luft", "atmen", "die Pflanzen", "das Gas"],
+    "decoys": ["der Rauch", "das Wasser", "der Wind"]
+  },
+  "b1-209": {
+    "answer": "die Schwerkraft",
+    "clues": ["fallen", "das Gewicht", "die Erde", "ziehen"],
+    "decoys": ["der Magnet", "der Wind", "die Waage"]
+  },
+  "b1-210": {
+    "answer": "das Teleskop",
+    "clues": ["die Sterne", "die Planeten", "die Linse", "weit"],
+    "decoys": ["das Fernglas", "die Kamera", "der Astronaut"]
+  },
+  "b1-211": {
+    "answer": "der Satellit",
+    "clues": ["die Umlaufbahn", "das Weltall", "das Signal", "das Fernsehen"],
+    "decoys": ["die Rakete", "der Mond", "die Antenne"]
+  },
+  "b1-212": {
+    "answer": "das Labor",
+    "clues": [
+      "der Wissenschaftler",
+      "das Experiment",
+      "die Chemikalien",
+      "der weiße Kittel"
+    ],
+    "decoys": ["das Krankenhaus", "die Fabrik", "die Universität"]
+  },
+  "b1-213": {
+    "answer": "der Chirurg",
+    "clues": ["die Operation", "das Krankenhaus", "das Messer", "der Arzt"],
+    "decoys": ["die Krankenschwester", "der Metzger", "der Zahnarzt"]
+  },
+  "b1-214": {
+    "answer": "das Symptom",
+    "clues": ["das Fieber", "der Husten", "das Zeichen", "die Krankheit"],
+    "decoys": ["das Medikament", "das Virus", "die Diagnose"]
+  },
+  "b1-215": {
+    "answer": "die Therapie",
+    "clues": ["reden", "die Probleme", "die Sitzungen", "heilen"],
+    "decoys": ["der Rat", "das Treffen", "das Medikament"]
+  },
+  "b1-216": {
+    "answer": "die Trauer",
+    "clues": ["der Tod", "die Tränen", "der Verlust", "die Beerdigung"],
+    "decoys": ["die Reue", "der Friedhof", "der Schmerz"]
+  },
+  "b1-217": {
+    "answer": "das Vertrauen",
+    "clues": ["glauben", "die Freundschaft", "das Versprechen", "verlieren"],
+    "decoys": ["die Hoffnung", "die Liebe", "die Treue"]
+  },
+  "b1-218": {
+    "answer": "das Sprichwort",
+    "clues": ["weise", "alt", "der Spruch", "die Großmutter"],
+    "decoys": ["der Rat", "das Märchen", "der Witz"]
+  },
+  "b1-219": {
+    "answer": "der Skandal",
+    "clues": ["der Politiker", "das Geheimnis", "die Zeitung", "die Schande"],
+    "decoys": ["das Interview", "die Wahl", "die Lüge"]
+  },
+  "b1-220": {
+    "answer": "die Kampagne",
+    "clues": ["die Wahl", "die Plakate", "die Reden", "die Monate"],
+    "decoys": ["die Werbung", "die Konferenz", "die Debatte"]
+  },
+  "b1-221": {
+    "answer": "der Vermieter",
+    "clues": [
+      "die Miete",
+      "die Wohnung",
+      {
+        "word": "die Kaution",
+        "en": "deposit"
+      },
+      "der Besitzer"
+    ],
+    "decoys": [
+      {
+        "word": "der Nachbar",
+        "why": "Your neighbour lives next to your flat, but does not own it or take rent or a deposit."
+      },
+      {
+        "word": "der Makler",
+        "why": "An estate agent helps you find a flat to rent, but is not the owner and does not keep your deposit."
+      },
+      {
+        "word": "die Bank",
+        "why": "You can pay a bank every month for a flat, but the bank is not the owner you pay rent to."
+      }
+    ],
+    "why": "The landlord is the owner of a flat; you pay him rent every month and a deposit at the start."
+  },
+  "b1-222": {
+    "answer": "der Bürgermeister",
+    "clues": ["die Stadt", "das Rathaus", "gewählt", "lokal"],
+    "decoys": ["der Präsident", "die Polizei", "der Bürger"]
+  },
+  "b1-223": {
+    "answer": "der Bürger",
+    "clues": ["der Reisepass", "wählen", "das Land", "die Rechte"],
+    "decoys": ["der Tourist", "der Flüchtling", "der Politiker"]
+  },
+  "b1-224": {
+    "answer": "das Visum",
+    "clues": ["der Reisepass", "die Botschaft", "der Stempel", "das Ausland"],
+    "decoys": ["die Fahrkarte", "die Grenze", "die Postkarte"]
+  },
+  "b1-225": {
+    "answer": "die Botschaft",
+    "clues": ["der Botschafter", "die Flagge", "das Visum", "ausländisch"],
+    "decoys": ["die Grenze", "das Hotel", "der Flughafen"]
+  },
+  "b1-226": {
+    "answer": "der Schatz",
+    "clues": ["das Gold", "der Pirat", "versteckt", "die Karte"],
+    "decoys": ["die Insel", "das Schiff", "das Geheimnis"]
+  },
+  "b1-227": {
+    "answer": "der Held",
+    "clues": ["retten", "der Mut", "bewundern", "die Geschichte"],
+    "decoys": ["der Soldat", "der Star", "das Opfer"]
+  },
+  "b1-228": {
+    "answer": "das Denkmal",
+    "clues": ["die Statue", "der Platz", "erinnern", "die Geschichte"],
+    "decoys": ["das Museum", "der Brunnen", "das Grab"]
+  },
+  "b1-229": {
+    "answer": "das Imperium",
+    "clues": ["der Kaiser", "die Kolonien", "erobern", "die Macht"],
+    "decoys": ["das Königreich", "die Armee", "der Palast"]
+  },
+  "b1-230": {
+    "answer": "die Revolution",
+    "clues": ["der König", "das Volk", "die Veränderung", "stürzen"],
+    "decoys": ["die Reform", "der Protest", "der Krieg"]
+  },
+  "b1-231": {
+    "answer": "die Entdeckung",
+    "clues": ["finden", "neu", "unbekannt", "die Insel"],
+    "decoys": ["die Erfindung", "der Urlaub", "der Schatz"]
+  },
+  "b1-232": {
+    "answer": "der Entdecker",
+    "clues": ["die Karte", "der Dschungel", "unbekannt", "die Expedition"],
+    "decoys": ["der Tourist", "der Reiseführer", "der Soldat"]
+  },
+  "b1-233": {
+    "answer": "der Akzent",
+    "clues": ["die Aussprache", "die Region", "ausländisch", "sprechen"],
+    "decoys": ["der Dialekt", "die Sprache", "die Stimme"]
+  },
+  "b1-234": {
+    "answer": "der Wortschatz",
+    "clues": [
+      {
+        "word": "die Vokabeln",
+        "en": "vocabulary words"
+      },
+      "lernen",
+      "das Wörterbuch",
+      "die Liste"
+    ],
+    "decoys": [
+      {
+        "word": "die Grammatik",
+        "why": "You learn grammar too, but it is the rules, not the words in a list or a dictionary."
+      },
+      {
+        "word": "die Rechtschreibung",
+        "why": "A dictionary shows the spelling of words, but spelling is how you write a word, not how many words you know."
+      },
+      {
+        "word": "das Alphabet",
+        "why": "You learn the alphabet and a dictionary uses it, but it is a list of letters, not words."
+      }
+    ],
+    "why": "Your vocabulary is all the words you know; you learn new words with lists and a dictionary."
+  },
+  "b1-235": {
+    "answer": "der Aufsatz",
+    "clues": ["der Student", "das Thema", "schreiben", "die Seiten"],
+    "decoys": ["der Roman", "die Forschung", "die Prüfung"]
+  },
+  "b1-236": {
+    "answer": "die Vorlesung",
+    "clues": ["der Professor", "die Universität", "der Hörsaal", "die Notizen"],
+    "decoys": ["der Unterricht", "das Konzert", "die Bibliothek"]
+  },
+  "b1-237": {
+    "answer": "die Untertitel",
+    "clues": ["der Film", "ausländisch", "lesen", "der Bildschirm"],
+    "decoys": ["der Übersetzer", "das Kino", "der Trailer"]
+  },
+  "b1-238": {
+    "answer": "die Beförderung",
+    "clues": ["der Chef", "das Gehalt", "höher", "die Position"],
+    "decoys": ["der Bonus", "die Karriere", "die Gehaltserhöhung"]
+  },
+  "b1-239": {
+    "answer": "der Fußgänger",
+    "clues": ["gehen", "der Zebrastreifen", "die Straße", "der Verkehr"],
+    "decoys": ["der Autofahrer", "der Radfahrer", "die Ampel"]
+  },
+  "b1-240": {
+    "answer": "der Treibstoff",
+    "clues": ["das Benzin", "der Motor", "der Tank", "brennen"],
+    "decoys": ["das Öl", "das Feuer", "das Auto"]
+  },
+  "b1-241": {
+    "answer": "das Plastik",
+    "clues": ["die Flasche", "die Tüte", "der Ozean", "recyceln"],
+    "decoys": ["das Glas", "der Müll", "das Papier"]
+  },
+  "b1-242": {
+    "answer": "der Vegetarier",
+    "clues": ["das Fleisch", "das Gemüse", "die Tiere", "die Entscheidung"],
+    "decoys": ["der Metzger", "der Bauer", "die Diät"]
+  },
+  "b1-243": {
+    "answer": "die Zutat",
+    "clues": ["das Rezept", "das Mehl", "die Liste", "mischen"],
+    "decoys": ["das Gericht", "der Löffel", "der Kuchen"]
+  },
+  "b1-244": {
+    "answer": "die Sucht",
+    "clues": ["das Rauchen", "der Alkohol", "die Klinik", "nicht aufhören können"],
+    "decoys": ["die Gewohnheit", "die Krankheit", "die Party"]
+  },
+  "b1-245": {
+    "answer": "der Albtraum",
+    "clues": [
+      "schlafen",
+      "gruselig",
+      {
+        "word": "die Nacht",
+        "en": "night"
+      },
+      "aufwachen"
+    ],
+    "decoys": [
+      {
+        "word": "das Gespenst",
+        "why": "A ghost is scary and appears at night, but it does not come to you in your sleep."
+      },
+      {
+        "word": "der Wecker",
+        "why": "An alarm clock wakes you up from your sleep, but it is not scary."
+      },
+      {
+        "word": "der Horrorfilm",
+        "why": "A horror film is scary and you may watch it at night, but you are awake."
+      }
+    ],
+    "why": "A nightmare is a scary dream at night that makes you wake up from your sleep."
+  },
+  "b1-246": {
+    "answer": "die Legende",
+    "clues": ["die Geschichte", "der Held", "der Drache", "alt"],
+    "decoys": ["der Roman", "das Museum", "die Burg"]
+  },
+  "b1-247": {
+    "answer": "die Folge",
+    "clues": ["die Serie", "das Fernsehen", "die Staffel", "nächste Woche"],
+    "decoys": ["der Film", "der Sender", "die Werbung"]
+  },
+  "b1-248": {
+    "answer": "die Privatsphäre",
+    "clues": ["persönlich", "die Daten", "die Vorhänge", "allein"],
+    "decoys": ["das Geheimnis", "die Einsamkeit", "das Passwort"]
+  },
+  "b1-249": {
+    "answer": "der Hacker",
+    "clues": ["der Computer", "das Passwort", "die Daten", "einbrechen"],
+    "decoys": ["der Programmierer", "der Einbrecher", "das Virus"]
+  },
+  "b1-250": {
+    "answer": "der Roboter",
+    "clues": ["die Maschine", "die Fabrik", "das Metall", "das Programm"],
+    "decoys": ["der Computer", "das Auto", "der Arbeiter"]
+  },
+  "b1-251": {
+    "answer": "erben",
+    "clues": ["das Testament", "die Großeltern", "das Haus", "der Tod"],
+    "decoys": ["kaufen", "vermissen", "verkaufen"]
+  },
+  "b1-252": {
+    "answer": "spenden",
+    "clues": ["die Wohltätigkeit", "das Geld", "das Blut", "helfen"],
+    "decoys": ["leihen", "ausgeben", "ehrenamtlich arbeiten"]
+  },
+  "b1-253": {
+    "answer": "warnen",
+    "clues": ["die Gefahr", "das Schild", "der Alarm", "vorsichtig"],
+    "decoys": ["schützen", "erschrecken", "verhindern"]
+  },
+  "b1-254": {
+    "answer": "ablehnen",
+    "clues": ["nein", "das Angebot", "die Einladung", "die Stelle"],
+    "decoys": ["annehmen", "ignorieren", "absagen"]
+  },
+  "b1-255": {
+    "answer": "absagen",
+    "clues": [
+      "der Flug",
+      "das Treffen",
+      "die Buchung",
+      {
+        "word": "ausfallen",
+        "en": "to not take place"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "verschieben",
+        "why": "You postpone a meeting or a flight, but then it happens later; it still takes place."
+      },
+      {
+        "word": "buchen",
+        "why": "You book a flight or a meeting room, but that is the opposite of cancelling it."
+      },
+      {
+        "word": "bestätigen",
+        "why": "You confirm a booking or a meeting, and then it really does take place."
+      }
+    ],
+    "why": "You cancel a flight, a meeting or a booking, and then it does not take place."
+  },
+  "b1-256": {
+    "answer": "verschieben",
+    "clues": ["später", "das Treffen", "die Verspätung", "das Datum"],
+    "decoys": ["absagen", "warten", "vergessen"]
+  },
+  "b1-257": {
+    "answer": "liefern",
+    "clues": ["das Paket", "die Pizza", "die Tür", "der Kurier"],
+    "decoys": ["bestellen", "schicken", "klopfen"]
+  },
+  "b1-258": {
+    "answer": "löschen",
+    "clues": ["die Datei", "der Computer", "die Nachricht", "der Papierkorb"],
+    "decoys": ["speichern", "senden", "drucken"]
+  },
+  "b1-259": {
+    "answer": "lösen",
+    "clues": ["das Problem", "das Rätsel", "die Antwort", "die Mathematik"],
+    "decoys": ["raten", "erklären", "lernen"]
+  },
+  "b1-260": {
+    "answer": "so tun, als ob",
+    "clues": ["der Schauspieler", "spielen", "unecht", "die Kinder"],
+    "decoys": ["lügen", "nachmachen", "auftreten"]
+  },
+  "b1-261": {
+    "answer": "ermutigen",
+    "clues": ["unterstützen", "der Trainer", "versuchen", "das Selbstvertrauen"],
+    "decoys": ["loben", "unterrichten", "drängen"]
+  },
+  "b1-262": {
+    "answer": "kritisieren",
+    "clues": ["negativ", "die Fehler", "die Meinung", "der Journalist"],
+    "decoys": ["sich beschweren", "loben", "korrigieren"]
+  },
+  "b1-263": {
+    "answer": "schulden",
+    "clues": [
+      {
+        "word": "die Rechnung",
+        "en": "bill"
+      },
+      "das Geld",
+      "sich leihen",
+      "zurückzahlen"
+    ],
+    "decoys": [
+      {
+        "word": "verleihen",
+        "why": "You lend money and later get it back, but you do not owe it."
+      },
+      {
+        "word": "verdienen",
+        "why": "You earn money, but you have no bill to pay and nothing to pay back."
+      },
+      {
+        "word": "ausgeben",
+        "why": "You spend money, maybe on a bill, but you do not borrow it or have to pay it back."
+      }
+    ],
+    "why": "When you borrow money or get a bill, you owe it; you must pay it back."
+  },
+  "b1-264": {
+    "answer": "auswandern",
+    "clues": ["verlassen", "das Land", "das neue Leben", "das Ausland"],
+    "decoys": ["reisen", "fliehen", "umziehen"]
+  },
+  "b1-265": {
+    "answer": "kündigen",
+    "clues": ["der Job", "verlassen", "der Brief", "der Chef"],
+    "decoys": ["entlassen", "in Rente gehen", "sich bewerben"]
+  },
+  "b1-266": {
+    "answer": "zerbrechlich",
+    "clues": ["das Glas", "zerbrechen", "vorsichtig", "das Paket"],
+    "decoys": ["schwer", "teuer", "scharf"]
+  },
+  "b1-267": {
+    "answer": "obligatorisch",
+    "clues": ["das Gesetz", "die Schule", "müssen", "die Regel"],
+    "decoys": ["wichtig", "streng", "illegal"]
+  },
+  "b1-268": {
+    "answer": "selten",
+    "clues": ["ungewöhnlich", "der Diamant", "das Tier", "wenige"],
+    "decoys": ["teuer", "klein", "wertvoll"]
+  },
+  "b1-269": {
+    "answer": "giftig",
+    "clues": ["die Schlange", "der Pilz", "die Gefahr", "töten"],
+    "decoys": ["aggressiv", "wild", "scharf"]
+  },
+  "b1-270": {
+    "answer": "vom Aussterben bedroht",
+    "clues": ["die Art", "ausgestorben", "schützen", "der Panda"],
+    "decoys": ["selten", "wild", "süß"]
+  },
+  "b1-271": {
+    "answer": "pünktlich",
+    "clues": ["die Zeit", "spät", "die Uhr", "der Zug"],
+    "decoys": ["früh", "langsam", "zuverlässig"]
+  },
+  "b1-272": {
+    "answer": "empfindlich",
+    "clues": ["die Haut", "die Gefühle", "weinen", "leicht"],
+    "decoys": ["emotional", "weich", "schüchtern"]
+  },
+  "b1-273": {
+    "answer": "beschämt",
+    "clues": ["schuldig", "schlecht", "sich verstecken", "das rote Gesicht"],
+    "decoys": ["verlegen", "wütend", "ängstlich"]
+  },
+  "b1-274": {
+    "answer": "verwirrt",
+    "clues": ["verstehen", "verloren", "die Fragen", "durcheinander"],
+    "decoys": ["neugierig", "müde", "nervös"]
+  },
+  "b1-275": {
+    "answer": "misstrauisch",
+    "clues": ["die Polizei", "der Zweifel", "seltsam", "das Vertrauen"],
+    "decoys": ["neugierig", "ängstlich", "vorsichtig"]
+  },
+  "b1-276": {
+    "answer": "treu",
+    "clues": [
+      "der Hund",
+      "der Freund",
+      {
+        "word": "die Ehe",
+        "en": "marriage"
+      },
+      "immer"
+    ],
+    "decoys": [
+      {
+        "word": "freundlich",
+        "why": "A friendly dog and friend are nice to everybody, but that is not always staying with you, like in a marriage."
+      },
+      {
+        "word": "ehrlich",
+        "why": "An honest friend tells you the truth, but honest is not the same as staying faithful."
+      },
+      {
+        "word": "zuverlässig",
+        "why": "A reliable friend is always there, but reliable means you can count on them, not that they stay faithful in a marriage."
+      }
+    ],
+    "why": "A loyal dog or friend is always there for you, and a loyal partner stays faithful in a marriage."
+  },
+  "b1-277": {
+    "answer": "alt",
+    "clues": [
+      "die Großeltern",
+      "die Rente",
+      "der Gehstock",
+      {
+        "word": "die grauen Haare",
+        "en": "grey hair"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "im Ruhestand",
+        "why": "Retired people get a pension and can be grandparents, but you can retire young, before your hair is grey."
+      },
+      {
+        "word": "krank",
+        "why": "Elderly people can be sick and need a walking stick, but sick is not about age."
+      },
+      {
+        "word": "weise",
+        "why": "Grandparents with grey hair can be wise, but wise is not about pensions and sticks."
+      }
+    ],
+    "why": "Elderly people are old, like grandparents with grey hair, a pension and a walking stick."
+  },
+  "b1-278": {
+    "answer": "fließend",
+    "clues": ["die Sprache", "sprechen", "leicht", "der Muttersprachler"],
+    "decoys": ["zweisprachig", "klug", "laut"]
+  },
+  "b1-279": {
+    "answer": "ländlich",
+    "clues": ["das Dorf", "der Bauernhof", "das Land", "die Felder"],
+    "decoys": ["ruhig", "traditionell", "grün"]
+  },
+  "b1-280": {
+    "answer": "obdachlos",
+    "clues": ["die Straße", "die Armut", "die Notunterkunft", "draußen schlafen"],
+    "decoys": ["arm", "einsam", "hungrig"]
+  },
+  "b1-281": {
+    "answer": "die Inflation",
+    "clues": ["die Preise", "steigen", "die Ersparnisse", "der Wert"],
+    "decoys": ["die Steuer", "das Gehalt", "der Gewinn"]
+  },
+  "b1-282": {
+    "answer": "die Gleichberechtigung",
+    "clues": [
+      "die Rechte",
+      "die Frauen",
+      {
+        "word": "fair",
+        "en": "fair"
+      },
+      "das Gehalt"
+    ],
+    "decoys": [
+      {
+        "word": "die Freiheit",
+        "why": "Freedom is one of our rights and feels fair, but it is not about women and men earning the same salary."
+      },
+      {
+        "word": "die Demokratie",
+        "why": "A democracy gives people rights and fair elections, but it does not by itself mean women earn the same salary."
+      },
+      {
+        "word": "der Respekt",
+        "why": "Respect for women is fair, but respect is an attitude, not equal rights or an equal salary."
+      }
+    ],
+    "why": "Equality means the same rights for women and men, fair treatment and the same salary for the same work."
+  },
+  "b1-283": {
+    "answer": "der Podcast",
+    "clues": ["die Folge", "die Kopfhörer", "herunterladen", "hören"],
+    "decoys": ["das Radio", "die Serie", "das Hörbuch"]
+  },
+  "b1-284": {
+    "answer": "die Zeitschrift",
+    "clues": ["die Seiten", "monatlich", "die Mode", "das Abonnement"],
+    "decoys": ["die Zeitung", "der Katalog", "der Kalender"]
+  },
+  "b1-285": {
+    "answer": "das Rezept",
+    "clues": ["der Arzt", "die Apotheke", "das Medikament", "die Antibiotika"],
+    "decoys": ["die Diagnose", "die Tablette", "die Krankenschwester"]
+  },
+  "b1-286": {
+    "answer": "die Infektion",
+    "clues": ["die Bakterien", "das Fieber", "die Antibiotika", "die Wunde"],
+    "decoys": ["die Grippe", "die Impfung", "die Narbe"]
+  },
+  "b1-287": {
+    "answer": "die Hitzewelle",
+    "clues": ["der Sommer", "die Temperatur", "die Klimaanlage", "der Schweiß"],
+    "decoys": ["die Dürre", "das Fieber", "die Sauna"]
+  },
+  "b1-288": {
+    "answer": "das Aussterben",
+    "clues": ["die Dinosaurier", "die Arten", "für immer", "bedroht"],
+    "decoys": ["die Evolution", "die Umweltverschmutzung", "das Fossil"]
+  },
+  "b1-289": {
+    "answer": "das Mikroskop",
+    "clues": ["klein", "die Linse", "das Labor", "die Zellen"],
+    "decoys": ["das Teleskop", "die Brille", "die Kamera"]
+  },
+  "b1-290": {
+    "answer": "die Evolution",
+    "clues": ["Darwin", "die Arten", "die Veränderung", "Millionen Jahre"],
+    "decoys": ["die Geschichte", "das Aussterben", "die Revolution"]
+  },
+  "b1-291": {
+    "answer": "der Manager",
+    "clues": ["das Team", "das Büro", "die Entscheidungen", "das Gehalt"],
+    "decoys": ["der Kollege", "der Präsident", "der Trainer"]
+  },
+  "b1-292": {
+    "answer": "das Praktikum",
+    "clues": ["der Student", "die Erfahrung", "die Firma", "unbezahlt"],
+    "decoys": ["der Job", "das Stipendium", "der Kurs"]
+  },
+  "b1-293": {
+    "answer": "der Anwalt",
+    "clues": ["das Gericht", "der Klient", "der Vertrag", "die Beratung"],
+    "decoys": ["der Richter", "der Buchhalter", "der Makler"]
+  },
+  "b1-294": {
+    "answer": "der Pollen",
+    "clues": ["der Frühling", "die Blumen", "die Bienen", "die Allergie"],
+    "decoys": ["der Honig", "der Samen", "das Parfüm"]
+  },
+  "b1-295": {
+    "answer": "der Einbrecher",
+    "clues": ["das Fenster", "die Nacht", "stehlen", "die Alarmanlage"],
+    "decoys": ["der Hacker", "der Wachmann", "der Taschendieb"]
+  },
+  "b1-296": {
+    "answer": "der Jetlag",
+    "clues": ["der Flug", "die Zeitzone", "müde", "schlafen"],
+    "decoys": ["die Schlaflosigkeit", "die Verspätung", "der Stress"]
+  },
+  "b1-297": {
+    "answer": "die Reservierung",
+    "clues": ["das Hotel", "der Tisch", "das Restaurant", "der Name"],
+    "decoys": ["die Speisekarte", "die Quittung", "die Einladung"]
+  },
+  "b1-298": {
+    "answer": "das Ziel",
+    "clues": ["die Reise", "ankommen", "die Fahrkarte", "die Landkarte"],
+    "decoys": ["die Abfahrt", "die Grenze", "der Reisepass"]
+  },
+  "b1-299": {
+    "answer": "die Jugendherberge",
+    "clues": ["billig", "junge Reisende", "die Etagenbetten", "das Mehrbettzimmer"],
+    "decoys": ["der Campingplatz", "das Gefängnis", "das Internat"]
+  },
+  "b1-300": {
+    "answer": "die Hoffnung",
+    "clues": ["die Zukunft", "der Wunsch", "glauben", "besser"],
+    "decoys": ["der Traum", "das Vertrauen", "der Ehrgeiz"]
+  },
+  "b1-301": {
+    "answer": "die Neugier",
+    "clues": ["die Fragen", "warum", "entdecken", "die Kinder"],
+    "decoys": ["das Wissen", "die Kindheit", "die Forschung"]
+  },
+  "b1-302": {
+    "answer": "das Smartphone",
+    "clues": ["die Apps", "der Touchscreen", "das Ladegerät", "die Tasche"],
+    "decoys": ["der Computer", "die Kamera", "das Portemonnaie"]
+  },
+  "b1-303": {
+    "answer": "das Zertifikat",
+    "clues": ["der Kurs", "bestanden", "das Papier", "die Unterschrift"],
+    "decoys": ["der Abschluss", "der Vertrag", "die Quittung"]
+  },
+  "b1-304": {
+    "answer": "der Nachhilfelehrer",
+    "clues": [
+      "der Unterricht",
+      "privat",
+      "der Schüler",
+      {
+        "word": "die Mathematik",
+        "en": "maths"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "der Trainer",
+        "why": "A coach gives lessons, sometimes private ones, but in sport, not in maths."
+      },
+      {
+        "word": "der Mitschüler",
+        "why": "A classmate is a student like you and can explain maths, but does not give private lessons."
+      },
+      {
+        "word": "der Babysitter",
+        "why": "A babysitter is paid privately to look after children, but does not give lessons."
+      }
+    ],
+    "why": "A tutor gives private lessons to a student who needs help, for example in maths."
+  },
+  "b1-305": {
+    "answer": "der Termin",
+    "clues": ["der Arzt", "die Uhrzeit", "der Kalender", "der Zahnarzt"],
+    "decoys": ["die Frist", "das Vorstellungsgespräch", "das Wartezimmer"]
+  },
+  "b1-306": {
+    "answer": "die Einladung",
+    "clues": ["die Party", "die Karte", "der Gast", "die Hochzeit"],
+    "decoys": ["das Geschenk", "das Ticket", "die Speisekarte"]
+  },
+  "b1-307": {
+    "answer": "die Beschwerde",
+    "clues": ["der Kunde", "wütend", "der Manager", "das Problem"],
+    "decoys": ["der Streit", "die Rückerstattung", "die Entschuldigung"]
+  },
+  "b1-308": {
+    "answer": "die Zeremonie",
+    "clues": ["die Hochzeit", "die Rede", "offiziell", "die Gäste"],
+    "decoys": ["die Party", "die Konferenz", "der Empfang"]
+  },
+  "b1-309": {
+    "answer": "das Risiko",
+    "clues": ["die Gefahr", "die Chance", "die Versicherung", "die Investition"],
+    "decoys": ["der Unfall", "die Gelegenheit", "das Abenteuer"]
+  },
+  "b1-310": {
+    "answer": "das Tor",
+    "clues": ["der Fußball", "das Netz", "treffen", "jubeln"],
+    "decoys": ["das Spiel", "der Punkt", "der Korb"]
+  },
+  "b1-311": {
+    "answer": "die Lösung",
+    "clues": ["das Problem", "die Idee", "finden", "die Mathematik"],
+    "decoys": ["die Frage", "der Fehler", "die Formel"]
+  },
+  "b1-312": {
+    "answer": "der Übersetzer",
+    "clues": ["die Sprachen", "das Wörterbuch", "das Buch", "fremd"],
+    "decoys": ["der Autor", "der Tourist", "der Bibliothekar"]
+  },
+  "b1-313": {
+    "answer": "die Währung",
+    "clues": ["der Euro", "der Dollar", "wechseln", "die Münzen"],
+    "decoys": ["die Bank", "der Preis", "das Gehalt"]
+  },
+  "b1-314": {
+    "answer": "das Vitamin",
+    "clues": ["das Obst", "die Tablette", "die Gesundheit", "das Gemüse"],
+    "decoys": ["das Medikament", "das Eiweiß", "der Zucker"]
+  },
+  "b1-315": {
+    "answer": "die Ehe",
+    "clues": ["der Mann", "die Frau", "der Ring", "zusammen"],
+    "decoys": ["die Scheidung", "die Verlobung", "die Freundschaft"]
+  },
+  "b1-316": {
+    "answer": "die Belohnung",
+    "clues": ["der Preis", "der Bonus", "das Lob", "die harte Arbeit"],
+    "decoys": ["das Gehalt", "die Medaille", "das Trinkgeld"]
+  },
+  "b1-317": {
+    "answer": "die Landschaft",
+    "clues": [
+      "das Gemälde",
+      "die Berge",
+      "die Aussicht",
+      {
+        "word": "die Natur",
+        "en": "nature"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "das Porträt",
+        "why": "A portrait is a painting too, but of a person, not of mountains or nature."
+      },
+      {
+        "word": "die Landkarte",
+        "why": "A map shows mountains and nature parks, but it is a drawing for finding your way, not a view."
+      },
+      {
+        "word": "die Postkarte",
+        "why": "A postcard often shows mountains and a nice view, but it is a small card you send, not the land itself."
+      }
+    ],
+    "why": "A landscape is the view of mountains and nature, or a painting of it."
+  },
+  "b1-318": {
+    "answer": "der Mieter",
+    "clues": [
+      {
+        "word": "jeden Monat zahlen",
+        "en": "to pay every month (rent)"
+      },
+      "die Wohnung",
+      {
+        "word": "die Kaution",
+        "en": "deposit"
+      },
+      "der Vertrag"
+    ],
+    "decoys": [
+      {
+        "word": "der Eigentümer",
+        "why": "An owner has a flat and may sign a contract, but owns it, pays no rent and gets the deposit instead of paying it."
+      },
+      {
+        "word": "der Nachbar",
+        "why": "A neighbour lives in the next flat and may pay every month too, but has nothing to do with your contract or deposit."
+      },
+      {
+        "word": "der Mitbewohner",
+        "why": "A roommate shares the flat and pays every month with you, but the contract and the deposit are not always in their name."
+      }
+    ],
+    "why": "A tenant pays rent every month for a flat, pays a deposit to the landlord and signs a contract."
+  },
+  "b1-319": {
+    "answer": "die Diagnose",
+    "clues": ["der Arzt", "das Symptom", "die Krankheit", "der Test"],
+    "decoys": ["das Rezept", "die Therapie", "die Vorsorgeuntersuchung"]
+  },
+  "b1-320": {
+    "answer": "der Verkehr",
+    "clues": ["die Stoßzeit", "die Autos", "die Fußgänger", "der Lärm"],
+    "decoys": ["die Umweltverschmutzung", "die Straße", "die Menschenmenge"]
+  },
+  "b1-321": {
+    "answer": "der Vorort",
+    "clues": ["die Stadt", "der Rand", "die Häuser", "pendeln"],
+    "decoys": ["das Dorf", "das Viertel", "der Flughafen"]
+  },
+  "b1-322": {
+    "answer": "der Wolkenkratzer",
+    "clues": ["hoch", "das Büro", "die Stadt", "die Stockwerke"],
+    "decoys": ["der Turm", "der Leuchtturm", "das Hotel"]
+  },
+  "b1-323": {
+    "answer": "die Kreuzfahrt",
+    "clues": ["das Schiff", "das Meer", "die Passagiere", "der Urlaub"],
+    "decoys": ["die Fähre", "der Strand", "der Flug"]
+  },
+  "b1-324": {
+    "answer": "das Trinkgeld",
+    "clues": [
+      "der Kellner",
+      "extra",
+      {
+        "word": "die Münzen",
+        "en": "coins"
+      },
+      "der Service"
+    ],
+    "decoys": [
+      {
+        "word": "die Rechnung",
+        "why": "You get the bill from the waiter and pay for the service, but the bill is not extra."
+      },
+      {
+        "word": "das Gehalt",
+        "why": "A waiter gets a salary for his service, but a salary is paid by the boss, not left as extra coins on the table."
+      },
+      {
+        "word": "der Rabatt",
+        "why": "A discount is something extra for the customer, but it lowers the price; you do not give it to the waiter."
+      }
+    ],
+    "why": "A tip is extra money, often a few coins, that you leave the waiter for good service."
+  },
+  "b1-325": {
+    "answer": "der Spion",
+    "clues": ["geheim", "der Feind", "die Verkleidung", "die Informationen"],
+    "decoys": ["der Detektiv", "der Soldat", "der Hacker"]
+  },
+  "b1-326": {
+    "answer": "der Chor",
+    "clues": ["singen", "die Stimmen", "der Dirigent", "das Konzert"],
+    "decoys": ["das Orchester", "die Band", "das Publikum"]
+  },
+  "b1-327": {
+    "answer": "das Gedicht",
+    "clues": ["der Reim", "der Dichter", "die Verse", "die Zeilen"],
+    "decoys": ["das Lied", "das Sprichwort", "der Roman"]
+  },
+  "b1-328": {
+    "answer": "der Tsunami",
+    "clues": ["die Welle", "das Erdbeben", "die Küste", "die Warnung"],
+    "decoys": ["die Überschwemmung", "der Hurrikan", "das Surfen"]
+  },
+  "b1-329": {
+    "answer": "die Solaranlage",
+    "clues": ["die Sonne", "das Dach", "die Energie", "der Strom"],
+    "decoys": ["das Windrad", "die Batterie", "das Gewächshaus"]
+  },
+  "b1-330": {
+    "answer": "die Marke",
+    "clues": ["das Logo", "das Produkt", "berühmt", "die Firma"],
+    "decoys": ["die Werbung", "der Star", "die Fabrik"]
+  },
+  "b1-331": {
+    "answer": "leihen",
+    "clues": [
+      {
+        "word": "das Geld",
+        "en": "money"
+      },
+      "zurückgeben",
+      "der Freund",
+      "großzügig"
+    ],
+    "decoys": [
+      {
+        "word": "schulden",
+        "why": "You owe money to a friend until you give it back, but owing is the other side of lending and is not generous."
+      },
+      {
+        "word": "spenden",
+        "why": "You donate money when you are generous, but you never get it back."
+      },
+      {
+        "word": "teilen",
+        "why": "You share things with a friend when you are generous, but you do not expect them to be given back."
+      }
+    ],
+    "why": "You lend money to a friend, who gives it back later; lending is generous."
+  },
+  "b1-332": {
+    "answer": "verschwenden",
+    "clues": ["der Müll", "die Zeit", "das Essen", "wegwerfen"],
+    "decoys": ["recyceln", "ausgeben", "sparen"]
+  },
+  "b1-333": {
+    "answer": "sich leisten",
+    "clues": ["das Geld", "teuer", "das Budget", "genug"],
+    "decoys": ["kaufen", "sparen", "verdienen"]
+  },
+  "b1-334": {
+    "answer": "sich streiten",
+    "clues": ["widersprechen", "schreien", "die Meinung", "die Diskussion"],
+    "decoys": ["sich beschweren", "überreden", "kämpfen"]
+  },
+  "b1-335": {
+    "answer": "organisieren",
+    "clues": ["die Party", "planen", "die Liste", "die Veranstaltung"],
+    "decoys": ["einladen", "feiern", "dekorieren"]
+  },
+  "b1-336": {
+    "answer": "vergleichen",
+    "clues": ["die Preise", "besser", "schlechter", "der Unterschied"],
+    "decoys": ["wählen", "verbessern", "rechnen"]
+  },
+  "b1-337": {
+    "answer": "anklagen",
+    "clues": ["schuldig", "die Schuld", "das Gericht", "das Verbrechen"],
+    "decoys": ["verhaften", "bestrafen", "abstreiten"]
+  },
+  "b1-338": {
+    "answer": "installieren",
+    "clues": ["die Software", "die App", "die Waschmaschine", "der Klempner"],
+    "decoys": ["herunterladen", "reparieren", "löschen"]
+  },
+  "b1-339": {
+    "answer": "atmen",
+    "clues": ["die Lunge", "die Luft", "der Sauerstoff", "die Nase"],
+    "decoys": ["husten", "niesen", "riechen"]
+  },
+  "b1-340": {
+    "answer": "gehorchen",
+    "clues": ["die Regeln", "die Befehle", "der Soldat", "das Gesetz"],
+    "decoys": ["brechen", "befehlen", "protestieren"]
+  },
+  "b1-341": {
+    "answer": "messen",
+    "clues": ["die Meter", "die Größe", "die Temperatur", "das Lineal"],
+    "decoys": ["wiegen", "vergleichen", "zeichnen"]
+  },
+  "b1-342": {
+    "answer": "schmelzen",
+    "clues": ["das Eis", "der Schnee", "die Sonne", "die Schokolade"],
+    "decoys": ["gefrieren", "kochen", "brennen"]
+  },
+  "b1-343": {
+    "answer": "fliehen",
+    "clues": ["das Gefängnis", "weglaufen", "der Tunnel", "die Freiheit"],
+    "decoys": ["sich verstecken", "retten", "verhaften"]
+  },
+  "b1-344": {
+    "answer": "flüstern",
+    "clues": ["leise", "das Geheimnis", "das Ohr", "die Bibliothek"],
+    "decoys": ["zuhören", "lesen", "sich verstecken"]
+  },
+  "b1-345": {
+    "answer": "übertreiben",
+    "clues": ["die Geschichte", "größer", "die Wahrheit", "das Drama"],
+    "decoys": ["lügen", "so tun, als ob", "angeben"]
+  },
+  "b1-346": {
+    "answer": "optimistisch",
+    "clues": ["die Hoffnung", "die Zukunft", "positiv", "das Lächeln"],
+    "decoys": ["selbstbewusst", "ehrgeizig", "geduldig"]
+  },
+  "b1-347": {
+    "answer": "brutal",
+    "clues": ["der Kampf", "die Waffe", "der Krieg", "der Film"],
+    "decoys": ["mutig", "illegal", "gruselig"]
+  },
+  "b1-348": {
+    "answer": "mysteriös",
+    "clues": ["geheim", "unbekannt", "der Fremde", "der Nebel"],
+    "decoys": ["verdächtig", "gefährlich", "still"]
+  },
+  "b1-349": {
+    "answer": "arbeitslos",
+    "clues": ["das Jobcenter", "der Lebenslauf", "die Bewerbungen", "die Freizeit"],
+    "decoys": ["pensioniert", "ehrgeizig", "gelangweilt"]
+  },
+  "b1-350": {
+    "answer": "schwanger",
+    "clues": ["das Baby", "neun Monate", "der Bauch", "die Hebamme"],
+    "decoys": ["verheiratet", "müde", "hungrig"]
+  },
+  "b1-351": {
+    "answer": "bio",
+    "clues": ["der Bauernhof", "das Gemüse", "ohne Pestizide", "natürlich"],
+    "decoys": ["frisch", "gesund", "regional"]
+  },
+  "b1-352": {
+    "answer": "gesprächig",
+    "clues": ["plaudern", "viele Wörter", "der Tratsch", "der Papagei"],
+    "decoys": ["laut", "neugierig", "freundlich"]
+  },
+  "b1-353": {
+    "answer": "praktisch",
+    "clues": [
+      "nah",
+      "einfach",
+      "schnell",
+      {
+        "word": "zeitsparend",
+        "en": "time-saving"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "effizient",
+        "why": "Something efficient is quick and saves time, but it is not always near or easy."
+      },
+      {
+        "word": "bequem",
+        "why": "Something comfortable is easy and pleasant, but not always near, quick or time-saving."
+      },
+      {
+        "word": "billig",
+        "why": "Something cheap costs little, but it may not be near, easy, quick or save you time."
+      }
+    ],
+    "why": "Something convenient is near, easy, quick and saves you time, like a shop round the corner."
+  },
+  "b1-354": {
+    "answer": "friedlich",
+    "clues": ["ruhig", "die Natur", "kein Krieg", "die Stille"],
+    "decoys": ["einsam", "sicher", "leer"]
+  },
+  "b1-355": {
+    "answer": "romantisch",
+    "clues": ["die Kerzen", "die Rosen", "die Liebe", "das Abendessen"],
+    "decoys": ["schön", "teuer", "eifersüchtig"]
+  },
+  "b1-356": {
+    "answer": "flexibel",
+    "clues": ["das Yoga", "das Gummi", "biegen", "die Arbeitszeiten"],
+    "decoys": ["weich", "entspannt", "unabhängig"]
+  },
+  "b1-357": {
+    "answer": "modisch",
+    "clues": ["die Kleidung", "der Trend", "das Model", "neu"],
+    "decoys": ["modern", "teuer", "berühmt"]
+  },
+  "b1-358": {
+    "answer": "unsichtbar",
+    "clues": ["die Luft", "das Gespenst", "die Magie", "nicht zu sehen"],
+    "decoys": ["mysteriös", "dunkel", "leer"]
+  },
+  "b1-359": {
+    "answer": "nutzlos",
+    "clues": ["kaputt", "der Müll", "sinnlos", "die Zeitverschwendung"],
+    "decoys": ["alt", "langweilig", "billig"]
+  },
+  "b1-360": {
+    "answer": "streng",
+    "clues": ["die Regeln", "der Lehrer", "die Disziplin", "die Strafe"],
+    "decoys": ["fair", "ernst", "wütend"]
   }
 }

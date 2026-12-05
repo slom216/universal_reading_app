@@ -10,9 +10,10 @@ lesson: it says why the answer fits and why each misleading option does not.
 ## Goals
 
 - One English master file, `associations.json` in the repo root, next to `1000_phrases_claude.json`:
-  100 A1, 150 A2 and 200 B1 puzzles. Every language is built from it, now and later.
+  180 A1, 270 A2 and 360 B1 puzzles (100/150/200 at launch; 40/60/80 added on 2026-12-04 and again on 2026-12-05).
+  Every language is built from it, now and later.
 - All 15 languages launch together with the first 10 A1, 15 A2 and 20 B1 puzzles of the master.
-- 8 options at A1, 12 at A2 and 16 at B1: the answer, 3 decoys, and random fillers.
+- 9 options at A1, 12 at A2 and 15 at B1 (8/12/16 until 2026-12-04): the answer, 3 decoys, and random fillers.
 
 ## Non-goals (this release)
 
@@ -52,7 +53,10 @@ come in the next step.
   "clues": ["snow", "cold", "December", "scarf"],
   "why": "Snow, cold days, December and scarves all belong to winter.",
   "decoys": [
-    { "word": "ice", "why": "Ice goes with snow and cold, but not with December or a scarf." },
+    {
+      "word": "ice",
+      "why": "Ice goes with snow and cold, but not with December or a scarf."
+    },
     { "word": "mountain", "why": "..." },
     { "word": "Christmas", "why": "..." }
   ],
@@ -60,7 +64,7 @@ come in the next step.
 }
 ```
 
-Rules the checker enforces: ids `a1-001…a1-100`, `a2-001…a2-150`, `b1-001…b1-200`, in order;
+Rules the checker enforces: ids `a1-001…a1-180`, `a2-001…a2-270`, `b1-001…b1-360`, in order;
 4 distinct clues, 3 distinct decoys, none equal to the answer or to each other; every `why`
 non-empty; `pos` is noun, verb or adjective, and the decoys share it; each answer is used once
 in the whole file.
@@ -99,7 +103,10 @@ in the whole file.
   word of the current puzzle (`wrongOptions` in `src/lib/associations.ts`).
 - After answering: the answer with its meaning and why, the clues with meanings, a line for a
   picked filler, and all three traps with their explanations.
-- Every language plays all 450 puzzles (full set written 2026-12-03, one agent per language).
+- Every language plays all 810 puzzles: the first 450 written 2026-12-03, then two batches of 180
+  (a1-101+, a2-151+, b1-201+ on 2026-12-04; a1-141+, a2-211+, b1-281+ on 2026-12-05), one agent
+  per language each time. b1-339 and b1-340 were first `retire` and `graduate`, which repeated
+  b1-101 `retirement` and b1-180 `graduation`; they became `breathe` and `obey`.
 - 2026-12-03 master fix: four decoys that repeated a clue or fitted all clues were replaced
   (b1-024 bookshop, b1-026 applause, b1-027 photographer, b1-139 politician).
 - `src/lib/associations.test.ts` checks the master and every language file.

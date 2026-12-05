@@ -31,7 +31,7 @@ export type Puzzle = {
 };
 
 /** Options shown per level: the answer, its 3 decoys, the rest random fillers. */
-export const OPTIONS: Record<Level, number> = { A1: 8, A2: 12, B1: 16 };
+export const OPTIONS: Record<Level, number> = { A1: 9, A2: 12, B1: 15 };
 
 const word = (s: Slot, en: string): Word =>
   typeof s === 'string' ? { word: s, en } : { word: s.word, en: s.en ?? en };

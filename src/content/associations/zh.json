@@ -929,6 +929,673 @@
     "clues": ["快", "比赛", "腿", "公园"],
     "decoys": ["走", "开车", "跳"]
   },
+  "a1-101": {
+    "answer": "大象",
+    "clues": [
+      "灰色",
+      {
+        "word": "长鼻子",
+        "en": "long nose (trunk)"
+      },
+      {
+        "word": "重",
+        "en": "heavy"
+      },
+      "耳朵"
+    ],
+    "why": "An elephant is a heavy grey animal with a long nose (its trunk) and very large ears.",
+    "decoys": [
+      {
+        "word": "老鼠",
+        "why": "A mouse is grey and has big ears, but it is tiny and light and has no long nose."
+      },
+      {
+        "word": "犀牛",
+        "why": "A rhino is heavy and grey, but it has a horn, not a long nose, and small ears."
+      },
+      {
+        "word": "鲸鱼",
+        "why": "A whale is heavy and grey, but it lives in the sea and has no long nose or ears you can see."
+      }
+    ]
+  },
+  "a1-102": {
+    "answer": "绵羊",
+    "clues": [
+      {
+        "word": "毛衣",
+        "en": "sweater"
+      },
+      "草",
+      "农场",
+      "羊羔"
+    ],
+    "why": "A sheep lives on a farm and eats grass, its wool makes sweaters, and its baby is a lamb.",
+    "decoys": [
+      {
+        "word": "山羊",
+        "why": "A goat eats grass on a farm, but its hair is not what sweaters are usually made of, and its baby is not a lamb."
+      },
+      {
+        "word": "奶牛",
+        "why": "A cow eats grass on a farm, but it gives no wool for sweaters and its baby is a calf."
+      },
+      {
+        "word": "兔子",
+        "why": "A rabbit eats grass and can live on a farm, but it gives no wool for sweaters and has no lambs."
+      }
+    ]
+  },
+  "a1-103": {
+    "answer": "蜜蜂",
+    "clues": [
+      {
+        "word": "嗡嗡",
+        "en": "buzz (the sound)"
+      },
+      "花",
+      "翅膀",
+      "昆虫"
+    ],
+    "why": "A bee is an insect with wings; it buzzes as it flies from flower to flower.",
+    "decoys": [
+      {
+        "word": "蝴蝶",
+        "why": "A butterfly is an insect with wings that visits flowers, but it does not buzz."
+      },
+      {
+        "word": "蚊子",
+        "why": "A mosquito is an insect with wings that buzzes, but it does not visit flowers; it bites people."
+      },
+      {
+        "word": "蚂蚁",
+        "why": "An ant is an insect that can climb on flowers, but most ants have no wings and do not buzz."
+      }
+    ]
+  },
+  "a1-104": {
+    "answer": "橙子",
+    "clues": ["水果", "果汁", "甜", "皮"],
+    "decoys": ["柠檬", "香蕉", "糖"]
+  },
+  "a1-105": {
+    "answer": "土豆",
+    "clues": ["蔬菜", "地下", "煮", "薯条"],
+    "decoys": ["胡萝卜", "洋葱", "盐"]
+  },
+  "a1-106": {
+    "answer": "果汁",
+    "clues": ["橙子", "杯子", "喝", "水果"],
+    "decoys": ["牛奶", "葡萄酒", "柠檬"]
+  },
+  "a1-107": {
+    "answer": "杯子",
+    "clues": ["茶", "咖啡", "把手", "喝"],
+    "decoys": ["玻璃杯", "勺子", "早餐"]
+  },
+  "a1-108": {
+    "answer": "勺子",
+    "clues": ["汤", "冰淇淋", "糖", "茶"],
+    "decoys": ["碗", "杯子", "蛋糕"]
+  },
+  "a1-109": {
+    "answer": "台灯",
+    "clues": ["光", "开关", "桌子", "夜晚"],
+    "decoys": ["蜡烛", "月亮", "电视"]
+  },
+  "a1-110": {
+    "answer": "枕头",
+    "clues": [
+      "床",
+      {
+        "word": "脑袋",
+        "en": "head"
+      },
+      "软",
+      "睡觉"
+    ],
+    "why": "A pillow is soft; it lies on the bed and you put your head on it to sleep.",
+    "decoys": [
+      {
+        "word": "毯子",
+        "why": "A blanket is soft and you sleep under it in bed, but it goes over your body, not under your head."
+      },
+      {
+        "word": "沙发",
+        "why": "A sofa is soft and you can sleep on it, but it is not on the bed and not only for your head."
+      },
+      {
+        "word": "帽子",
+        "why": "A hat goes on your head and can be soft, but you do not sleep on it in bed."
+      }
+    ]
+  },
+  "a1-111": {
+    "answer": "毛巾",
+    "clues": ["浴室", "淋浴", "干", "海滩"],
+    "decoys": ["肥皂", "太阳", "吹风机"]
+  },
+  "a1-112": {
+    "answer": "肥皂",
+    "clues": ["洗", "手", "水", "泡泡"],
+    "decoys": ["洗发水", "水槽", "毛巾"]
+  },
+  "a1-113": {
+    "answer": "火车",
+    "clues": ["车站", "铁轨", "票", "旅行"],
+    "decoys": ["公交车", "有轨电车", "飞机"]
+  },
+  "a1-114": {
+    "answer": "出租车",
+    "clues": ["汽车", "司机", "付", "机场"],
+    "decoys": ["公交车", "飞机", "修车厂"]
+  },
+  "a1-115": {
+    "answer": "企鹅",
+    "clues": ["冰", "冷", "鸟", "黑白"],
+    "decoys": ["斑马", "北极熊", "海豹"]
+  },
+  "a1-116": {
+    "answer": "胡萝卜",
+    "clues": ["橙色", "兔子", "蔬菜", "地下"],
+    "decoys": ["南瓜", "草", "土豆"]
+  },
+  "a1-117": {
+    "answer": "云",
+    "clues": ["天空", "雨", "白色", "灰色"],
+    "decoys": ["雪", "鸟", "伞"]
+  },
+  "a1-118": {
+    "answer": "沙子",
+    "clues": ["海滩", "沙漠", "黄色", "小"],
+    "decoys": ["太阳", "石头", "骆驼"]
+  },
+  "a1-119": {
+    "answer": "猴子",
+    "clues": ["香蕉", "树", "丛林", "尾巴"],
+    "decoys": ["鹦鹉", "蛇", "大象"]
+  },
+  "a1-120": {
+    "answer": "蜡烛",
+    "clues": [
+      "火",
+      "光",
+      "生日",
+      {
+        "word": "停电",
+        "en": "power cut"
+      }
+    ],
+    "why": "A candle burns with a flame and gives light; there are candles on a birthday cake, and you light one when there is a power cut.",
+    "decoys": [
+      {
+        "word": "灯",
+        "why": "A lamp gives light, but it uses electricity, not fire, so it goes dark in a power cut."
+      },
+      {
+        "word": "蛋糕",
+        "why": "A birthday has a cake, but a cake gives no light and does not help in a power cut."
+      },
+      {
+        "word": "火柴",
+        "why": "You make fire with a match and use it to light birthday candles, but a match burns only a few seconds and is not what lights the room."
+      }
+    ]
+  },
+  "a1-121": {
+    "answer": "钢琴",
+    "clues": ["音乐", "琴键", "黑白", "弹"],
+    "decoys": ["吉他", "电脑", "收音机"]
+  },
+  "a1-122": {
+    "answer": "午饭",
+    "clues": ["中午", "吃", "食物", "休息"],
+    "decoys": ["早餐", "咖啡", "晚饭"]
+  },
+  "a1-123": {
+    "answer": "耳朵",
+    "clues": ["听", "音乐", "头", "两个"],
+    "decoys": ["眼睛", "收音机", "头发"]
+  },
+  "a1-124": {
+    "answer": "头发",
+    "clues": [
+      {
+        "word": "脑袋",
+        "en": "head"
+      },
+      "刷子",
+      "长",
+      "梳子"
+    ],
+    "why": "Hair grows on your head; it can be long, and you brush or comb it.",
+    "decoys": [
+      {
+        "word": "帽子",
+        "why": "A hat goes on your head, but you do not brush or comb it."
+      },
+      {
+        "word": "牙齿",
+        "why": "You brush your teeth, but they are not long and you do not comb them."
+      },
+      {
+        "word": "尾巴",
+        "why": "A tail can be long and you can brush a dog's tail, but it is not on your head."
+      }
+    ]
+  },
+  "a1-125": {
+    "answer": "脚",
+    "clues": [
+      "鞋",
+      "袜子",
+      "走路",
+      {
+        "word": "踢",
+        "en": "to kick"
+      }
+    ],
+    "why": "You walk on your feet and kick with them; your foot goes into a sock and a shoe.",
+    "decoys": [
+      {
+        "word": "凉鞋",
+        "why": "A sandal is a shoe you walk in, but you usually wear it without a sock and don't kick with it."
+      },
+      {
+        "word": "腿",
+        "why": "You walk and kick with your legs, but the sock and the shoe go on the foot."
+      },
+      {
+        "word": "靴子",
+        "why": "A boot is a kind of shoe you walk in over a sock, but it is something you wear, not part of your body."
+      }
+    ]
+  },
+  "a1-126": {
+    "answer": "连衣裙",
+    "clues": ["穿", "女人", "聚会", "长"],
+    "decoys": ["裙子", "帽子", "外套"]
+  },
+  "a1-127": {
+    "answer": "袜子",
+    "clues": ["脚", "鞋", "一双", "羊毛"],
+    "decoys": ["手套", "靴子", "围巾"]
+  },
+  "a1-128": {
+    "answer": "鸟窝",
+    "clues": [
+      {
+        "word": "麻雀",
+        "en": "sparrow"
+      },
+      "蛋",
+      "树",
+      "家"
+    ],
+    "why": "A nest is a bird's home in a tree, where a sparrow lays its eggs.",
+    "decoys": [
+      {
+        "word": "鸡",
+        "why": "A chicken is a bird that lays eggs like a sparrow, but it does not build its home in a tree."
+      },
+      {
+        "word": "笼子",
+        "why": "A cage can be a home for a bird like a sparrow, but it is not in a tree and is not for eggs."
+      },
+      {
+        "word": "树枝",
+        "why": "A sparrow sits on a branch of a tree, but a branch is not a home for eggs."
+      }
+    ]
+  },
+  "a1-129": {
+    "answer": "黄油",
+    "clues": ["面包", "黄色", "牛奶", "刀"],
+    "decoys": ["芥末", "蜂蜜", "果酱"]
+  },
+  "a1-130": {
+    "answer": "钢笔",
+    "clues": ["写", "纸", "墨水", "学校"],
+    "decoys": ["铅笔", "书", "书桌"]
+  },
+  "a1-131": {
+    "answer": "喝",
+    "clues": ["水", "杯子", "渴", "果汁"],
+    "decoys": ["倒", "洗", "游泳"]
+  },
+  "a1-132": {
+    "answer": "读",
+    "clues": ["书", "报纸", "信", "眼镜"],
+    "decoys": ["写", "买", "印刷"]
+  },
+  "a1-133": {
+    "answer": "走路",
+    "clues": ["脚", "公园", "慢", "狗"],
+    "decoys": ["跑", "坐", "开车"]
+  },
+  "a1-134": {
+    "answer": "玩",
+    "clues": [
+      "孩子",
+      "游戏",
+      "球",
+      {
+        "word": "娃娃",
+        "en": "doll"
+      }
+    ],
+    "why": "Children play games, play with a ball and play with their dolls.",
+    "decoys": [
+      {
+        "word": "扔",
+        "why": "Children throw a ball, but you do not throw a game, and throwing a doll is not playing with it."
+      },
+      {
+        "word": "买",
+        "why": "You can buy a game, a ball or a doll for children, but buying is not what children do with them all day."
+      },
+      {
+        "word": "赢",
+        "why": "Children can win a game, but you do not win a ball or a doll."
+      }
+    ]
+  },
+  "a1-135": {
+    "answer": "打开",
+    "clues": [
+      "门",
+      "窗户",
+      {
+        "word": "盒子",
+        "en": "box"
+      },
+      "礼物"
+    ],
+    "why": "You open a door, a window, a box, and a present on your birthday.",
+    "decoys": [
+      {
+        "word": "关上",
+        "why": "You close a door, a window and a box, but you do not close a present; you open it."
+      },
+      {
+        "word": "敲",
+        "why": "You knock on a door or a window, but not on a box or a present to see what is inside."
+      },
+      {
+        "word": "涂",
+        "why": "You can paint a door, a window or a box, but you do not paint a present to see what is inside."
+      }
+    ]
+  },
+  "a1-136": {
+    "answer": "热",
+    "clues": ["太阳", "夏天", "火", "汤"],
+    "decoys": ["温暖", "红色", "亮"]
+  },
+  "a1-137": {
+    "answer": "生病",
+    "clues": ["医生", "床", "药", "发烧"],
+    "decoys": ["累", "伤心", "热"]
+  },
+  "a1-138": {
+    "answer": "甜",
+    "clues": ["糖", "蛋糕", "巧克力", "蜂蜜"],
+    "decoys": ["棕色", "好吃", "软"]
+  },
+  "a1-139": {
+    "answer": "年轻",
+    "clues": ["婴儿", "孩子", "小猫", "青少年"],
+    "decoys": ["小", "可爱", "弱"]
+  },
+  "a1-140": {
+    "answer": "慢",
+    "clues": ["蜗牛", "乌龟", "老", "走路"],
+    "decoys": ["小", "累", "安静"]
+  },
+  "a1-141": {
+    "answer": "狮子",
+    "clues": ["鬃毛", "吼叫", "非洲", "动物园"],
+    "decoys": ["老虎", "斑马", "鳄鱼"]
+  },
+  "a1-142": {
+    "answer": "奶牛",
+    "clues": ["牛奶", "牛肉", "农场", "草"],
+    "decoys": ["山羊", "马", "奶酪"]
+  },
+  "a1-143": {
+    "answer": "兔子",
+    "clues": ["胡萝卜", "长耳朵", "毛", "跳"],
+    "decoys": ["驴", "猫", "袋鼠"]
+  },
+  "a1-144": {
+    "answer": "青蛙",
+    "clues": ["绿色", "跳", "池塘", "昆虫"],
+    "decoys": ["鱼", "蚂蚱", "鸭子"]
+  },
+  "a1-145": {
+    "answer": "熊",
+    "clues": ["蜂蜜", "森林", "毛", "冬天"],
+    "decoys": ["蜜蜂", "松鼠", "狐狸"]
+  },
+  "a1-146": {
+    "answer": "蜘蛛",
+    "clues": ["网", "八条腿", "角落", "昆虫"],
+    "decoys": ["章鱼", "蜥蜴", "蝙蝠"]
+  },
+  "a1-147": {
+    "answer": "西红柿",
+    "clues": ["红色", "沙拉", "披萨", "酱汁"],
+    "decoys": ["草莓", "奶酪", "橄榄"]
+  },
+  "a1-148": {
+    "answer": "糖",
+    "clues": ["甜", "白色", "蛋糕", "咖啡"],
+    "decoys": ["盐", "蜂蜜", "牛奶"]
+  },
+  "a1-149": {
+    "answer": "意面",
+    "clues": [
+      "意大利",
+      {
+        "word": "面粉",
+        "en": "flour"
+      },
+      "煮",
+      "酱汁"
+    ],
+    "why": "Pasta comes from Italy and is made from flour; you boil it and eat it with a sauce.",
+    "decoys": [
+      {
+        "word": "披萨",
+        "why": "Pizza comes from Italy, is made from flour and has a sauce on it, but you bake it, you don't boil it."
+      },
+      {
+        "word": "米饭",
+        "why": "Rice is boiled and eaten with a sauce, but it is not from Italy and not made from flour."
+      },
+      {
+        "word": "土豆",
+        "why": "A potato is boiled and eaten with a sauce, but it is not from Italy and not made from flour."
+      }
+    ]
+  },
+  "a1-150": {
+    "answer": "冰淇淋",
+    "clues": ["冷", "甜", "夏天", "冰柜"],
+    "decoys": ["柠檬水", "蛋糕", "西瓜"]
+  },
+  "a1-151": {
+    "answer": "屋顶",
+    "clues": ["房子", "瓦片", "烟囱", "雨"],
+    "decoys": ["伞", "墙", "浴室"]
+  },
+  "a1-152": {
+    "answer": "盘子",
+    "clues": ["平", "圆", "食物", "洗碗机"],
+    "decoys": ["碗", "披萨", "硬币"]
+  },
+  "a1-153": {
+    "answer": "瓶子",
+    "clues": ["水", "牛奶", "葡萄酒", "塑料"],
+    "decoys": ["杯子", "冰箱", "包"]
+  },
+  "a1-154": {
+    "answer": "铅笔",
+    "clues": ["画画", "写字", "橡皮", "木头"],
+    "decoys": ["钢笔", "蜡笔", "粉笔"]
+  },
+  "a1-155": {
+    "answer": "衣柜",
+    "clues": ["衣服", "卧室", "衣架", "门"],
+    "decoys": ["抽屉", "商店", "行李箱"]
+  },
+  "a1-156": {
+    "answer": "嘴巴",
+    "clues": ["嘴唇", "舌头", "牙齿", "吃"],
+    "decoys": ["牙医", "喉咙", "牙刷"]
+  },
+  "a1-157": {
+    "answer": "指头",
+    "clues": ["手", "戒指", "指甲", "手套"],
+    "decoys": ["脚趾", "手腕", "手镯"]
+  },
+  "a1-158": {
+    "answer": "腿",
+    "clues": ["膝盖", "脚", "裤子", "走路"],
+    "decoys": ["鞋", "袜子", "裙子"]
+  },
+  "a1-159": {
+    "answer": "奶奶",
+    "clues": ["老", "孙子", "家庭", "故事"],
+    "decoys": ["阿姨", "老师", "妈妈"]
+  },
+  "a1-160": {
+    "answer": "公园",
+    "clues": ["树", "长凳", "草", "游乐场"],
+    "decoys": ["花园", "森林", "学校"]
+  },
+  "a1-161": {
+    "answer": "母鸡",
+    "clues": ["蛋", "羽毛", "公鸡", "农场"],
+    "decoys": ["鸭子", "鹦鹉", "鸟窝"]
+  },
+  "a1-162": {
+    "answer": "街道",
+    "clues": ["汽车", "房子", "人行道", "路灯"],
+    "decoys": ["停车场", "车库", "桥"]
+  },
+  "a1-163": {
+    "answer": "裤子",
+    "clues": ["腿", "皮带", "口袋", "牛仔裤"],
+    "decoys": ["裙子", "短裤", "夹克"]
+  },
+  "a1-164": {
+    "answer": "靴子",
+    "clues": ["脚", "冬天", "皮革", "泥巴"],
+    "decoys": ["袜子", "凉鞋", "手套"]
+  },
+  "a1-165": {
+    "answer": "天空",
+    "clues": ["蓝色", "云", "星星", "太阳"],
+    "decoys": ["夜晚", "太空", "海"]
+  },
+  "a1-166": {
+    "answer": "草",
+    "clues": ["绿色", "奶牛", "花园", "足球"],
+    "decoys": ["树", "田野", "青蛙"]
+  },
+  "a1-167": {
+    "answer": "叶子",
+    "clues": ["树", "绿色", "秋天", "植物"],
+    "decoys": ["花", "苹果", "草"]
+  },
+  "a1-168": {
+    "answer": "晚上",
+    "clues": ["晚饭", "日落", "下班后", "天黑"],
+    "decoys": ["夜晚", "餐厅", "秋天"]
+  },
+  "a1-169": {
+    "answer": "音乐",
+    "clues": ["歌", "收音机", "演唱会", "跳舞"],
+    "decoys": ["聚会", "剧院", "钢琴"]
+  },
+  "a1-170": {
+    "answer": "戒指",
+    "clues": ["手指", "金子", "婚礼", "钻石"],
+    "decoys": ["项链", "手表", "皇冠"]
+  },
+  "a1-171": {
+    "answer": "坐",
+    "clues": ["椅子", "长凳", "沙发", "休息"],
+    "decoys": ["睡觉", "躺", "等"]
+  },
+  "a1-172": {
+    "answer": "说话",
+    "clues": ["嘴", "语言", "单词", "电话"],
+    "decoys": ["听", "写", "唱歌"]
+  },
+  "a1-173": {
+    "answer": "画画",
+    "clues": ["铅笔", "纸", "图画", "蜡笔"],
+    "decoys": ["写", "涂", "读"]
+  },
+  "a1-174": {
+    "answer": "切",
+    "clues": ["刀", "剪刀", "面包", "洋葱"],
+    "decoys": ["吃", "做饭", "打开"]
+  },
+  "a1-175": {
+    "answer": "扔",
+    "clues": ["球", "石头", "胳膊", "远"],
+    "decoys": ["踢", "接", "搬"]
+  },
+  "a1-176": {
+    "answer": "大",
+    "clues": [
+      {
+        "word": "河马",
+        "en": "hippo"
+      },
+      "鲸鱼",
+      "山",
+      "巨人"
+    ],
+    "why": "A hippo, a whale, a mountain and a giant are all big.",
+    "decoys": [
+      {
+        "word": "高",
+        "why": "A mountain and a giant are tall, but a whale is long, not tall."
+      },
+      {
+        "word": "灰色",
+        "why": "Hippos and whales are grey, but a giant is not grey."
+      },
+      {
+        "word": "强壮",
+        "why": "Hippos and giants are strong, but a mountain is not called strong."
+      }
+    ]
+  },
+  "a1-177": {
+    "answer": "绿色",
+    "clues": ["草", "青蛙", "叶子", "沙拉"],
+    "decoys": ["新鲜", "湿", "棕色"]
+  },
+  "a1-178": {
+    "answer": "白色",
+    "clues": ["雪", "牛奶", "云", "牙齿"],
+    "decoys": ["冷", "干净", "软"]
+  },
+  "a1-179": {
+    "answer": "长",
+    "clues": ["蛇", "河", "头发", "火车"],
+    "decoys": ["快", "细", "湿"]
+  },
+  "a1-180": {
+    "answer": "软",
+    "clues": ["枕头", "毯子", "猫", "床"],
+    "decoys": ["暖和", "干净", "白色"]
+  },
   "a2-001": {
     "answer": "假期",
     "clues": ["行李箱", "海滩", "酒店", "放松"],
@@ -2308,6 +2975,1177 @@
     "answer": "酒店",
     "clues": ["房间", "前台", "钥匙", "晚上"],
     "decoys": ["青年旅舍", "房子", "医院"]
+  },
+  "a2-151": {
+    "answer": "烤箱",
+    "clues": [
+      {
+        "word": "烘焙",
+        "en": "to bake"
+      },
+      "热",
+      "厨房",
+      "面包"
+    ],
+    "why": "You bake bread and cakes in a hot oven in the kitchen.",
+    "decoys": [
+      {
+        "word": "冰箱",
+        "why": "A fridge is in the kitchen and can keep bread, but it is cold, and you do not bake in it."
+      },
+      {
+        "word": "面包店",
+        "why": "Bread is baked in a hot bakery, but a bakery is a shop, not something in your kitchen."
+      },
+      {
+        "word": "烤面包机",
+        "why": "A toaster is hot, stands in the kitchen and warms bread, but you do not bake in it."
+      }
+    ]
+  },
+  "a2-152": {
+    "answer": "水壶",
+    "clues": [
+      "烧开",
+      {
+        "word": "厨房",
+        "en": "kitchen"
+      },
+      "茶",
+      {
+        "word": "口哨",
+        "en": "whistle"
+      }
+    ],
+    "why": "A kettle in the kitchen boils water for tea, and some kettles whistle when the water is ready.",
+    "decoys": [
+      {
+        "word": "杯子",
+        "why": "You drink tea from a cup in the kitchen, but a cup does not boil water or whistle."
+      },
+      {
+        "word": "茶壶",
+        "why": "A teapot holds tea and stands in the kitchen, but it does not boil water or whistle."
+      },
+      {
+        "word": "锅",
+        "why": "You boil water in a pan in the kitchen, but it does not whistle and is not mainly for tea."
+      }
+    ]
+  },
+  "a2-153": {
+    "answer": "毯子",
+    "clues": ["温暖", "床", "羊毛", "盖"],
+    "decoys": ["毛衣", "枕头", "床单"]
+  },
+  "a2-154": {
+    "answer": "窗帘",
+    "clues": ["窗户", "关上", "黑", "布"],
+    "decoys": ["门", "百叶窗", "夜晚"]
+  },
+  "a2-155": {
+    "answer": "阳台",
+    "clues": ["公寓", "外面", "花", "风景"],
+    "decoys": ["花园", "窗户", "屋顶"]
+  },
+  "a2-156": {
+    "answer": "梯子",
+    "clues": ["爬", "台阶", "高", "屋顶"],
+    "decoys": ["楼梯", "树", "电梯"]
+  },
+  "a2-157": {
+    "answer": "剪刀",
+    "clues": [
+      {
+        "word": "布",
+        "en": "cloth"
+      },
+      "纸",
+      "头发",
+      "锋利"
+    ],
+    "why": "Scissors are sharp; you cut paper, cloth or hair with them.",
+    "decoys": [
+      {
+        "word": "刀",
+        "why": "A knife is sharp and cuts things, but you do not usually cut paper, cloth or hair with it."
+      },
+      {
+        "word": "梳子",
+        "why": "You use a comb on hair, but it does not cut and is not sharp."
+      },
+      {
+        "word": "胶水",
+        "why": "You use glue with paper or cloth, but it does not cut and is not sharp."
+      }
+    ]
+  },
+  "a2-158": {
+    "answer": "信封",
+    "clues": [
+      {
+        "word": "贺卡",
+        "en": "greeting card"
+      },
+      "邮票",
+      "地址",
+      "寄"
+    ],
+    "why": "You put a card or a letter in an envelope, write the address on it, add a stamp and post it.",
+    "decoys": [
+      {
+        "word": "包裹",
+        "why": "A parcel has an address and a stamp and you post it, but it holds things, not a greeting card."
+      },
+      {
+        "word": "明信片",
+        "why": "A postcard needs an address and a stamp, but it does not hold a card; it is the card."
+      },
+      {
+        "word": "邮箱",
+        "why": "You post your cards in a mailbox, but it has no stamp or address on it."
+      }
+    ]
+  },
+  "a2-159": {
+    "answer": "菜谱",
+    "clues": ["做饭", "材料", "步骤", "书"],
+    "decoys": ["菜单", "购物清单", "厨师"]
+  },
+  "a2-160": {
+    "answer": "硬币",
+    "clues": ["钱", "圆", "金属", "口袋"],
+    "decoys": ["纸币", "钥匙", "奖牌"]
+  },
+  "a2-161": {
+    "answer": "词典",
+    "clues": [
+      {
+        "word": "查",
+        "en": "to look up"
+      },
+      "意思",
+      "语言",
+      "字母"
+    ],
+    "why": "You look up words in a dictionary; it lists them in alphabet order and gives their meaning in a language.",
+    "decoys": [
+      {
+        "word": "书",
+        "why": "A book is full of words in a language, but it is not ordered by the alphabet for looking up meanings."
+      },
+      {
+        "word": "老师",
+        "why": "A language teacher explains the meaning of words, but a teacher is not ordered by the alphabet."
+      },
+      {
+        "word": "翻译",
+        "why": "A translator changes words from one language to another, but is a person, not a list from A to Z."
+      }
+    ]
+  },
+  "a2-162": {
+    "answer": "作业",
+    "clues": ["学校", "老师", "晚上", "练习"],
+    "decoys": ["课", "考试", "健身房"]
+  },
+  "a2-163": {
+    "answer": "时间表",
+    "clues": [
+      "火车",
+      {
+        "word": "几点",
+        "en": "at what time"
+      },
+      "学校",
+      "课"
+    ],
+    "why": "A timetable tells you at what time the trains leave, or when the lessons at school are.",
+    "decoys": [
+      {
+        "word": "钟",
+        "why": "A clock tells you what time it is at school or at the station, but it does not list trains or lessons."
+      },
+      {
+        "word": "票",
+        "why": "You need a ticket for a train, but it has nothing to do with school lessons."
+      },
+      {
+        "word": "日历",
+        "why": "A calendar shows dates for school, but not at what time trains leave or lessons start."
+      }
+    ]
+  },
+  "a2-164": {
+    "answer": "救护车",
+    "clues": ["医院", "警笛", "事故", "紧急情况"],
+    "decoys": ["警察", "医生", "消防车"]
+  },
+  "a2-165": {
+    "answer": "小偷",
+    "clues": [
+      {
+        "word": "钱包",
+        "en": "wallet"
+      },
+      "警察",
+      "夜晚",
+      "面具"
+    ],
+    "why": "A thief takes your wallet, often at night with a mask, and the police try to catch him.",
+    "decoys": [
+      {
+        "word": "保安",
+        "en": "security guard",
+        "why": "A security guard works at night and watches for people who take wallets, but he does not steal and wears no mask."
+      },
+      {
+        "word": "报警器",
+        "why": "A burglar alarm rings at night when someone wants to steal, but it is a machine, not a person."
+      },
+      {
+        "word": "超级英雄",
+        "why": "A superhero wears a mask and goes out at night, but he does not steal wallets."
+      }
+    ]
+  },
+  "a2-166": {
+    "answer": "水管工",
+    "clues": [
+      {
+        "word": "马桶",
+        "en": "toilet"
+      },
+      {
+        "word": "水龙头",
+        "en": "tap"
+      },
+      "浴室",
+      "漏"
+    ],
+    "why": "A plumber comes when a tap or a toilet in the bathroom leaks.",
+    "decoys": [
+      {
+        "word": "电工",
+        "why": "An electrician repairs things in the house, but works with electricity, not taps, toilets or leaks."
+      },
+      {
+        "word": "清洁工",
+        "why": "A cleaner cleans the bathroom, the toilet and the tap, but does not repair a leak."
+      },
+      {
+        "word": "修车工",
+        "why": "A mechanic repairs leaks, but in cars, not taps and toilets in the bathroom."
+      }
+    ]
+  },
+  "a2-167": {
+    "answer": "邮递员",
+    "clues": ["信", "包", "制服", "门"],
+    "decoys": ["飞行员", "邻居", "快递员"]
+  },
+  "a2-168": {
+    "answer": "双胞胎",
+    "clues": ["兄弟", "一样", "生日", "妈妈"],
+    "decoys": ["表兄弟", "朋友", "父母"]
+  },
+  "a2-169": {
+    "answer": "丛林",
+    "clues": ["猴子", "树", "热", "雨"],
+    "decoys": ["沙漠", "动物园", "森林"]
+  },
+  "a2-170": {
+    "answer": "海岸",
+    "clues": [
+      {
+        "word": "灯塔",
+        "en": "lighthouse"
+      },
+      "沙滩",
+      "陆地",
+      "波浪"
+    ],
+    "why": "The coast is where the land meets the sea, with beaches, waves and lighthouses.",
+    "decoys": [
+      {
+        "word": "岛",
+        "why": "An island has beaches, waves and maybe a lighthouse, but it is a whole piece of land in the sea, not its edge."
+      },
+      {
+        "word": "港口",
+        "why": "A harbour has a lighthouse and boats, but it is built to keep the waves out."
+      },
+      {
+        "word": "河",
+        "why": "A river has waves and runs through the land, but it has no lighthouses like the sea."
+      }
+    ]
+  },
+  "a2-171": {
+    "answer": "蛇",
+    "clues": ["长", "毒", "嘶嘶", "没有腿"],
+    "decoys": ["蚯蚓", "蜘蛛", "鱼"]
+  },
+  "a2-172": {
+    "answer": "海豚",
+    "clues": ["海洋", "聪明", "跳", "游泳"],
+    "decoys": ["鲨鱼", "青蛙", "鲸鱼"]
+  },
+  "a2-173": {
+    "answer": "猫头鹰",
+    "clues": ["夜晚", "鸟", "眼睛", "聪明"],
+    "decoys": ["蝙蝠", "鹦鹉", "猫"]
+  },
+  "a2-174": {
+    "answer": "蘑菇",
+    "clues": ["森林", "秋天", "汤", "毒"],
+    "decoys": ["浆果", "叶子", "洋葱"]
+  },
+  "a2-175": {
+    "answer": "草莓",
+    "clues": ["红色", "夏天", "奶油", "种子"],
+    "decoys": ["樱桃", "西红柿", "冰淇淋"]
+  },
+  "a2-176": {
+    "answer": "面粉",
+    "clues": ["白色", "面包", "蛋糕", "烤"],
+    "decoys": ["糖", "烤箱", "盐"]
+  },
+  "a2-177": {
+    "answer": "果酱",
+    "clues": ["水果", "糖", "面包", "罐子"],
+    "decoys": ["蜂蜜", "果汁", "黄油"]
+  },
+  "a2-178": {
+    "answer": "咳嗽",
+    "clues": ["感冒", "喉咙", "医生", "药"],
+    "decoys": ["头疼", "发烧", "围巾"]
+  },
+  "a2-179": {
+    "answer": "药",
+    "clues": [
+      {
+        "word": "处方",
+        "en": "prescription"
+      },
+      "医生",
+      "生病",
+      {
+        "word": "苦",
+        "en": "bitter"
+      }
+    ],
+    "why": "When you are ill, the doctor writes a prescription for medicine, which often tastes bitter.",
+    "decoys": [
+      {
+        "word": "护士",
+        "why": "A nurse works with a doctor and helps ill people, but a nurse is not bitter and you do not get one on a prescription."
+      },
+      {
+        "word": "医院",
+        "why": "Ill people go to a hospital with doctors, but you do not get a hospital on a prescription."
+      },
+      {
+        "word": "维生素",
+        "why": "Vitamins can come as bitter tablets, but you take them to stay healthy, not because you are ill, and you need no prescription."
+      }
+    ]
+  },
+  "a2-180": {
+    "answer": "胡子",
+    "clues": ["脸", "毛发", "男人", "刮"],
+    "decoys": ["八字胡", "剃须刀", "眉毛"]
+  },
+  "a2-181": {
+    "answer": "项链",
+    "clues": ["脖子", "金子", "首饰", "珍珠"],
+    "decoys": ["围巾", "戒指", "耳环"]
+  },
+  "a2-182": {
+    "answer": "手套",
+    "clues": [
+      {
+        "word": "雪",
+        "en": "snow"
+      },
+      "冬天",
+      "指头",
+      "一双"
+    ],
+    "why": "You wear a pair of gloves in winter and in the snow; they have a place for each finger.",
+    "decoys": [
+      {
+        "word": "袜子",
+        "why": "Socks come in a pair and keep you warm in winter, but they go on your feet."
+      },
+      {
+        "word": "围巾",
+        "why": "A scarf keeps you warm in winter and in the snow, but it goes around your neck and is not a pair."
+      },
+      {
+        "word": "戒指",
+        "why": "You wear rings on your fingers, but they do not keep you warm in winter or in the snow."
+      }
+    ]
+  },
+  "a2-183": {
+    "answer": "睡衣",
+    "clues": ["睡觉", "床", "夜晚", "穿"],
+    "decoys": ["毯子", "梦", "拖鞋"]
+  },
+  "a2-184": {
+    "answer": "马戏团",
+    "clues": ["小丑", "帐篷", "动物", "杂技演员"],
+    "decoys": ["动物园", "剧院", "露营"]
+  },
+  "a2-185": {
+    "answer": "风筝",
+    "clues": [
+      {
+        "word": "春天",
+        "en": "spring"
+      },
+      "天空",
+      "线",
+      "飞"
+    ],
+    "why": "In spring people go out to fly kites; a kite flies high in the sky on a long string.",
+    "decoys": [
+      {
+        "word": "气球",
+        "why": "A balloon flies in the sky on a string, but it is a party thing, not what people go out to fly on a windy spring day."
+      },
+      {
+        "word": "鸟",
+        "why": "A bird flies in the sky and comes back in spring, but it has no string."
+      },
+      {
+        "word": "飞机",
+        "why": "A plane flies in the sky, but it has no string and has nothing to do with spring."
+      }
+    ]
+  },
+  "a2-186": {
+    "answer": "气球",
+    "clues": ["聚会", "空气", "五颜六色", "爆"],
+    "decoys": ["泡泡", "轮胎", "旗子"]
+  },
+  "a2-187": {
+    "answer": "小提琴",
+    "clues": ["音乐", "弦", "乐团", "弓"],
+    "decoys": ["吉他", "钢琴", "鼓"]
+  },
+  "a2-188": {
+    "answer": "奖牌",
+    "clues": ["金子", "赢", "运动", "脖子"],
+    "decoys": ["奖杯", "项链", "硬币"]
+  },
+  "a2-189": {
+    "answer": "体育场",
+    "clues": ["足球", "球迷", "比赛", "座位"],
+    "decoys": ["电影院", "球", "电视"]
+  },
+  "a2-190": {
+    "answer": "耳机",
+    "clues": [
+      "音乐",
+      "耳朵",
+      "听",
+      {
+        "word": "戴",
+        "en": "to wear"
+      }
+    ],
+    "why": "You wear headphones on your ears to listen to music.",
+    "decoys": [
+      {
+        "word": "收音机",
+        "why": "You listen to music on the radio, but you do not wear it on your ears."
+      },
+      {
+        "word": "耳环",
+        "why": "You wear earrings on your ears, but you do not listen to music with them."
+      },
+      {
+        "word": "音箱",
+        "why": "A speaker plays music and you listen to it, but everyone in the room hears it; you do not wear it."
+      }
+    ]
+  },
+  "a2-191": {
+    "answer": "打扫",
+    "clues": ["脏", "肥皂", "地板", "窗户"],
+    "decoys": ["涂", "修理", "扫地"]
+  },
+  "a2-192": {
+    "answer": "卖",
+    "clues": ["商店", "钱", "价格", "顾客"],
+    "decoys": ["买", "付", "借"]
+  },
+  "a2-193": {
+    "answer": "发送",
+    "clues": [
+      "信",
+      "电子邮件",
+      {
+        "word": "邮局",
+        "en": "post office"
+      },
+      "消息"
+    ],
+    "why": "You send a letter from the post office, or send an email or a message on your phone.",
+    "decoys": [
+      {
+        "word": "写",
+        "why": "You write a letter, an email or a message, but writing is not what the post office does with it."
+      },
+      {
+        "word": "读",
+        "why": "You read a letter, an email or a message, but reading has nothing to do with the post office."
+      },
+      {
+        "word": "收到",
+        "why": "You receive a letter from the post office or an email, but that is the other side of sending."
+      }
+    ]
+  },
+  "a2-194": {
+    "answer": "抓",
+    "clues": [
+      "球",
+      "鱼",
+      {
+        "word": "老鼠",
+        "en": "mouse"
+      },
+      "小偷"
+    ],
+    "why": "A cat catches a mouse; you catch a ball, a fish or a thief.",
+    "decoys": [
+      {
+        "word": "扔",
+        "why": "You throw a ball, but you do not throw a mouse or a thief."
+      },
+      {
+        "word": "追",
+        "why": "You chase a thief or a mouse, but chasing is only running after them; you may not get them."
+      },
+      {
+        "word": "打",
+        "why": "You can hit a ball, a mouse or a thief, but hitting is not getting hold of them."
+      }
+    ]
+  },
+  "a2-195": {
+    "answer": "亲吻",
+    "clues": ["爱", "嘴唇", "晚安", "脸颊"],
+    "decoys": ["拥抱", "微笑", "耳语"]
+  },
+  "a2-196": {
+    "answer": "喊",
+    "clues": ["大声", "生气", "声音", "远"],
+    "decoys": ["唱歌", "耳语", "跑"]
+  },
+  "a2-197": {
+    "answer": "跳",
+    "clues": ["高", "青蛙", "袋鼠", "绳子"],
+    "decoys": ["爬", "游泳", "飞"]
+  },
+  "a2-198": {
+    "answer": "邀请",
+    "clues": ["聚会", "客人", "卡片", "婚礼"],
+    "decoys": ["庆祝", "跳舞", "看望"]
+  },
+  "a2-199": {
+    "answer": "偷",
+    "clues": [
+      {
+        "word": "贼",
+        "en": "thief"
+      },
+      "钱",
+      "警察",
+      "钱包"
+    ],
+    "why": "A thief steals money or a wallet, and then the police come.",
+    "decoys": [
+      {
+        "word": "丢",
+        "why": "You can lose money or your wallet, but it is not a thief who loses it."
+      },
+      {
+        "word": "找到",
+        "why": "You can find a wallet with money and give it to the police, but that is the opposite of stealing."
+      },
+      {
+        "word": "付",
+        "why": "You pay money from your wallet, but there is no thief or police."
+      }
+    ]
+  },
+  "a2-200": {
+    "answer": "烘焙",
+    "clues": ["烤箱", "蛋糕", "面包", "面粉"],
+    "decoys": ["做饭", "吃", "买"]
+  },
+  "a2-201": {
+    "answer": "有钱",
+    "clues": [
+      {
+        "word": "存款",
+        "en": "savings"
+      },
+      "大房子",
+      "百万富翁",
+      "豪车"
+    ],
+    "why": "A rich person, like a millionaire, has big savings, a big house and an expensive car.",
+    "decoys": [
+      {
+        "word": "有名",
+        "why": "A famous person may be a millionaire with a big house, but famous means known, not rich."
+      },
+      {
+        "word": "幸运",
+        "why": "A lucky person may win money, but being lucky is not having big savings, a big house and a car."
+      },
+      {
+        "word": "骄傲",
+        "why": "You can be proud of your big house and car, but proud does not mean having money."
+      }
+    ]
+  },
+  "a2-202": {
+    "answer": "重",
+    "clues": ["行李箱", "石头", "大象", "搬"],
+    "decoys": ["大", "强壮", "满"]
+  },
+  "a2-203": {
+    "answer": "锋利",
+    "clues": ["刀", "剪刀", "牙齿", "切"],
+    "decoys": ["危险", "金属", "硬"]
+  },
+  "a2-204": {
+    "answer": "辣",
+    "clues": [
+      "胡椒",
+      "咖喱",
+      {
+        "word": "出汗",
+        "en": "to sweat"
+      },
+      {
+        "word": "四川",
+        "en": "Sichuan"
+      }
+    ],
+    "why": "Pepper and curry make food spicy, and spicy Sichuan food makes you sweat.",
+    "decoys": [
+      {
+        "word": "咸",
+        "why": "Food can be salty, but pepper, curry and Sichuan dishes are famous for spice, not salt, and salt does not make you sweat."
+      },
+      {
+        "word": "好吃",
+        "why": "Curry and Sichuan food can be delicious, but pepper makes food spicy, not delicious, and delicious food does not make you sweat."
+      },
+      {
+        "word": "红色",
+        "why": "Sichuan dishes often look red, but pepper and curry are not red, and a colour does not make you sweat."
+      }
+    ]
+  },
+  "a2-205": {
+    "answer": "渴",
+    "clues": ["水", "喝", "沙漠", "干"],
+    "decoys": ["饿", "热", "累"]
+  },
+  "a2-206": {
+    "answer": "惊讶",
+    "clues": ["意外", "聚会", "礼物", "睁大眼睛"],
+    "decoys": ["高兴", "害怕", "兴奋"]
+  },
+  "a2-207": {
+    "answer": "有趣",
+    "clues": ["笑话", "笑", "小丑", "喜剧"],
+    "decoys": ["高兴", "傻", "大声"]
+  },
+  "a2-208": {
+    "answer": "懒",
+    "clues": ["沙发", "睡觉", "工作", "猫"],
+    "decoys": ["累", "舒服", "无聊"]
+  },
+  "a2-209": {
+    "answer": "坏",
+    "clues": [
+      {
+        "word": "洗衣机",
+        "en": "washing machine"
+      },
+      "修理",
+      {
+        "word": "椅子",
+        "en": "chair"
+      },
+      "手机"
+    ],
+    "why": "A phone, a washing machine or a chair can be broken; then you need to repair it.",
+    "decoys": [
+      {
+        "word": "贵",
+        "why": "A phone or a washing machine can be expensive, and so can a repair, but a chair is usually not."
+      },
+      {
+        "word": "脏",
+        "why": "A chair or a phone can be dirty, but you clean it; you do not repair it."
+      },
+      {
+        "word": "丢",
+        "why": "A phone can be lost, but you cannot lose a washing machine and then repair it."
+      }
+    ]
+  },
+  "a2-210": {
+    "answer": "晴朗",
+    "clues": ["夏天", "海滩", "太阳镜", "天气"],
+    "decoys": ["热", "干", "多云"]
+  },
+  "a2-211": {
+    "answer": "烘焙店",
+    "clues": ["面包", "蛋糕", "烤箱", "面粉"],
+    "decoys": ["超市", "厨房", "餐厅"]
+  },
+  "a2-212": {
+    "answer": "收银员",
+    "clues": ["超市", "钱", "小票", "排队"],
+    "decoys": ["服务员", "顾客", "银行"]
+  },
+  "a2-213": {
+    "answer": "咖啡馆",
+    "clues": [
+      {
+        "word": "拿铁",
+        "en": "latte"
+      },
+      "蛋糕",
+      "服务员",
+      "朋友"
+    ],
+    "why": "You meet friends in a café, and a waiter brings you a latte and cake.",
+    "decoys": [
+      {
+        "word": "烘焙店",
+        "why": "A bakery sells cake and sometimes a latte, but there is usually no waiter and no place to sit with friends."
+      },
+      {
+        "word": "厨房",
+        "why": "You can make a latte and bake a cake in a kitchen, but there is no waiter."
+      },
+      {
+        "word": "早餐",
+        "why": "Breakfast often means a latte and maybe cake, but it is a meal, not a place with waiters."
+      }
+    ]
+  },
+  "a2-214": {
+    "answer": "书店",
+    "clues": ["小说", "书架", "买", "作者"],
+    "decoys": ["图书馆", "超市", "报刊亭"]
+  },
+  "a2-215": {
+    "answer": "教室",
+    "clues": ["黑板", "课桌", "学生", "老师"],
+    "decoys": ["办公室", "图书馆", "幼儿园"]
+  },
+  "a2-216": {
+    "answer": "兽医",
+    "clues": ["动物", "生病", "打针", "狗"],
+    "decoys": ["医生", "护士", "宠物店"]
+  },
+  "a2-217": {
+    "answer": "司机",
+    "clues": ["公交车", "出租车", "方向盘", "驾照"],
+    "decoys": ["乘客", "飞行员", "修车工"]
+  },
+  "a2-218": {
+    "answer": "蝙蝠",
+    "clues": ["夜晚", "翅膀", "山洞", "倒挂"],
+    "decoys": ["猫头鹰", "蜘蛛", "飞蛾"]
+  },
+  "a2-219": {
+    "answer": "螃蟹",
+    "clues": ["海", "钳子", "海滩", "横着走"],
+    "decoys": ["龙虾", "贝壳", "海鸥"]
+  },
+  "a2-220": {
+    "answer": "日落",
+    "clues": ["傍晚", "天空", "红色", "海滩"],
+    "decoys": ["日出", "彩虹", "月亮"]
+  },
+  "a2-221": {
+    "answer": "雾",
+    "clues": ["灰色", "浓", "早上", "灯塔"],
+    "decoys": ["暴风雨", "云", "烟"]
+  },
+  "a2-222": {
+    "answer": "雷",
+    "clues": ["闪电", "暴风雨", "响", "天空"],
+    "decoys": ["雨", "风", "烟花"]
+  },
+  "a2-223": {
+    "answer": "狼",
+    "clues": ["森林", "嚎叫", "月亮", "灰色"],
+    "decoys": ["狗", "猫头鹰", "狐狸"]
+  },
+  "a2-224": {
+    "answer": "蝴蝶",
+    "clues": ["翅膀", "花", "五颜六色", "毛毛虫"],
+    "decoys": ["蜜蜂", "鸟", "飞蛾"]
+  },
+  "a2-225": {
+    "answer": "鲨鱼",
+    "clues": ["海", "尖牙", "鳍", "危险"],
+    "decoys": ["海豚", "鳄鱼", "鲸鱼"]
+  },
+  "a2-226": {
+    "answer": "骆驼",
+    "clues": ["沙漠", "驼峰", "骑", "沙子"],
+    "decoys": ["蛇", "马", "仙人掌"]
+  },
+  "a2-227": {
+    "answer": "鹦鹉",
+    "clues": ["五颜六色", "说话", "笼子", "丛林"],
+    "decoys": ["金丝雀", "猴子", "蝴蝶"]
+  },
+  "a2-228": {
+    "answer": "晒伤",
+    "clues": ["海滩", "红色", "皮肤", "夏天"],
+    "decoys": ["晒黑", "皮疹", "发烧"]
+  },
+  "a2-229": {
+    "answer": "露营",
+    "clues": ["帐篷", "篝火", "睡袋", "森林"],
+    "decoys": ["野餐", "徒步", "音乐节"]
+  },
+  "a2-230": {
+    "answer": "拼图",
+    "clues": [
+      "小块",
+      "图画",
+      {
+        "word": "完成",
+        "en": "to finish"
+      },
+      "耐心"
+    ],
+    "why": "A puzzle has many pieces that make a picture, and you need patience to finish it.",
+    "decoys": [
+      {
+        "word": "游戏",
+        "why": "A game can have pieces and needs patience, but it does not make a picture."
+      },
+      {
+        "word": "考试",
+        "why": "You need patience to finish an exam, but it has no pieces and makes no picture."
+      },
+      {
+        "word": "象棋",
+        "why": "Chess has pieces and needs patience, but the pieces do not make a picture."
+      }
+    ]
+  },
+  "a2-231": {
+    "answer": "电池",
+    "clues": ["手机", "充电", "没电", "遥控器"],
+    "decoys": ["充电器", "插头", "电"]
+  },
+  "a2-232": {
+    "answer": "锤子",
+    "clues": ["钉子", "工具", "木头", "敲"],
+    "decoys": ["锯", "螺丝刀", "斧头"]
+  },
+  "a2-233": {
+    "answer": "绳子",
+    "clues": ["结", "爬", "船", "粗"],
+    "decoys": ["梯子", "细绳", "链子"]
+  },
+  "a2-234": {
+    "answer": "胶水",
+    "clues": ["纸", "黏", "修理", "手工"],
+    "decoys": ["胶带", "剪刀", "邮票"]
+  },
+  "a2-235": {
+    "answer": "煎饼",
+    "clues": ["面粉", "鸡蛋", "牛奶", "翻"],
+    "decoys": ["蛋糕", "欧姆蛋", "面包"]
+  },
+  "a2-236": {
+    "answer": "洋葱",
+    "clues": ["眼泪", "层", "气味", "汤"],
+    "decoys": ["大蒜", "卷心菜", "辣椒"]
+  },
+  "a2-237": {
+    "answer": "爆米花",
+    "clues": ["电影院", "盐", "黄油", "脆"],
+    "decoys": ["薯片", "坚果", "吐司"]
+  },
+  "a2-238": {
+    "answer": "皮带",
+    "clues": ["裤子", "皮革", "腰", "带扣"],
+    "decoys": ["鞋", "包", "手表"]
+  },
+  "a2-239": {
+    "answer": "口袋",
+    "clues": ["外套", "牛仔裤", "手", "钥匙"],
+    "decoys": ["包", "钱包", "袖子"]
+  },
+  "a2-240": {
+    "answer": "邮票",
+    "clues": ["信封", "邮局", "信", "收集"],
+    "decoys": ["明信片", "贴纸", "硬币"]
+  },
+  "a2-241": {
+    "answer": "背包",
+    "clues": ["肩膀", "徒步", "学校", "书"],
+    "decoys": ["夹克", "文具盒", "图书馆"]
+  },
+  "a2-242": {
+    "answer": "日记",
+    "clues": ["秘密", "写", "页", "锁"],
+    "decoys": ["书", "信", "保险箱"]
+  },
+  "a2-243": {
+    "answer": "吸尘器",
+    "clues": ["灰尘", "地毯", "地板", "噪音"],
+    "decoys": ["扫帚", "拖把", "割草机"]
+  },
+  "a2-244": {
+    "answer": "垃圾桶",
+    "clues": [
+      {
+        "word": "扔",
+        "en": "to throw away"
+      },
+      "盖子",
+      "厨房",
+      "臭味"
+    ],
+    "why": "You throw things away into a bin; it stands in the kitchen, has a lid and can smell bad.",
+    "decoys": [
+      {
+        "word": "冰箱",
+        "why": "A fridge stands in the kitchen and old food in it can smell, but you keep food in it, you don't throw things away into it."
+      },
+      {
+        "word": "马桶",
+        "why": "A toilet has a lid and can smell, but it is in the bathroom, and you don't throw your rubbish into it."
+      },
+      {
+        "word": "盒子",
+        "why": "A box can have a lid and stand in the kitchen, but you don't throw rubbish into it and it doesn't smell."
+      }
+    ]
+  },
+  "a2-245": {
+    "answer": "地毯",
+    "clues": ["地板", "软", "客厅", "图案"],
+    "decoys": ["沙发", "毯子", "瓷砖"]
+  },
+  "a2-246": {
+    "answer": "地址",
+    "clues": ["街道", "门牌号", "信封", "房子"],
+    "decoys": ["信", "地图", "邮递员"]
+  },
+  "a2-247": {
+    "answer": "水槽",
+    "clues": [
+      "厨房",
+      "水龙头",
+      "碗碟",
+      {
+        "word": "洗",
+        "en": "to wash"
+      }
+    ],
+    "why": "A sink is in the kitchen, has a tap, and you wash the dishes in it.",
+    "decoys": [
+      {
+        "word": "浴缸",
+        "why": "A bath has a tap and you wash yourself in it, but it is in the bathroom and you don't wash dishes in it."
+      },
+      {
+        "word": "洗碗机",
+        "why": "A dishwasher is in the kitchen and washes the dishes, but it has no tap."
+      },
+      {
+        "word": "冰箱",
+        "why": "A fridge is in the kitchen, but it has no tap and you don't wash anything in it."
+      }
+    ]
+  },
+  "a2-248": {
+    "answer": "樱桃",
+    "clues": ["红色", "树", "小", "核"],
+    "decoys": ["草莓", "苹果", "西红柿"]
+  },
+  "a2-249": {
+    "answer": "栅栏",
+    "clues": ["花园", "木头", "大门", "邻居"],
+    "decoys": ["墙", "树篱", "门"]
+  },
+  "a2-250": {
+    "answer": "明信片",
+    "clues": ["假期", "邮票", "图片", "写"],
+    "decoys": ["信", "照片", "纪念品"]
+  },
+  "a2-251": {
+    "answer": "提",
+    "clues": ["包", "重", "胳膊", "购物"],
+    "decoys": ["拿", "举", "买"]
+  },
+  "a2-252": {
+    "answer": "骑",
+    "clues": ["马", "自行车", "摩托车", "马鞍"],
+    "decoys": ["推", "摔倒", "坐"]
+  },
+  "a2-253": {
+    "answer": "敲",
+    "clues": ["门", "客人", "手", "请进！"],
+    "decoys": ["按门铃", "进来", "等"]
+  },
+  "a2-254": {
+    "answer": "付",
+    "clues": ["钱", "账单", "收银员", "卡"],
+    "decoys": ["买", "存钱", "借"]
+  },
+  "a2-255": {
+    "answer": "煮",
+    "clues": ["水", "水壶", "鸡蛋", "热"],
+    "decoys": ["做饭", "煎", "倒"]
+  },
+  "a2-256": {
+    "answer": "微笑",
+    "clues": ["开心", "嘴巴", "照片", "友好"],
+    "decoys": ["大笑", "挥手", "亲吻"]
+  },
+  "a2-257": {
+    "answer": "见面",
+    "clues": ["朋友", "咖啡馆", "握手", "约会"],
+    "decoys": ["拜访", "打电话", "等"]
+  },
+  "a2-258": {
+    "answer": "丢",
+    "clues": [
+      {
+        "word": "找",
+        "en": "to look for"
+      },
+      "钥匙",
+      "钱包",
+      {
+        "word": "失物招领",
+        "en": "lost and found"
+      }
+    ],
+    "why": "You lose your keys or your wallet, then you look for them or ask at the lost and found.",
+    "decoys": [
+      {
+        "word": "捡",
+        "en": "to pick up",
+        "why": "You can pick up keys or a wallet someone dropped and take them to the lost and found, but then you found them, you didn't lose them."
+      },
+      {
+        "word": "忘",
+        "why": "You forget your keys or wallet at home and may look for them, but they are not lost, and they won't be at the lost and found."
+      },
+      {
+        "word": "偷",
+        "why": "A thief steals keys or a wallet, but he doesn't look for them at the lost and found."
+      }
+    ]
+  },
+  "a2-259": {
+    "answer": "数数",
+    "clues": ["数字", "钱", "手指", "一二三"],
+    "decoys": ["付", "计算", "打字"]
+  },
+  "a2-260": {
+    "answer": "掉",
+    "clues": ["叶子", "雨", "雪", "楼梯"],
+    "decoys": ["飞", "吹", "生长"]
+  },
+  "a2-261": {
+    "answer": "有风",
+    "clues": ["风筝", "暴风雨", "秋天", "海浪"],
+    "decoys": ["冷", "多云", "潮湿"]
+  },
+  "a2-262": {
+    "answer": "满",
+    "clues": [
+      "公交车",
+      "杯子",
+      {
+        "word": "行李箱",
+        "en": "suitcase"
+      },
+      "酒店"
+    ],
+    "why": "A bus, a glass, a packed suitcase and a hotel with no free rooms can all be full.",
+    "decoys": [
+      {
+        "word": "拥挤",
+        "why": "A bus and a hotel can be crowded, but a glass or a suitcase is not crowded."
+      },
+      {
+        "word": "忙",
+        "why": "A bus and a hotel can be busy, but not a glass or a suitcase."
+      },
+      {
+        "word": "重",
+        "en": "heavy",
+        "why": "A packed suitcase and a bus can be heavy, but a glass is light and a hotel is not called heavy."
+      }
+    ]
+  },
+  "a2-263": {
+    "answer": "友好",
+    "clues": ["微笑", "邻居", "帮助", "你好"],
+    "decoys": ["有礼貌", "开心", "有趣"]
+  },
+  "a2-264": {
+    "answer": "舒服",
+    "clues": ["沙发", "床", "拖鞋", "扶手椅"],
+    "decoys": ["暖和", "贵", "累"]
+  },
+  "a2-265": {
+    "answer": "小心",
+    "clues": ["冰", "刀", "交通", "慢慢"],
+    "decoys": ["危险", "慢", "紧张"]
+  },
+  "a2-266": {
+    "answer": "酸",
+    "clues": ["柠檬", "醋", "青苹果", "牛奶"],
+    "decoys": ["甜", "新鲜", "苦"]
+  },
+  "a2-267": {
+    "answer": "新鲜",
+    "clues": ["面包", "鱼", "空气", "蔬菜"],
+    "decoys": ["干净", "健康", "暖和"]
+  },
+  "a2-268": {
+    "answer": "兴奋",
+    "clues": ["生日", "礼物", "假期", "睡不着"],
+    "decoys": ["开心", "紧张", "惊讶"]
+  },
+  "a2-269": {
+    "answer": "深",
+    "clues": ["海", "湖", "洞", "潜水员"],
+    "decoys": ["湿", "黑", "冷"]
+  },
+  "a2-270": {
+    "answer": "迟到",
+    "clues": ["堵车", "延误", "钟", "对不起"],
+    "decoys": ["生气", "慢", "紧张"]
   },
   "b1-001": {
     "answer": "面试",
@@ -3771,5 +5609,1456 @@
         "why": "A delay makes a project late, but it is the waiting, not the last day to finish."
       }
     ]
+  },
+  "b1-201": {
+    "answer": "收据",
+    "clues": ["商店", "纸", "证明", "退货"],
+    "decoys": ["票", "袋子", "保修卡"]
+  },
+  "b1-202": {
+    "answer": "退款",
+    "clues": [
+      {
+        "word": "钱",
+        "en": "money"
+      },
+      "商店",
+      "投诉",
+      "坏"
+    ],
+    "why": "If a product is broken and you make a complaint, the shop gives you a refund: your money back.",
+    "decoys": [
+      {
+        "word": "折扣",
+        "why": "A shop gives a discount so you pay less, but not because something is broken or you complained."
+      },
+      {
+        "word": "收据",
+        "why": "You show the receipt at the shop when something is broken, but the receipt is not the money back."
+      },
+      {
+        "word": "修理",
+        "why": "A broken product can go back to the shop for repair, but then you get the product back, not your money."
+      }
+    ]
+  },
+  "b1-203": {
+    "answer": "便宜货",
+    "clues": [
+      {
+        "word": "省钱",
+        "en": "to save money"
+      },
+      "市场",
+      "价格",
+      "划算"
+    ],
+    "why": "A bargain is something you buy at a good price, often at a market or a sale; it is a good deal and saves you money.",
+    "decoys": [
+      {
+        "word": "折扣",
+        "why": "A discount makes the price lower and saves you money, but it is the lower price, not the thing you bought."
+      },
+      {
+        "word": "促销",
+        "why": "A sale has low prices that save you money, but it is the event, not the thing you bought."
+      },
+      {
+        "word": "纪念品",
+        "why": "You buy a souvenir at a market for a price, but it often does not save you money or feel like a good deal."
+      }
+    ]
+  },
+  "b1-204": {
+    "answer": "经济",
+    "clues": ["国家", "增长", "危机", "贸易"],
+    "decoys": ["预算", "人口", "市场"]
+  },
+  "b1-205": {
+    "answer": "收成",
+    "clues": ["秋天", "农民", "田地", "小麦"],
+    "decoys": ["拖拉机", "面包", "村庄"]
+  },
+  "b1-206": {
+    "answer": "台风",
+    "clues": [
+      {
+        "word": "暴雨",
+        "en": "heavy rain"
+      },
+      "海洋",
+      "破坏",
+      "热带"
+    ],
+    "why": "A typhoon (hurricane) is a tropical storm that forms over the ocean, with very strong wind and heavy rain, and causes damage.",
+    "decoys": [
+      {
+        "word": "地震",
+        "why": "An earthquake causes damage, but it comes from the ground, not with heavy rain from the ocean."
+      },
+      {
+        "word": "海浪",
+        "why": "A wave forms on the ocean and can do damage, but it is water, not a storm with wind and heavy rain."
+      },
+      {
+        "word": "洪水",
+        "why": "A flood can follow the heavy rain of a tropical storm and cause damage, but it is water on land, not a storm."
+      }
+    ]
+  },
+  "b1-207": {
+    "answer": "冰川",
+    "clues": [
+      {
+        "word": "北极",
+        "en": "the Arctic"
+      },
+      "山",
+      "融化",
+      "慢"
+    ],
+    "why": "A glacier is a huge river of ice that moves slowly down a mountain or across the Arctic, and many glaciers are melting.",
+    "decoys": [
+      {
+        "word": "雪",
+        "why": "Snow lies on mountains and in the Arctic and melts, but it does not move slowly like a river of ice."
+      },
+      {
+        "word": "冰山",
+        "why": "An iceberg in the Arctic is melting, but it floats in the sea, not on a mountain."
+      },
+      {
+        "word": "雪崩",
+        "why": "An avalanche comes down a mountain, but it is very fast, not slow."
+      }
+    ]
+  },
+  "b1-208": {
+    "answer": "氧气",
+    "clues": [
+      "空气",
+      "呼吸",
+      "植物",
+      {
+        "word": "元素",
+        "en": "element"
+      }
+    ],
+    "why": "Oxygen is an element in the air that we breathe, and plants produce it.",
+    "decoys": [
+      {
+        "word": "烟",
+        "why": "Smoke is in the air, but plants do not make it, it is not an element, and it is bad to breathe."
+      },
+      {
+        "word": "水",
+        "why": "Plants need water, but it is not an element and you do not breathe it."
+      },
+      {
+        "word": "风",
+        "why": "Wind is moving air, but it is not an element that plants produce."
+      }
+    ]
+  },
+  "b1-209": {
+    "answer": "引力",
+    "clues": ["落下", "重量", "地球", "拉"],
+    "decoys": ["磁铁", "风", "秤"]
+  },
+  "b1-210": {
+    "answer": "望远镜",
+    "clues": [
+      "星星",
+      "行星",
+      "镜片",
+      {
+        "word": "夜空",
+        "en": "night sky"
+      }
+    ],
+    "why": "You look through the lens of a telescope at the night sky to see stars and planets far away.",
+    "decoys": [
+      {
+        "word": "眼镜",
+        "en": "glasses",
+        "why": "Glasses have lenses, but you wear them to read, not to see planets in the night sky."
+      },
+      {
+        "word": "相机",
+        "why": "A camera has a lens and can take photos of stars in the night sky, but it is not made to see planets far away."
+      },
+      {
+        "word": "宇航员",
+        "why": "An astronaut travels far to the stars and planets, but is a person, not something with a lens."
+      }
+    ]
+  },
+  "b1-211": {
+    "answer": "卫星",
+    "clues": ["轨道", "太空", "信号", "电视"],
+    "decoys": ["火箭", "月亮", "天线"]
+  },
+  "b1-212": {
+    "answer": "实验室",
+    "clues": [
+      "科学家",
+      {
+        "word": "试管",
+        "en": "test tube"
+      },
+      "化学品",
+      "白大褂"
+    ],
+    "why": "In a laboratory, scientists in white coats work with test tubes and chemicals.",
+    "decoys": [
+      {
+        "word": "医院",
+        "why": "Doctors in a hospital wear white coats and use test tubes for blood, but scientists don't do research with chemicals there."
+      },
+      {
+        "word": "工厂",
+        "why": "A factory uses chemicals, but it makes products, and no scientists work with test tubes there."
+      },
+      {
+        "word": "大学",
+        "why": "A university has scientists and test tubes, but it is much more than one room with chemicals."
+      }
+    ]
+  },
+  "b1-213": {
+    "answer": "外科医生",
+    "clues": [
+      "手术",
+      "医院",
+      "刀",
+      {
+        "word": "血",
+        "en": "blood"
+      }
+    ],
+    "why": "A surgeon is a doctor who operates in a hospital with a special knife and is not afraid of blood.",
+    "decoys": [
+      {
+        "word": "护士",
+        "why": "A nurse helps in a hospital at operations and sees blood, but is not the doctor who cuts."
+      },
+      {
+        "word": "屠夫",
+        "why": "A butcher works with a knife and blood, but not in a hospital or on people."
+      },
+      {
+        "word": "牙医",
+        "why": "A dentist can do small operations and you may see some blood, but usually not in a hospital with a knife."
+      }
+    ]
+  },
+  "b1-214": {
+    "answer": "症状",
+    "clues": ["发烧", "咳嗽", "迹象", "疾病"],
+    "decoys": ["药", "病毒", "诊断"]
+  },
+  "b1-215": {
+    "answer": "心理治疗",
+    "clues": [
+      "谈话",
+      "问题",
+      {
+        "word": "每周",
+        "en": "every week"
+      },
+      "康复"
+    ],
+    "why": "In therapy you talk about your problems, often every week, to heal and feel better.",
+    "decoys": [
+      {
+        "word": "建议",
+        "why": "Advice helps with problems and comes from talking, but it is not something you go to every week to heal."
+      },
+      {
+        "word": "会议",
+        "why": "A meeting can be every week and you talk about problems, but it is not for healing."
+      },
+      {
+        "word": "药",
+        "why": "Medicine helps you heal and you may take it every week, but you do not talk about problems with it."
+      }
+    ]
+  },
+  "b1-216": {
+    "answer": "悲痛",
+    "clues": ["死亡", "眼泪", "失去", "葬礼"],
+    "decoys": ["后悔", "墓地", "疼痛"]
+  },
+  "b1-217": {
+    "answer": "信任",
+    "clues": [
+      {
+        "word": "依靠",
+        "en": "to rely on"
+      },
+      "友谊",
+      "承诺",
+      "失去"
+    ],
+    "why": "Trust is when you can rely on someone to keep a promise; it is the base of a friendship and it is easy to lose.",
+    "decoys": [
+      {
+        "word": "希望",
+        "why": "Hope is when you count on something good coming, but it is not about friendship or a promise."
+      },
+      {
+        "word": "爱",
+        "why": "Love is part of friendship and you can lose it, but it is not relying on someone to keep a promise."
+      },
+      {
+        "word": "忠诚",
+        "why": "Loyalty is part of friendship and keeping a promise, but you show loyalty; you do not rely on it."
+      }
+    ]
+  },
+  "b1-218": {
+    "answer": "谚语",
+    "clues": ["智慧", "古老", "俗话", "奶奶"],
+    "decoys": ["建议", "童话", "笑话"]
+  },
+  "b1-219": {
+    "answer": "丑闻",
+    "clues": ["政客", "秘密", "报纸", "丢脸"],
+    "decoys": ["采访", "选举", "谎言"]
+  },
+  "b1-220": {
+    "answer": "竞选",
+    "clues": ["选举", "海报", "演讲", "几个月"],
+    "decoys": ["广告", "会议", "辩论"]
+  },
+  "b1-221": {
+    "answer": "房东",
+    "clues": ["租金", "公寓", "租客", "业主"],
+    "decoys": ["邻居", "房产中介", "银行"]
+  },
+  "b1-222": {
+    "answer": "市长",
+    "clues": [
+      "城市",
+      {
+        "word": "政府",
+        "en": "government"
+      },
+      "当选",
+      "本地"
+    ],
+    "why": "The mayor is the elected leader of a city; she leads the local government.",
+    "decoys": [
+      {
+        "word": "总统",
+        "why": "A president is elected and leads a government, but of a whole country, not a city."
+      },
+      {
+        "word": "警察",
+        "why": "The local police work in the city, but they are not elected and do not lead the government."
+      },
+      {
+        "word": "市民",
+        "why": "Citizens of a city elect the mayor, but a citizen is not the leader of the local government."
+      }
+    ]
+  },
+  "b1-223": {
+    "answer": "公民",
+    "clues": ["护照", "投票", "国家", "权利"],
+    "decoys": ["游客", "难民", "政客"]
+  },
+  "b1-224": {
+    "answer": "签证",
+    "clues": ["护照", "大使馆", "印章", "外国"],
+    "decoys": ["票", "边境", "明信片"]
+  },
+  "b1-225": {
+    "answer": "大使馆",
+    "clues": [
+      {
+        "word": "外交官",
+        "en": "diplomat"
+      },
+      "国旗",
+      "签证",
+      "外国"
+    ],
+    "why": "An embassy is the building of a foreign country where its diplomats work, its flag flies and you can get a visa.",
+    "decoys": [
+      {
+        "word": "边境",
+        "why": "You may need a visa at the border of a foreign country, but no diplomats work there."
+      },
+      {
+        "word": "酒店",
+        "why": "A hotel has foreign guests and flags outside, but no diplomats and no visas."
+      },
+      {
+        "word": "机场",
+        "why": "Foreign visitors arrive at an airport, which can have flags, but it gives no visas and is not where diplomats work."
+      }
+    ]
+  },
+  "b1-226": {
+    "answer": "宝藏",
+    "clues": [
+      "金子",
+      "海盗",
+      {
+        "word": "埋",
+        "en": "to bury"
+      },
+      "地图"
+    ],
+    "why": "Pirates bury treasure, gold and jewels, and you need a map to find it.",
+    "decoys": [
+      {
+        "word": "岛",
+        "why": "Pirates bury gold on an island, but the island is the place, not the gold."
+      },
+      {
+        "word": "船",
+        "why": "A pirate ship can carry gold, but it is not buried and you do not need a map to find it."
+      },
+      {
+        "word": "秘密",
+        "why": "A secret is hidden, but it is not gold or something pirates bury."
+      }
+    ]
+  },
+  "b1-227": {
+    "answer": "英雄",
+    "clues": ["救", "勇气", "敬佩", "故事"],
+    "decoys": ["士兵", "名人", "受害者"]
+  },
+  "b1-228": {
+    "answer": "纪念碑",
+    "clues": ["雕像", "广场", "记住", "历史"],
+    "decoys": ["博物馆", "喷泉", "坟墓"]
+  },
+  "b1-229": {
+    "answer": "帝国",
+    "clues": ["皇帝", "殖民地", "征服", "权力"],
+    "decoys": ["王国", "军队", "宫殿"]
+  },
+  "b1-230": {
+    "answer": "革命",
+    "clues": ["国王", "人民", "改变", "推翻"],
+    "decoys": ["改革", "抗议", "战争"]
+  },
+  "b1-231": {
+    "answer": "发现",
+    "clues": ["找到", "新", "未知", "岛"],
+    "decoys": ["发明", "假期", "宝藏"]
+  },
+  "b1-232": {
+    "answer": "探险家",
+    "clues": ["地图", "丛林", "未知", "远征"],
+    "decoys": ["游客", "导游", "士兵"]
+  },
+  "b1-233": {
+    "answer": "口音",
+    "clues": ["发音", "地区", "外国", "说话"],
+    "decoys": ["方言", "语言", "声音"]
+  },
+  "b1-234": {
+    "answer": "词汇",
+    "clues": [
+      "单词",
+      "学习",
+      {
+        "word": "背",
+        "en": "to memorize"
+      },
+      "列表"
+    ],
+    "why": "Your vocabulary is all the words you know; you learn it by memorizing word lists.",
+    "decoys": [
+      {
+        "word": "语法",
+        "why": "You learn grammar from a book, but it is the rules, not words you memorize from a list."
+      },
+      {
+        "word": "拼写",
+        "why": "You memorize the spelling of words, but spelling is how you write a word, not how many you know."
+      },
+      {
+        "word": "字母",
+        "why": "You learn and memorize the alphabet, but it is a list of letters, not words."
+      }
+    ]
+  },
+  "b1-235": {
+    "answer": "作文",
+    "clues": ["学生", "题目", "写", "页"],
+    "decoys": ["小说", "研究", "考试"]
+  },
+  "b1-236": {
+    "answer": "讲座",
+    "clues": ["教授", "大学", "礼堂", "笔记"],
+    "decoys": ["课", "音乐会", "图书馆"]
+  },
+  "b1-237": {
+    "answer": "字幕",
+    "clues": [
+      "电影",
+      "外国",
+      "读",
+      {
+        "word": "电视",
+        "en": "television"
+      }
+    ],
+    "why": "When you watch a foreign film at the cinema or on television, you read the subtitles at the bottom of the screen.",
+    "decoys": [
+      {
+        "word": "翻译",
+        "why": "A translator works on a foreign film, but is a person, not the words you read on the TV."
+      },
+      {
+        "word": "电影院",
+        "why": "You watch a foreign film at the cinema, but you do not read a cinema."
+      },
+      {
+        "word": "预告片",
+        "why": "A trailer for a film is shown on TV, but you watch it; you do not read it."
+      }
+    ]
+  },
+  "b1-238": {
+    "answer": "升职",
+    "clues": [
+      "老板",
+      "工资",
+      "更高",
+      {
+        "word": "经理",
+        "en": "manager"
+      }
+    ],
+    "why": "A promotion is when your boss gives you a higher job, for example as a manager, with a higher salary.",
+    "decoys": [
+      {
+        "word": "奖金",
+        "why": "A bonus is extra money from your boss, but you do not become a manager."
+      },
+      {
+        "word": "事业",
+        "why": "Your career can make you a manager with a higher salary, but it is your whole working life, not one step your boss gives you."
+      },
+      {
+        "word": "加薪",
+        "why": "A raise is a higher salary from your boss, but you keep the same job and do not become a manager."
+      }
+    ]
+  },
+  "b1-239": {
+    "answer": "行人",
+    "clues": ["走路", "斑马线", "街道", "交通"],
+    "decoys": ["司机", "骑自行车的人", "红绿灯"]
+  },
+  "b1-240": {
+    "answer": "燃料",
+    "clues": ["汽油", "发动机", "油箱", "烧"],
+    "decoys": ["机油", "火", "汽车"]
+  },
+  "b1-241": {
+    "answer": "塑料",
+    "clues": ["瓶子", "袋子", "海洋", "回收"],
+    "decoys": ["玻璃", "垃圾", "纸"]
+  },
+  "b1-242": {
+    "answer": "素食者",
+    "clues": ["肉", "蔬菜", "动物", "选择"],
+    "decoys": ["屠夫", "农民", "饮食"]
+  },
+  "b1-243": {
+    "answer": "材料",
+    "clues": ["菜谱", "面粉", "清单", "搅拌"],
+    "decoys": ["菜", "勺子", "蛋糕"]
+  },
+  "b1-244": {
+    "answer": "成瘾",
+    "clues": ["抽烟", "酒精", "诊所", "停不下来"],
+    "decoys": ["习惯", "疾病", "聚会"]
+  },
+  "b1-245": {
+    "answer": "噩梦",
+    "clues": [
+      "睡觉",
+      "可怕",
+      {
+        "word": "半夜",
+        "en": "middle of the night"
+      },
+      "醒来"
+    ],
+    "why": "A nightmare is a scary dream in the middle of the night that makes you wake up from your sleep.",
+    "decoys": [
+      {
+        "word": "鬼",
+        "why": "A ghost is scary and appears in the middle of the night in stories, but it does not come in your sleep and wake you up."
+      },
+      {
+        "word": "闹钟",
+        "why": "An alarm makes you wake up from your sleep, but it is not scary and rings in the morning, not in the middle of the night."
+      },
+      {
+        "word": "恐怖片",
+        "why": "A horror film is scary and you may watch it in the middle of the night, but you watch it awake."
+      }
+    ]
+  },
+  "b1-246": {
+    "answer": "传说",
+    "clues": ["故事", "英雄", "龙", "古老"],
+    "decoys": ["小说", "博物馆", "城堡"]
+  },
+  "b1-247": {
+    "answer": "一集",
+    "clues": ["连续剧", "电视", "季", "下周"],
+    "decoys": ["电影", "频道", "广告"]
+  },
+  "b1-248": {
+    "answer": "隐私",
+    "clues": ["个人", "数据", "窗帘", "独处"],
+    "decoys": ["秘密", "孤独", "密码"]
+  },
+  "b1-249": {
+    "answer": "黑客",
+    "clues": ["电脑", "密码", "数据", "入侵"],
+    "decoys": ["程序员", "窃贼", "病毒"]
+  },
+  "b1-250": {
+    "answer": "机器人",
+    "clues": [
+      {
+        "word": "电池",
+        "en": "battery"
+      },
+      "工厂",
+      "金属",
+      "程序"
+    ],
+    "why": "A robot is a metal machine with a battery that follows a program; many work in factories.",
+    "decoys": [
+      {
+        "word": "电脑",
+        "why": "A computer can run on a battery and a program, but it does not move and work in a factory."
+      },
+      {
+        "word": "汽车",
+        "why": "A car is metal, has a battery and is made in a factory, but it does not follow a program by itself."
+      },
+      {
+        "word": "工人",
+        "why": "A worker works in a factory with machines, but is a person, not metal with a battery."
+      }
+    ]
+  },
+  "b1-251": {
+    "answer": "继承",
+    "clues": ["遗嘱", "爷爷奶奶", "房子", "死亡"],
+    "decoys": ["买", "想念", "卖"]
+  },
+  "b1-252": {
+    "answer": "捐",
+    "clues": ["慈善机构", "钱", "血", "帮助"],
+    "decoys": ["借", "花钱", "做志愿者"]
+  },
+  "b1-253": {
+    "answer": "警告",
+    "clues": ["危险", "标志", "警报", "小心"],
+    "decoys": ["保护", "吓", "防止"]
+  },
+  "b1-254": {
+    "answer": "拒绝",
+    "clues": ["不", "提议", "邀请", "工作"],
+    "decoys": ["接受", "忽视", "取消"]
+  },
+  "b1-255": {
+    "answer": "取消",
+    "clues": ["航班", "会议", "预订", "叫停"],
+    "decoys": ["推迟", "预约", "确认"]
+  },
+  "b1-256": {
+    "answer": "推迟",
+    "clues": ["以后", "会议", "延误", "日期"],
+    "decoys": ["取消", "等", "忘记"]
+  },
+  "b1-257": {
+    "answer": "送",
+    "clues": ["包裹", "披萨", "门", "快递员"],
+    "decoys": ["订购", "寄", "敲"]
+  },
+  "b1-258": {
+    "answer": "删除",
+    "clues": ["文件", "电脑", "消息", "回收站"],
+    "decoys": ["保存", "发送", "打印"]
+  },
+  "b1-259": {
+    "answer": "解决",
+    "clues": ["问题", "谜题", "答案", "数学"],
+    "decoys": ["猜", "解释", "学习"]
+  },
+  "b1-260": {
+    "answer": "假装",
+    "clues": [
+      "演员",
+      "表演",
+      {
+        "word": "生病",
+        "en": "to be ill"
+      },
+      "孩子"
+    ],
+    "why": "Actors and children pretend: they act or play, or say they are ill when they are not.",
+    "decoys": [
+      {
+        "word": "说谎",
+        "why": "You can lie and say you are ill, but you lie to deceive, not to act or play."
+      },
+      {
+        "word": "模仿",
+        "en": "to imitate",
+        "why": "Actors and children imitate others, but they copy something real; they do not make something untrue look real."
+      },
+      {
+        "word": "演出",
+        "why": "An actor performs on stage, but performing is showing your art, not saying you are ill when you are not."
+      }
+    ]
+  },
+  "b1-261": {
+    "answer": "鼓励",
+    "clues": ["支持", "教练", "尝试", "信心"],
+    "decoys": ["表扬", "教", "推"]
+  },
+  "b1-262": {
+    "answer": "批评",
+    "clues": ["负面", "错误", "意见", "记者"],
+    "decoys": ["抱怨", "表扬", "改正"]
+  },
+  "b1-263": {
+    "answer": "欠",
+    "clues": ["债", "钱", "借", "还"],
+    "decoys": ["借出", "赚", "花钱"]
+  },
+  "b1-264": {
+    "answer": "移民",
+    "clues": ["离开", "国家", "新生活", "国外"],
+    "decoys": ["旅游", "逃跑", "搬家"]
+  },
+  "b1-265": {
+    "answer": "辞职",
+    "clues": ["工作", "离开", "信", "老板"],
+    "decoys": ["解雇", "退休", "申请"]
+  },
+  "b1-266": {
+    "answer": "易碎",
+    "clues": ["玻璃", "打破", "小心", "包裹"],
+    "decoys": ["重", "贵", "锋利"]
+  },
+  "b1-267": {
+    "answer": "强制",
+    "clues": ["法律", "学校", "必须", "规定"],
+    "decoys": ["重要", "严格", "违法"]
+  },
+  "b1-268": {
+    "answer": "稀有",
+    "clues": ["不寻常", "钻石", "动物", "少"],
+    "decoys": ["贵", "小", "珍贵"]
+  },
+  "b1-269": {
+    "answer": "有毒",
+    "clues": ["蛇", "蘑菇", "危险", "杀死"],
+    "decoys": [
+      {
+        "word": "苦",
+        "en": "bitter",
+        "why": "Some mushrooms taste bitter, but bitter food is not a danger and does not kill you."
+      },
+      "野生",
+      "锋利"
+    ]
+  },
+  "b1-270": {
+    "answer": "濒危",
+    "clues": ["物种", "灭绝", "保护", "熊猫"],
+    "decoys": ["稀有", "野生", "可爱"]
+  },
+  "b1-271": {
+    "answer": "准时",
+    "clues": [
+      {
+        "word": "约会",
+        "en": "appointment"
+      },
+      "迟到",
+      "钟",
+      "火车"
+    ],
+    "why": "A punctual person or train is on time, never late for an appointment, like a clock.",
+    "decoys": [
+      {
+        "word": "早",
+        "why": "An early train is ahead of the clock, and coming early to an appointment is not being on time either."
+      },
+      {
+        "word": "慢",
+        "why": "A slow train is often late, but slow is the opposite."
+      },
+      {
+        "word": "可靠",
+        "why": "A reliable train usually comes when it should, but reliable is wider: you can count on it in every way."
+      }
+    ]
+  },
+  "b1-272": {
+    "answer": "敏感",
+    "clues": ["皮肤", "感情", "哭", "容易"],
+    "decoys": ["情绪化", "软", "害羞"]
+  },
+  "b1-273": {
+    "answer": "羞愧",
+    "clues": ["内疚", "坏事", "藏", "脸红"],
+    "decoys": ["尴尬", "生气", "害怕"]
+  },
+  "b1-274": {
+    "answer": "困惑",
+    "clues": ["明白", "迷路", "问题", "搞混"],
+    "decoys": ["好奇", "累", "紧张"]
+  },
+  "b1-275": {
+    "answer": "怀疑",
+    "clues": [
+      "警察",
+      {
+        "word": "证据",
+        "en": "evidence"
+      },
+      "奇怪",
+      "信任"
+    ],
+    "why": "When something is strange, you do not trust it and look for evidence: you are suspicious, like the police.",
+    "decoys": [
+      {
+        "word": "好奇",
+        "why": "A strange thing makes you curious, but curious is not about evidence and not trusting."
+      },
+      {
+        "word": "害怕",
+        "why": "A strange thing can make you afraid, but afraid is about fear, not about missing trust."
+      },
+      {
+        "word": "小心",
+        "why": "The police are careful with strange things and evidence, but careful is not the same as not trusting."
+      }
+    ]
+  },
+  "b1-276": {
+    "answer": "忠诚",
+    "clues": [
+      "狗",
+      "朋友",
+      {
+        "word": "背叛",
+        "en": "to betray"
+      },
+      "一直"
+    ],
+    "why": "A loyal friend, like a dog, is always faithful and never betrays you.",
+    "decoys": [
+      {
+        "word": "友好",
+        "why": "A friendly dog or friend is nice to everybody, but friendly is not about never betraying you."
+      },
+      {
+        "word": "诚实",
+        "why": "An honest friend tells you the truth, but honest is not the same as never betraying you."
+      },
+      {
+        "word": "可靠",
+        "why": "A reliable friend is always there, but reliable means you can count on them, not that they never betray you."
+      }
+    ]
+  },
+  "b1-277": {
+    "answer": "年迈",
+    "clues": [
+      "爷爷奶奶",
+      "退休金",
+      "拐杖",
+      {
+        "word": "白发",
+        "en": "grey hair"
+      }
+    ],
+    "why": "Elderly people are of advanced age, like grandparents with grey hair, a pension and a walking stick.",
+    "decoys": [
+      {
+        "word": "退休",
+        "why": "Retired people get a pension and can be grandparents, but you can retire young, without grey hair."
+      },
+      {
+        "word": "生病",
+        "why": "Elderly people can be sick and need a walking stick, but sick is not about age."
+      },
+      {
+        "word": "有智慧",
+        "why": "Grandparents with grey hair can be wise, but wise is not about pensions and walking sticks."
+      }
+    ]
+  },
+  "b1-278": {
+    "answer": "流利",
+    "clues": ["语言", "说", "容易", "母语"],
+    "decoys": ["双语", "聪明", "大声"]
+  },
+  "b1-279": {
+    "answer": "农村",
+    "clues": [
+      "村子",
+      {
+        "word": "奶牛",
+        "en": "cows"
+      },
+      "乡下",
+      "田野"
+    ],
+    "why": "Rural means of the countryside, with villages, cows and fields.",
+    "decoys": [
+      {
+        "word": "安静",
+        "why": "A village is quiet, but quiet is not about cows and fields."
+      },
+      {
+        "word": "传统",
+        "why": "A rural village can be traditional, but traditional is not about fields and the countryside."
+      },
+      {
+        "word": "绿色",
+        "why": "Fields and the countryside are green, but green is a colour, not about villages and cows."
+      }
+    ]
+  },
+  "b1-280": {
+    "answer": "无家可归",
+    "clues": ["街头", "贫穷", "收容所", "露宿"],
+    "decoys": ["穷", "孤独", "饿"]
+  },
+  "b1-281": {
+    "answer": "通货膨胀",
+    "clues": ["物价", "上涨", "存款", "价值"],
+    "decoys": ["税", "工资", "利润"]
+  },
+  "b1-282": {
+    "answer": "平等",
+    "clues": ["权利", "女性", "相同", "工资"],
+    "decoys": ["自由", "民主", "尊重"]
+  },
+  "b1-283": {
+    "answer": "播客",
+    "clues": ["一集", "耳机", "下载", "听"],
+    "decoys": ["电台", "电视剧", "有声书"]
+  },
+  "b1-284": {
+    "answer": "杂志",
+    "clues": ["页", "每月", "时尚", "订阅"],
+    "decoys": ["报纸", "目录", "日历"]
+  },
+  "b1-285": {
+    "answer": "处方",
+    "clues": ["医生", "药店", "药", "抗生素"],
+    "decoys": ["诊断", "药片", "护士"]
+  },
+  "b1-286": {
+    "answer": "感染",
+    "clues": ["细菌", "发烧", "抗生素", "伤口"],
+    "decoys": ["流感", "疫苗", "伤疤"]
+  },
+  "b1-287": {
+    "answer": "热浪",
+    "clues": ["夏天", "温度", "空调", "汗"],
+    "decoys": ["干旱", "发烧", "桑拿"]
+  },
+  "b1-288": {
+    "answer": "灭绝",
+    "clues": ["恐龙", "物种", "永远", "濒危"],
+    "decoys": ["进化", "污染", "化石"]
+  },
+  "b1-289": {
+    "answer": "显微镜",
+    "clues": ["小", "镜头", "实验室", "细胞"],
+    "decoys": ["望远镜", "眼镜", "相机"]
+  },
+  "b1-290": {
+    "answer": "进化",
+    "clues": ["达尔文", "物种", "变化", "几百万年"],
+    "decoys": ["历史", "灭绝", "革命"]
+  },
+  "b1-291": {
+    "answer": "经理",
+    "clues": ["团队", "办公室", "决定", "工资"],
+    "decoys": ["同事", "总统", "教练"]
+  },
+  "b1-292": {
+    "answer": "实习",
+    "clues": ["学生", "经验", "公司", "无薪"],
+    "decoys": ["工作", "奖学金", "课程"]
+  },
+  "b1-293": {
+    "answer": "律师",
+    "clues": ["法庭", "客户", "合同", "建议"],
+    "decoys": ["法官", "会计", "房产中介"]
+  },
+  "b1-294": {
+    "answer": "花粉",
+    "clues": [
+      "春天",
+      {
+        "word": "植物",
+        "en": "plants"
+      },
+      "蜜蜂",
+      "过敏"
+    ],
+    "why": "Pollen is the yellow dust from plants in spring; bees carry it, and many people have an allergy to it.",
+    "decoys": [
+      {
+        "word": "蜂蜜",
+        "why": "Bees make honey from flowering plants, but it is sweet food, not a dust that causes an allergy."
+      },
+      {
+        "word": "种子",
+        "why": "A seed comes from plants and is planted in spring, but bees don't carry it and it causes no allergy."
+      },
+      {
+        "word": "香水",
+        "why": "Perfume can be made from plants and some people have an allergy to it, but bees don't carry it."
+      }
+    ]
+  },
+  "b1-295": {
+    "answer": "窃贼",
+    "clues": ["窗户", "夜里", "偷", "警报"],
+    "decoys": ["黑客", "保安", "扒手"]
+  },
+  "b1-296": {
+    "answer": "时差",
+    "clues": ["航班", "时区", "累", "睡觉"],
+    "decoys": ["失眠", "延误", "压力"]
+  },
+  "b1-297": {
+    "answer": "预订",
+    "clues": ["酒店", "桌子", "餐厅", "名字"],
+    "decoys": ["菜单", "收据", "邀请函"]
+  },
+  "b1-298": {
+    "answer": "目的地",
+    "clues": ["旅程", "到达", "票", "地图"],
+    "decoys": ["出发", "边境", "护照"]
+  },
+  "b1-299": {
+    "answer": "青年旅舍",
+    "clues": ["便宜", "年轻游客", "上下铺", "多人间"],
+    "decoys": ["露营地", "监狱", "寄宿学校"]
+  },
+  "b1-300": {
+    "answer": "希望",
+    "clues": ["未来", "愿望", "相信", "更好"],
+    "decoys": ["梦想", "信任", "抱负"]
+  },
+  "b1-301": {
+    "answer": "好奇心",
+    "clues": ["问题", "为什么", "探索", "孩子"],
+    "decoys": ["知识", "童年", "研究"]
+  },
+  "b1-302": {
+    "answer": "智能手机",
+    "clues": ["应用", "触摸屏", "充电器", "口袋"],
+    "decoys": ["电脑", "相机", "钱包"]
+  },
+  "b1-303": {
+    "answer": "证书",
+    "clues": ["课程", "通过", "纸", "签名"],
+    "decoys": ["学位", "合同", "收据"]
+  },
+  "b1-304": {
+    "answer": "家教",
+    "clues": ["课", "私人", "学生", "帮助"],
+    "decoys": ["教练", "同学", "保姆"]
+  },
+  "b1-305": {
+    "answer": "预约",
+    "clues": ["医生", "时间", "日历", "牙医"],
+    "decoys": ["截止日期", "面试", "候诊室"]
+  },
+  "b1-306": {
+    "answer": "邀请函",
+    "clues": ["聚会", "卡片", "客人", "婚礼"],
+    "decoys": ["礼物", "票", "菜单"]
+  },
+  "b1-307": {
+    "answer": "抱怨",
+    "clues": ["顾客", "生气", "经理", "问题"],
+    "decoys": ["争吵", "退款", "道歉"]
+  },
+  "b1-308": {
+    "answer": "仪式",
+    "clues": ["婚礼", "演讲", "正式", "客人"],
+    "decoys": ["聚会", "会议", "招待会"]
+  },
+  "b1-309": {
+    "answer": "风险",
+    "clues": ["危险", "可能性", "保险", "投资"],
+    "decoys": ["事故", "机会", "冒险"]
+  },
+  "b1-310": {
+    "answer": "进球",
+    "clues": ["足球", "球网", "得分", "欢呼"],
+    "decoys": ["比赛", "分数", "篮筐"]
+  },
+  "b1-311": {
+    "answer": "解决办法",
+    "clues": ["问题", "主意", "找到", "数学"],
+    "decoys": ["疑问", "错误", "公式"]
+  },
+  "b1-312": {
+    "answer": "翻译家",
+    "clues": ["语言", "词典", "书", "外国"],
+    "decoys": ["作家", "游客", "图书管理员"]
+  },
+  "b1-313": {
+    "answer": "货币",
+    "clues": ["欧元", "美元", "兑换", "硬币"],
+    "decoys": ["银行", "价格", "工资"]
+  },
+  "b1-314": {
+    "answer": "维生素",
+    "clues": ["水果", "药片", "健康", "蔬菜"],
+    "decoys": ["药", "蛋白质", "糖"]
+  },
+  "b1-315": {
+    "answer": "婚姻",
+    "clues": ["丈夫", "妻子", "戒指", "一起"],
+    "decoys": ["离婚", "订婚", "友谊"]
+  },
+  "b1-316": {
+    "answer": "奖励",
+    "clues": ["奖品", "奖金", "表扬", "努力"],
+    "decoys": ["工资", "奖牌", "小费"]
+  },
+  "b1-317": {
+    "answer": "风景",
+    "clues": ["画", "山", "景色", "乡村"],
+    "decoys": ["肖像", "地图", "明信片"]
+  },
+  "b1-318": {
+    "answer": "租客",
+    "clues": ["房租", "公寓", "房东", "合同"],
+    "decoys": ["房主", "邻居", "室友"]
+  },
+  "b1-319": {
+    "answer": "诊断",
+    "clues": ["医生", "症状", "疾病", "检查"],
+    "decoys": ["处方", "治疗", "体检"]
+  },
+  "b1-320": {
+    "answer": "交通",
+    "clues": ["高峰期", "汽车", "行人", "噪音"],
+    "decoys": ["污染", "马路", "人群"]
+  },
+  "b1-321": {
+    "answer": "郊区",
+    "clues": ["城市", "边缘", "房子", "通勤"],
+    "decoys": ["村庄", "社区", "机场"]
+  },
+  "b1-322": {
+    "answer": "摩天大楼",
+    "clues": ["高", "办公室", "城市", "楼层"],
+    "decoys": ["塔", "灯塔", "酒店"]
+  },
+  "b1-323": {
+    "answer": "游轮",
+    "clues": ["船", "海", "乘客", "假期"],
+    "decoys": ["渡轮", "海滩", "航班"]
+  },
+  "b1-324": {
+    "answer": "小费",
+    "clues": ["服务员", "额外", "钱", "服务"],
+    "decoys": ["账单", "工资", "折扣"]
+  },
+  "b1-325": {
+    "answer": "间谍",
+    "clues": ["秘密", "敌人", "伪装", "情报"],
+    "decoys": ["侦探", "士兵", "黑客"]
+  },
+  "b1-326": {
+    "answer": "合唱团",
+    "clues": ["唱歌", "声音", "指挥", "音乐会"],
+    "decoys": ["管弦乐队", "乐队", "观众"]
+  },
+  "b1-327": {
+    "answer": "诗歌",
+    "clues": [
+      "押韵",
+      "诗人",
+      {
+        "word": "朗诵",
+        "en": "to recite"
+      },
+      {
+        "word": "背",
+        "en": "to learn by heart"
+      }
+    ],
+    "why": "A poem is written by a poet and often rhymes; people recite poems and learn them by heart.",
+    "decoys": [
+      {
+        "word": "歌曲",
+        "why": "A song often rhymes and you can learn it by heart, but you sing it with music; a poet doesn't write it for reciting."
+      },
+      {
+        "word": "谚语",
+        "why": "A proverb sometimes rhymes and you learn it by heart, but it is one short line and nobody knows the poet."
+      },
+      {
+        "word": "小说",
+        "why": "A novel has an author and you can read parts of it aloud, but it is a long story that doesn't rhyme, and nobody learns it by heart."
+      }
+    ]
+  },
+  "b1-328": {
+    "answer": "海啸",
+    "clues": ["海浪", "地震", "海岸", "警报"],
+    "decoys": ["洪水", "飓风", "冲浪"]
+  },
+  "b1-329": {
+    "answer": "太阳能板",
+    "clues": [
+      {
+        "word": "阳光",
+        "en": "sunlight"
+      },
+      "屋顶",
+      "能源",
+      "电"
+    ],
+    "why": "A solar panel sits on a roof and turns sunlight into energy and electricity.",
+    "decoys": [
+      {
+        "word": "风力发电机",
+        "why": "A wind turbine makes energy and electricity, but from the wind, not sunlight, and not on a roof."
+      },
+      {
+        "word": "电池",
+        "why": "A battery stores energy and electricity, but it doesn't take it from sunlight on your roof."
+      },
+      {
+        "word": "温室",
+        "why": "A greenhouse lets in sunlight and has a glass roof, but it grows plants, not electricity."
+      }
+    ]
+  },
+  "b1-330": {
+    "answer": "品牌",
+    "clues": ["标志", "产品", "有名", "公司"],
+    "decoys": ["广告", "名人", "工厂"]
+  },
+  "b1-331": {
+    "answer": "借给",
+    "clues": [
+      {
+        "word": "钱",
+        "en": "money"
+      },
+      "归还",
+      "朋友",
+      "大方"
+    ],
+    "why": "You lend money or things to a friend, who gives them back later; it is a generous thing to do.",
+    "decoys": [
+      {
+        "word": "欠",
+        "why": "You owe money you borrowed and must give it back to a friend, but it doesn't make you generous."
+      },
+      {
+        "word": "捐赠",
+        "why": "You donate money when you are generous, but you don't get it back."
+      },
+      {
+        "word": "分享",
+        "why": "You share with a friend when you are generous, but you don't ask for it back."
+      }
+    ]
+  },
+  "b1-332": {
+    "answer": "浪费",
+    "clues": ["垃圾", "时间", "食物", "扔掉"],
+    "decoys": ["回收", "花费", "节省"]
+  },
+  "b1-333": {
+    "answer": "买得起",
+    "clues": ["钱", "贵", "预算", "够"],
+    "decoys": ["买", "存钱", "挣钱"]
+  },
+  "b1-334": {
+    "answer": "吵架",
+    "clues": ["不同意", "喊", "观点", "讨论"],
+    "decoys": ["抱怨", "说服", "打架"]
+  },
+  "b1-335": {
+    "answer": "组织",
+    "clues": ["聚会", "计划", "清单", "活动"],
+    "decoys": ["邀请", "庆祝", "装饰"]
+  },
+  "b1-336": {
+    "answer": "比较",
+    "clues": ["价格", "更好", "更差", "区别"],
+    "decoys": ["选择", "改进", "计算"]
+  },
+  "b1-337": {
+    "answer": "指控",
+    "clues": ["有罪", "责怪", "法庭", "犯罪"],
+    "decoys": ["逮捕", "惩罚", "否认"]
+  },
+  "b1-338": {
+    "answer": "安装",
+    "clues": ["软件", "应用", "洗衣机", "水管工"],
+    "decoys": ["下载", "修理", "删除"]
+  },
+  "b1-339": {
+    "answer": "呼吸",
+    "clues": ["肺", "空气", "氧气", "鼻子"],
+    "decoys": ["咳嗽", "打喷嚏", "闻"]
+  },
+  "b1-340": {
+    "answer": "服从",
+    "clues": ["规则", "命令", "士兵", "法律"],
+    "decoys": ["违反", "指挥", "抗议"]
+  },
+  "b1-341": {
+    "answer": "测量",
+    "clues": ["米", "尺寸", "温度", "尺子"],
+    "decoys": ["称重", "比较", "画"]
+  },
+  "b1-342": {
+    "answer": "融化",
+    "clues": ["冰", "雪", "太阳", "巧克力"],
+    "decoys": ["冻", "煮", "烧"]
+  },
+  "b1-343": {
+    "answer": "逃跑",
+    "clues": [
+      "监狱",
+      {
+        "word": "翻墙",
+        "en": "to climb over a wall"
+      },
+      "地道",
+      "自由"
+    ],
+    "why": "You escape from prison by climbing over the wall or through a tunnel to freedom.",
+    "decoys": [
+      {
+        "word": "躲藏",
+        "why": "You can hide in a tunnel, but hiding is staying where you are, not getting free."
+      },
+      {
+        "word": "救",
+        "why": "You rescue someone to give them freedom, but you are helping, not running away yourself."
+      },
+      {
+        "word": "逮捕",
+        "why": "You arrest someone and take them to prison, the opposite of escaping."
+      }
+    ]
+  },
+  "b1-344": {
+    "answer": "小声说",
+    "clues": ["安静", "秘密", "耳朵", "图书馆"],
+    "decoys": ["听", "读", "躲"]
+  },
+  "b1-345": {
+    "answer": "夸张",
+    "clues": ["故事", "更大", "真相", "戏剧"],
+    "decoys": ["撒谎", "假装", "吹牛"]
+  },
+  "b1-346": {
+    "answer": "乐观",
+    "clues": ["希望", "未来", "积极", "微笑"],
+    "decoys": ["自信", "有野心", "有耐心"]
+  },
+  "b1-347": {
+    "answer": "暴力",
+    "clues": ["打架", "武器", "战争", "电影"],
+    "decoys": ["勇敢", "违法", "可怕"]
+  },
+  "b1-348": {
+    "answer": "神秘",
+    "clues": ["秘密", "未知", "陌生人", "雾"],
+    "decoys": ["可疑", "危险", "安静"]
+  },
+  "b1-349": {
+    "answer": "没工作",
+    "clues": ["就业中心", "简历", "申请", "空闲时间"],
+    "decoys": ["退休", "有野心", "无聊"]
+  },
+  "b1-350": {
+    "answer": "怀孕",
+    "clues": ["宝宝", "九个月", "肚子", "助产士"],
+    "decoys": ["结婚", "累", "饿"]
+  },
+  "b1-351": {
+    "answer": "有机",
+    "clues": ["农场", "蔬菜", "不用农药", "天然"],
+    "decoys": ["新鲜", "健康", "本地"]
+  },
+  "b1-352": {
+    "answer": "爱说话",
+    "clues": ["聊天", "很多话", "八卦", "鹦鹉"],
+    "decoys": ["吵", "好奇", "友好"]
+  },
+  "b1-353": {
+    "answer": "方便",
+    "clues": ["近", "容易", "快", "实用"],
+    "decoys": ["高效", "舒服", "便宜"]
+  },
+  "b1-354": {
+    "answer": "宁静",
+    "clues": ["平静", "大自然", "没有战争", "沉默"],
+    "decoys": ["孤独", "安全", "空"]
+  },
+  "b1-355": {
+    "answer": "浪漫",
+    "clues": ["蜡烛", "玫瑰", "爱情", "晚餐"],
+    "decoys": ["漂亮", "贵", "吃醋"]
+  },
+  "b1-356": {
+    "answer": "灵活",
+    "clues": ["瑜伽", "橡胶", "弯曲", "工作时间"],
+    "decoys": ["软", "放松", "独立"]
+  },
+  "b1-357": {
+    "answer": "时髦",
+    "clues": ["衣服", "潮流", "模特", "新"],
+    "decoys": ["现代", "贵", "有名"]
+  },
+  "b1-358": {
+    "answer": "隐形",
+    "clues": ["空气", "鬼", "魔法", "看不见"],
+    "decoys": ["神秘", "黑暗", "空"]
+  },
+  "b1-359": {
+    "answer": "没用",
+    "clues": ["坏了", "垃圾", "没意义", "浪费时间"],
+    "decoys": ["旧", "无聊", "便宜"]
+  },
+  "b1-360": {
+    "answer": "严格",
+    "clues": ["规则", "老师", "纪律", "惩罚"],
+    "decoys": ["公平", "严肃", "生气"]
   }
 }

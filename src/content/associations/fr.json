@@ -588,6 +588,444 @@
     "clues": ["vite", "la course", "les jambes", "le parc"],
     "decoys": ["marcher", "conduire", "sauter"]
   },
+  "a1-101": {
+    "answer": "l’éléphant",
+    "clues": ["gris", "la trompe", "grand", "les oreilles"],
+    "decoys": ["la souris", "le rhinocéros", "la baleine"]
+  },
+  "a1-102": {
+    "answer": "le mouton",
+    "clues": ["la laine", "l’herbe", "la ferme", "l’agneau"],
+    "decoys": ["la chèvre", "la vache", "le lapin"]
+  },
+  "a1-103": {
+    "answer": "l’abeille",
+    "clues": ["le miel", "la fleur", "les ailes", "l’insecte"],
+    "decoys": ["le papillon", "le moustique", "la fourmi"]
+  },
+  "a1-104": {
+    "answer": "l’orange",
+    "clues": ["le fruit", "le jus", "sucré", "la peau"],
+    "decoys": ["le citron", "la banane", "le sucre"]
+  },
+  "a1-105": {
+    "answer": "la pomme de terre",
+    "clues": ["le légume", "le sol", "bouillir", "les frites"],
+    "decoys": ["la carotte", "l’oignon", "le sel"]
+  },
+  "a1-106": {
+    "answer": "le jus",
+    "clues": ["l’orange", "le verre", "boire", "le fruit"],
+    "decoys": ["le lait", "le vin", "le citron"]
+  },
+  "a1-107": {
+    "answer": "la tasse",
+    "clues": ["le thé", "le café", "l’anse", "boire"],
+    "decoys": ["le verre", "la cuillère", "le petit-déjeuner"]
+  },
+  "a1-108": {
+    "answer": "la cuillère",
+    "clues": ["la soupe", "la glace", "le sucre", "le thé"],
+    "decoys": ["le bol", "la tasse", "le gâteau"]
+  },
+  "a1-109": {
+    "answer": "la lampe",
+    "clues": ["la lumière", "l’interrupteur", "la table", "la nuit"],
+    "decoys": ["la bougie", "la lune", "la télévision"]
+  },
+  "a1-110": {
+    "answer": "l’oreiller",
+    "clues": ["le lit", "la tête", "doux", "dormir"],
+    "decoys": ["la couverture", "le canapé", "le chapeau"]
+  },
+  "a1-111": {
+    "answer": "la serviette",
+    "clues": ["la salle de bains", "la douche", "sécher", "la plage"],
+    "decoys": ["le savon", "le soleil", "le sèche-cheveux"]
+  },
+  "a1-112": {
+    "answer": "le savon",
+    "clues": ["laver", "les mains", "l’eau", "les bulles"],
+    "decoys": ["le shampooing", "le lavabo", "la serviette"]
+  },
+  "a1-113": {
+    "answer": "le train",
+    "clues": ["la gare", "les rails", "le billet", "voyager"],
+    "decoys": ["le bus", "le tram", "l’avion"]
+  },
+  "a1-114": {
+    "answer": "le taxi",
+    "clues": ["la voiture", "le chauffeur", "payer", "l’aéroport"],
+    "decoys": ["le bus", "l’avion", "le garage"]
+  },
+  "a1-115": {
+    "answer": "le pingouin",
+    "clues": ["la glace", "froid", "l’oiseau", "noir et blanc"],
+    "decoys": ["le zèbre", "l’ours polaire", "le phoque"]
+  },
+  "a1-116": {
+    "answer": "la carotte",
+    "clues": ["orange", "le lapin", "le légume", "le sol"],
+    "decoys": ["la citrouille", "l’herbe", "la pomme de terre"]
+  },
+  "a1-117": {
+    "answer": "le nuage",
+    "clues": ["le ciel", "la pluie", "blanc", "gris"],
+    "decoys": ["la neige", "l’oiseau", "le parapluie"]
+  },
+  "a1-118": {
+    "answer": "le sable",
+    "clues": ["la plage", "le désert", "jaune", "petit"],
+    "decoys": ["le soleil", "la pierre", "le chameau"]
+  },
+  "a1-119": {
+    "answer": "le singe",
+    "clues": ["la banane", "l’arbre", "la jungle", "la queue"],
+    "decoys": ["le perroquet", "le serpent", "l’éléphant"]
+  },
+  "a1-120": {
+    "answer": "la bougie",
+    "clues": ["le feu", "la lumière", "l’anniversaire", "la cire"],
+    "decoys": ["la lampe", "le gâteau", "l’allumette"]
+  },
+  "a1-121": {
+    "answer": "le piano",
+    "clues": ["la musique", "les touches", "noir et blanc", "jouer"],
+    "decoys": ["la guitare", "l’ordinateur", "la radio"]
+  },
+  "a1-122": {
+    "answer": "le déjeuner",
+    "clues": ["midi", "manger", "la nourriture", "la pause"],
+    "decoys": ["le petit-déjeuner", "le café", "le dîner"]
+  },
+  "a1-123": {
+    "answer": "l’oreille",
+    "clues": ["entendre", "la musique", "la tête", "deux"],
+    "decoys": ["l’œil", "la radio", "les cheveux"]
+  },
+  "a1-124": {
+    "answer": "les cheveux",
+    "clues": ["la tête", "la brosse", "long", "le peigne"],
+    "decoys": ["le chapeau", "les dents", "la queue"]
+  },
+  "a1-125": {
+    "answer": "le pied",
+    "clues": ["la chaussure", "la chaussette", "marcher", "les orteils"],
+    "decoys": ["la sandale", "la jambe", "la botte"]
+  },
+  "a1-126": {
+    "answer": "la robe",
+    "clues": ["porter", "la femme", "la fête", "long"],
+    "decoys": ["la jupe", "le chapeau", "le manteau"]
+  },
+  "a1-127": {
+    "answer": "la chaussette",
+    "clues": ["le pied", "la chaussure", "la paire", "la laine"],
+    "decoys": ["le gant", "la botte", "l’écharpe"]
+  },
+  "a1-128": {
+    "answer": "le nid",
+    "clues": ["l’oiseau", "les œufs", "l’arbre", "la maison"],
+    "decoys": ["la poule", "la cage", "la branche"]
+  },
+  "a1-129": {
+    "answer": "le beurre",
+    "clues": ["le pain", "jaune", "le lait", "le couteau"],
+    "decoys": ["la moutarde", "le miel", "la confiture"]
+  },
+  "a1-130": {
+    "answer": "le stylo",
+    "clues": ["écrire", "le papier", "l’encre", "l’école"],
+    "decoys": ["le crayon", "le livre", "le bureau"]
+  },
+  "a1-131": {
+    "answer": "boire",
+    "clues": ["l’eau", "le verre", "avoir soif", "le jus"],
+    "decoys": ["verser", "laver", "nager"]
+  },
+  "a1-132": {
+    "answer": "lire",
+    "clues": ["le livre", "le journal", "les lettres", "les lunettes"],
+    "decoys": ["écrire", "acheter", "imprimer"]
+  },
+  "a1-133": {
+    "answer": "marcher",
+    "clues": ["les pieds", "le parc", "lent", "le chien"],
+    "decoys": ["courir", "s’asseoir", "conduire"]
+  },
+  "a1-134": {
+    "answer": "jouer",
+    "clues": ["les enfants", "le jeu", "le ballon", "les jouets"],
+    "decoys": ["lancer", "acheter", "gagner"]
+  },
+  "a1-135": {
+    "answer": "ouvrir",
+    "clues": ["la porte", "la fenêtre", "les yeux", "le cadeau"],
+    "decoys": ["fermer", "frapper", "peindre"]
+  },
+  "a1-136": {
+    "answer": "chaud",
+    "clues": ["le soleil", "l’été", "le feu", "la soupe"],
+    "decoys": ["tiède", "rouge", "brillant"]
+  },
+  "a1-137": {
+    "answer": "malade",
+    "clues": ["le médecin", "le lit", "le médicament", "la fièvre"],
+    "decoys": ["fatigué", "triste", "chaud"]
+  },
+  "a1-138": {
+    "answer": "sucré",
+    "clues": ["le sucre", "le gâteau", "le chocolat", "le miel"],
+    "decoys": ["marron", "délicieux", "mou"]
+  },
+  "a1-139": {
+    "answer": "jeune",
+    "clues": ["le bébé", "l’enfant", "le chaton", "l’adolescent"],
+    "decoys": ["petit", "mignon", "faible"]
+  },
+  "a1-140": {
+    "answer": "lent",
+    "clues": ["l’escargot", "la tortue", "vieux", "marcher"],
+    "decoys": ["petit", "fatigué", "calme"]
+  },
+  "a1-141": {
+    "answer": "le lion",
+    "clues": ["la crinière", "rugir", "l’Afrique", "le zoo"],
+    "decoys": ["le tigre", "le zèbre", "le crocodile"]
+  },
+  "a1-142": {
+    "answer": "la vache",
+    "clues": ["le lait", "le bœuf", "la ferme", "l’herbe"],
+    "decoys": ["la chèvre", "le cheval", "le fromage"]
+  },
+  "a1-143": {
+    "answer": "le lapin",
+    "clues": ["la carotte", "les longues oreilles", "la fourrure", "sauter"],
+    "decoys": ["l’âne", "le chat", "le kangourou"]
+  },
+  "a1-144": {
+    "answer": "la grenouille",
+    "clues": ["vert", "sauter", "la mare", "les insectes"],
+    "decoys": ["le poisson", "la sauterelle", "le canard"]
+  },
+  "a1-145": {
+    "answer": "l’ours",
+    "clues": ["le miel", "la forêt", "la fourrure", "l’hiver"],
+    "decoys": ["l’abeille", "l’écureuil", "le renard"]
+  },
+  "a1-146": {
+    "answer": "l’araignée",
+    "clues": ["la toile", "les huit pattes", "le coin", "les insectes"],
+    "decoys": ["la pieuvre", "le lézard", "la chauve-souris"]
+  },
+  "a1-147": {
+    "answer": "la tomate",
+    "clues": ["rouge", "la salade", "la pizza", "la sauce"],
+    "decoys": ["la fraise", "le fromage", "l’olive"]
+  },
+  "a1-148": {
+    "answer": "le sucre",
+    "clues": ["sucré", "blanc", "le gâteau", "le café"],
+    "decoys": ["le sel", "le miel", "le lait"]
+  },
+  "a1-149": {
+    "answer": "les pâtes",
+    "clues": ["l’Italie", "les spaghettis", "bouillir", "la sauce"],
+    "decoys": ["la pizza", "le riz", "la pomme de terre"]
+  },
+  "a1-150": {
+    "answer": "la glace",
+    "clues": ["froid", "sucré", "l’été", "le congélateur"],
+    "decoys": ["la limonade", "le gâteau", "la pastèque"]
+  },
+  "a1-151": {
+    "answer": "le toit",
+    "clues": ["la maison", "les tuiles", "la cheminée", "la pluie"],
+    "decoys": ["le parapluie", "le mur", "la salle de bains"]
+  },
+  "a1-152": {
+    "answer": "l’assiette",
+    "clues": ["plat", "rond", "la nourriture", "le lave-vaisselle"],
+    "decoys": ["le bol", "la pizza", "la pièce"]
+  },
+  "a1-153": {
+    "answer": "la bouteille",
+    "clues": ["l’eau", "le lait", "le vin", "le plastique"],
+    "decoys": ["la tasse", "le frigo", "le sac"]
+  },
+  "a1-154": {
+    "answer": "le crayon",
+    "clues": ["dessiner", "écrire", "la gomme", "le bois"],
+    "decoys": [
+      "le stylo",
+      {
+        "word": "le feutre",
+        "en": "felt-tip pen",
+        "why": "You draw and write with a felt-tip pen, but it uses ink, so an eraser does not help, and it is not made of wood."
+      },
+      "la craie"
+    ]
+  },
+  "a1-155": {
+    "answer": "l’armoire",
+    "clues": ["les vêtements", "la chambre", "les cintres", "les portes"],
+    "decoys": ["le tiroir", "le magasin", "la valise"]
+  },
+  "a1-156": {
+    "answer": "la bouche",
+    "clues": ["les lèvres", "la langue", "les dents", "manger"],
+    "decoys": ["le dentiste", "la gorge", "la brosse à dents"]
+  },
+  "a1-157": {
+    "answer": "le doigt",
+    "clues": ["la main", "la bague", "l’ongle", "le gant"],
+    "decoys": ["l’orteil", "le poignet", "le bracelet"]
+  },
+  "a1-158": {
+    "answer": "la jambe",
+    "clues": ["le genou", "le pied", "le pantalon", "marcher"],
+    "decoys": ["la chaussure", "la chaussette", "la jupe"]
+  },
+  "a1-159": {
+    "answer": "la grand-mère",
+    "clues": ["vieux", "les petits-enfants", "la famille", "les histoires"],
+    "decoys": ["la tante", "l’institutrice", "la mère"]
+  },
+  "a1-160": {
+    "answer": "le parc",
+    "clues": ["les arbres", "le banc", "l’herbe", "l’aire de jeux"],
+    "decoys": ["le jardin", "la forêt", "l’école"]
+  },
+  "a1-161": {
+    "answer": "la poule",
+    "clues": ["les œufs", "les plumes", "le coq", "la ferme"],
+    "decoys": ["le canard", "le perroquet", "le nid"]
+  },
+  "a1-162": {
+    "answer": "la rue",
+    "clues": ["les voitures", "les maisons", "le trottoir", "les lampadaires"],
+    "decoys": ["le parking", "le garage", "le pont"]
+  },
+  "a1-163": {
+    "answer": "le pantalon",
+    "clues": ["les jambes", "la ceinture", "les poches", "le jean"],
+    "decoys": ["la jupe", "le short", "la veste"]
+  },
+  "a1-164": {
+    "answer": "les bottes",
+    "clues": ["les pieds", "l’hiver", "le cuir", "la boue"],
+    "decoys": ["les chaussettes", "les sandales", "les gants"]
+  },
+  "a1-165": {
+    "answer": "le ciel",
+    "clues": ["bleu", "les nuages", "les étoiles", "le soleil"],
+    "decoys": ["la nuit", "l’espace", "la mer"]
+  },
+  "a1-166": {
+    "answer": "l’herbe",
+    "clues": ["vert", "la vache", "le jardin", "le football"],
+    "decoys": ["l’arbre", "le champ", "la grenouille"]
+  },
+  "a1-167": {
+    "answer": "la feuille",
+    "clues": ["l’arbre", "vert", "l’automne", "la plante"],
+    "decoys": ["la fleur", "la pomme", "l’herbe"]
+  },
+  "a1-168": {
+    "answer": "le soir",
+    "clues": ["le dîner", "le coucher de soleil", "après le travail", "sombre"],
+    "decoys": ["la nuit", "le restaurant", "l’automne"]
+  },
+  "a1-169": {
+    "answer": "la musique",
+    "clues": ["la chanson", "la radio", "le concert", "danser"],
+    "decoys": ["la fête", "le théâtre", "le piano"]
+  },
+  "a1-170": {
+    "answer": "la bague",
+    "clues": ["le doigt", "l’or", "le mariage", "le diamant"],
+    "decoys": ["le collier", "la montre", "la couronne"]
+  },
+  "a1-171": {
+    "answer": "s’asseoir",
+    "clues": ["la chaise", "le banc", "le canapé", "se reposer"],
+    "decoys": ["dormir", "s’allonger", "attendre"]
+  },
+  "a1-172": {
+    "answer": "parler",
+    "clues": ["la bouche", "la langue", "les mots", "le téléphone"],
+    "decoys": ["écouter", "écrire", "chanter"]
+  },
+  "a1-173": {
+    "answer": "dessiner",
+    "clues": [
+      "le crayon",
+      "le papier",
+      "l’image",
+      {
+        "word": "le feutre",
+        "en": "felt-tip pen"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "écrire",
+        "why": "You write with a pencil or a felt-tip pen on paper, but you write words, not a picture."
+      },
+      {
+        "word": "peindre",
+        "why": "You paint a picture on paper, but with a brush, not a pencil or a felt-tip pen."
+      },
+      {
+        "word": "lire",
+        "why": "You read words on paper, maybe next to a picture, but you don't need a pencil or a felt-tip pen to read."
+      }
+    ],
+    "why": "You draw a picture on paper with a pencil or a felt-tip pen."
+  },
+  "a1-174": {
+    "answer": "couper",
+    "clues": ["le couteau", "les ciseaux", "le pain", "l’oignon"],
+    "decoys": ["manger", "cuisiner", "ouvrir"]
+  },
+  "a1-175": {
+    "answer": "lancer",
+    "clues": ["le ballon", "la pierre", "le bras", "loin"],
+    "decoys": ["donner un coup de pied", "attraper", "porter"]
+  },
+  "a1-176": {
+    "answer": "grand",
+    "clues": ["l’éléphant", "la baleine", "la montagne", "le géant"],
+    "decoys": [
+      {
+        "word": "haut",
+        "en": "high",
+        "why": "A mountain is high, but an elephant, a whale and a giant are not called high in French."
+      },
+      "gris",
+      "fort"
+    ]
+  },
+  "a1-177": {
+    "answer": "vert",
+    "clues": ["l’herbe", "la grenouille", "la feuille", "la salade"],
+    "decoys": ["frais", "mouillé", "marron"]
+  },
+  "a1-178": {
+    "answer": "blanc",
+    "clues": ["la neige", "le lait", "le nuage", "les dents"],
+    "decoys": ["froid", "propre", "doux"]
+  },
+  "a1-179": {
+    "answer": "long",
+    "clues": ["le serpent", "la rivière", "les cheveux", "le train"],
+    "decoys": ["rapide", "mince", "mouillé"]
+  },
+  "a1-180": {
+    "answer": "doux",
+    "clues": ["l’oreiller", "la couverture", "le chat", "le lit"],
+    "decoys": ["chaud", "propre", "blanc"]
+  },
   "a2-001": {
     "answer": "les vacances",
     "clues": ["la valise", "la plage", "l’hôtel", "se détendre"],
@@ -1619,6 +2057,750 @@
     "answer": "l’hôtel",
     "clues": ["la chambre", "la réception", "la clé", "la nuit"],
     "decoys": ["l’auberge de jeunesse", "la maison", "l’hôpital"]
+  },
+  "a2-151": {
+    "answer": "le four",
+    "clues": ["cuire", "chaud", "la cuisine", "le pain"],
+    "decoys": ["le frigo", "la boulangerie", "le grille-pain"]
+  },
+  "a2-152": {
+    "answer": "la bouilloire",
+    "clues": ["bouillir", "l’eau", "le thé", "siffler"],
+    "decoys": ["la tasse", "la théière", "la casserole"]
+  },
+  "a2-153": {
+    "answer": "la couverture",
+    "clues": [
+      "chaud",
+      "le lit",
+      "la laine",
+      {
+        "word": "l’hiver",
+        "en": "winter"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "le pull",
+        "why": "A sweater is warm, made of wool and good in winter, but it is not a cover on a bed."
+      },
+      {
+        "word": "l’oreiller",
+        "why": "A pillow is on the bed, but you put your head on it; it does not keep you warm in winter."
+      },
+      {
+        "word": "le drap",
+        "why": "A sheet covers a bed, but it is thin cotton, not warm wool for winter."
+      }
+    ],
+    "why": "A blanket is a warm cover on a bed, often made of wool, that you need in winter."
+  },
+  "a2-154": {
+    "answer": "le rideau",
+    "clues": ["la fenêtre", "fermer", "sombre", "le tissu"],
+    "decoys": ["la porte", "le store", "la nuit"]
+  },
+  "a2-155": {
+    "answer": "le balcon",
+    "clues": ["l’appartement", "dehors", "les fleurs", "la vue"],
+    "decoys": ["le jardin", "la fenêtre", "le toit"]
+  },
+  "a2-156": {
+    "answer": "l’échelle",
+    "clues": ["grimper", "les marches", "haut", "le toit"],
+    "decoys": ["l’escalier", "l’arbre", "l’ascenseur"]
+  },
+  "a2-157": {
+    "answer": "les ciseaux",
+    "clues": ["couper", "le papier", "les cheveux", "tranchant"],
+    "decoys": ["le couteau", "le peigne", "la colle"]
+  },
+  "a2-158": {
+    "answer": "l’enveloppe",
+    "clues": ["la lettre", "le timbre", "l’adresse", "la poste"],
+    "decoys": ["le colis", "la carte postale", "la boîte aux lettres"]
+  },
+  "a2-159": {
+    "answer": "la recette",
+    "clues": ["cuisiner", "les ingrédients", "les étapes", "le livre"],
+    "decoys": ["le menu", "la liste de courses", "le chef"]
+  },
+  "a2-160": {
+    "answer": "la pièce",
+    "clues": ["l’argent", "rond", "le métal", "la poche"],
+    "decoys": ["le billet", "la clé", "la médaille"]
+  },
+  "a2-161": {
+    "answer": "le dictionnaire",
+    "clues": ["les mots", "le sens", "la langue", "l’alphabet"],
+    "decoys": ["le livre", "le professeur", "le traducteur"]
+  },
+  "a2-162": {
+    "answer": "les devoirs",
+    "clues": ["l’école", "le professeur", "le soir", "les exercices"],
+    "decoys": ["la leçon", "l’examen", "la salle de sport"]
+  },
+  "a2-163": {
+    "answer": "l’horaire",
+    "clues": ["le train", "les heures", "l’école", "les cours"],
+    "decoys": ["l’horloge", "le billet", "le calendrier"]
+  },
+  "a2-164": {
+    "answer": "l’ambulance",
+    "clues": ["l’hôpital", "la sirène", "l’accident", "l’urgence"],
+    "decoys": ["la police", "le médecin", "le camion de pompiers"]
+  },
+  "a2-165": {
+    "answer": "le voleur",
+    "clues": ["voler", "la police", "la nuit", "le masque"],
+    "decoys": ["le policier", "l’alarme", "le super-héros"]
+  },
+  "a2-166": {
+    "answer": "le plombier",
+    "clues": ["l’eau", "le tuyau", "la salle de bains", "la fuite"],
+    "decoys": ["l’électricien", "la femme de ménage", "le mécanicien"]
+  },
+  "a2-167": {
+    "answer": "le facteur",
+    "clues": ["les lettres", "le sac", "l’uniforme", "la porte"],
+    "decoys": ["le pilote", "le voisin", "le coursier"]
+  },
+  "a2-168": {
+    "answer": "les jumeaux",
+    "clues": ["les frères", "pareil", "l’anniversaire", "la mère"],
+    "decoys": ["les cousins", "les amis", "les parents"]
+  },
+  "a2-169": {
+    "answer": "la jungle",
+    "clues": ["le singe", "les arbres", "chaud", "la pluie"],
+    "decoys": ["le désert", "le zoo", "la forêt"]
+  },
+  "a2-170": {
+    "answer": "la côte",
+    "clues": ["la mer", "la plage", "la terre", "les vagues"],
+    "decoys": ["l’île", "le port", "la rivière"]
+  },
+  "a2-171": {
+    "answer": "le serpent",
+    "clues": [
+      "long",
+      {
+        "word": "le venin",
+        "en": "venom"
+      },
+      "siffler",
+      "sans pattes"
+    ],
+    "decoys": [
+      {
+        "word": "le ver",
+        "why": "A worm is long and has no legs, but it has no venom and does not hiss."
+      },
+      {
+        "word": "l’araignée",
+        "why": "Some spiders have venom, but they have eight legs and do not hiss."
+      },
+      {
+        "word": "le poisson",
+        "why": "A fish has no legs and can be long, but it does not hiss."
+      }
+    ],
+    "why": "A snake is long, has no legs, hisses and can have venom."
+  },
+  "a2-172": {
+    "answer": "le dauphin",
+    "clues": ["la mer", "intelligent", "sauter", "nager"],
+    "decoys": ["le requin", "la grenouille", "la baleine"]
+  },
+  "a2-173": {
+    "answer": "le hibou",
+    "clues": ["la nuit", "l’oiseau", "les yeux", "sage"],
+    "decoys": ["la chauve-souris", "le perroquet", "le chat"]
+  },
+  "a2-174": {
+    "answer": "le champignon",
+    "clues": ["la forêt", "l’automne", "la soupe", "le poison"],
+    "decoys": ["la baie", "la feuille", "l’oignon"]
+  },
+  "a2-175": {
+    "answer": "la fraise",
+    "clues": ["rouge", "l’été", "la crème", "les graines"],
+    "decoys": ["la cerise", "la tomate", "la glace"]
+  },
+  "a2-176": {
+    "answer": "la farine",
+    "clues": ["blanc", "le pain", "le gâteau", "cuire"],
+    "decoys": ["le sucre", "le four", "le sel"]
+  },
+  "a2-177": {
+    "answer": "la confiture",
+    "clues": ["le fruit", "le sucre", "le pain", "le pot"],
+    "decoys": ["le miel", "le jus", "le beurre"]
+  },
+  "a2-178": {
+    "answer": "la toux",
+    "clues": ["le rhume", "la gorge", "le médecin", "le médicament"],
+    "decoys": ["le mal de tête", "la fièvre", "l’écharpe"]
+  },
+  "a2-179": {
+    "answer": "le médicament",
+    "clues": ["la pharmacie", "le médecin", "malade", "les pilules"],
+    "decoys": ["l’infirmière", "l’hôpital", "les vitamines"]
+  },
+  "a2-180": {
+    "answer": "la barbe",
+    "clues": ["le visage", "les poils", "l’homme", "se raser"],
+    "decoys": ["la moustache", "le rasoir", "les sourcils"]
+  },
+  "a2-181": {
+    "answer": "le collier",
+    "clues": ["le cou", "l’or", "les bijoux", "les perles"],
+    "decoys": ["l’écharpe", "la bague", "les boucles d’oreilles"]
+  },
+  "a2-182": {
+    "answer": "les gants",
+    "clues": ["les mains", "l’hiver", "les doigts", "la paire"],
+    "decoys": ["les chaussettes", "l’écharpe", "les bagues"]
+  },
+  "a2-183": {
+    "answer": "le pyjama",
+    "clues": ["dormir", "le lit", "la nuit", "porter"],
+    "decoys": ["la couverture", "le rêve", "les chaussons"]
+  },
+  "a2-184": {
+    "answer": "le cirque",
+    "clues": ["le clown", "la tente", "les animaux", "l’acrobate"],
+    "decoys": ["le zoo", "le théâtre", "le camping"]
+  },
+  "a2-185": {
+    "answer": "le cerf-volant",
+    "clues": ["le vent", "le ciel", "la ficelle", "voler"],
+    "decoys": ["le ballon", "l’oiseau", "l’avion"]
+  },
+  "a2-186": {
+    "answer": "le ballon",
+    "clues": ["la fête", "l’air", "coloré", "éclater"],
+    "decoys": ["la bulle", "le pneu", "le drapeau"]
+  },
+  "a2-187": {
+    "answer": "le violon",
+    "clues": ["la musique", "les cordes", "l’orchestre", "l’archet"],
+    "decoys": ["la guitare", "le piano", "le tambour"]
+  },
+  "a2-188": {
+    "answer": "la médaille",
+    "clues": ["l’or", "gagner", "le sport", "le cou"],
+    "decoys": ["la coupe", "le collier", "la pièce"]
+  },
+  "a2-189": {
+    "answer": "le stade",
+    "clues": ["le football", "les supporters", "le match", "les sièges"],
+    "decoys": ["le cinéma", "le ballon", "la télévision"]
+  },
+  "a2-190": {
+    "answer": "le casque",
+    "clues": ["la musique", "les oreilles", "écouter", "le téléphone"],
+    "decoys": ["la radio", "les boucles d’oreilles", "le haut-parleur"]
+  },
+  "a2-191": {
+    "answer": "nettoyer",
+    "clues": ["sale", "le savon", "le sol", "la fenêtre"],
+    "decoys": ["peindre", "réparer", "balayer"]
+  },
+  "a2-192": {
+    "answer": "vendre",
+    "clues": ["le magasin", "l’argent", "le prix", "le client"],
+    "decoys": ["acheter", "payer", "emprunter"]
+  },
+  "a2-193": {
+    "answer": "envoyer",
+    "clues": ["la lettre", "l’e-mail", "la poste", "le message"],
+    "decoys": ["écrire", "lire", "recevoir"]
+  },
+  "a2-194": {
+    "answer": "attraper",
+    "clues": ["le ballon", "le poisson", "le bus", "le voleur"],
+    "decoys": ["lancer", "rater", "poursuivre"]
+  },
+  "a2-195": {
+    "answer": "embrasser",
+    "clues": ["l’amour", "les lèvres", "bonne nuit", "la joue"],
+    "decoys": ["faire un câlin", "sourire", "chuchoter"]
+  },
+  "a2-196": {
+    "answer": "crier",
+    "clues": ["fort", "en colère", "la voix", "loin"],
+    "decoys": ["chanter", "chuchoter", "courir"]
+  },
+  "a2-197": {
+    "answer": "sauter",
+    "clues": ["haut", "la grenouille", "le kangourou", "la corde"],
+    "decoys": ["grimper", "nager", "voler"]
+  },
+  "a2-198": {
+    "answer": "inviter",
+    "clues": [
+      "la fête",
+      {
+        "word": "les amis",
+        "en": "friends"
+      },
+      "la carte",
+      "le mariage"
+    ],
+    "decoys": [
+      {
+        "word": "fêter",
+        "why": "You celebrate a wedding or a party with friends, but you do not send a card to celebrate."
+      },
+      {
+        "word": "danser",
+        "why": "Friends dance at a wedding or party, but you do not dance with a card."
+      },
+      {
+        "word": "rendre visite",
+        "why": "Friends visit you, but you do not visit a card or a wedding."
+      }
+    ],
+    "why": "You invite friends to a party or a wedding, maybe with a card."
+  },
+  "a2-199": {
+    "answer": "voler",
+    "clues": [
+      {
+        "word": "le cambrioleur",
+        "en": "burglar"
+      },
+      "l’argent",
+      "la police",
+      "le portefeuille"
+    ],
+    "decoys": [
+      {
+        "word": "perdre",
+        "why": "You can lose money or your wallet, but it is not a burglar who loses it."
+      },
+      {
+        "word": "trouver",
+        "why": "You can find a wallet with money and give it to the police, but that is the opposite of stealing."
+      },
+      {
+        "word": "payer",
+        "why": "You pay money from your wallet, but there is no burglar or police."
+      }
+    ],
+    "why": "A burglar steals money or a wallet, and then the police come."
+  },
+  "a2-200": {
+    "answer": "cuire",
+    "clues": ["le four", "le gâteau", "le pain", "la farine"],
+    "decoys": ["cuisiner", "manger", "acheter"]
+  },
+  "a2-201": {
+    "answer": "riche",
+    "clues": ["l’argent", "la grande maison", "le millionnaire", "la voiture de luxe"],
+    "decoys": ["célèbre", "chanceux", "fier"]
+  },
+  "a2-202": {
+    "answer": "lourd",
+    "clues": ["la valise", "la pierre", "l’éléphant", "porter"],
+    "decoys": ["grand", "fort", "plein"]
+  },
+  "a2-203": {
+    "answer": "tranchant",
+    "clues": ["le couteau", "les ciseaux", "les dents", "couper"],
+    "decoys": ["dangereux", "métallique", "dur"]
+  },
+  "a2-204": {
+    "answer": "épicé",
+    "clues": ["le poivre", "le curry", "piquant", "le piment"],
+    "decoys": ["salé", "délicieux", "rouge"]
+  },
+  "a2-205": {
+    "answer": "assoiffé",
+    "clues": ["l’eau", "boire", "le désert", "sec"],
+    "decoys": ["affamé", "chaud", "fatigué"]
+  },
+  "a2-206": {
+    "answer": "surpris",
+    "clues": ["inattendu", "la fête", "le cadeau", "les yeux grands ouverts"],
+    "decoys": ["content", "effrayé", "enthousiaste"]
+  },
+  "a2-207": {
+    "answer": "drôle",
+    "clues": ["la blague", "rire", "le clown", "la comédie"],
+    "decoys": ["content", "bête", "bruyant"]
+  },
+  "a2-208": {
+    "answer": "paresseux",
+    "clues": ["le canapé", "dormir", "le travail", "le chat"],
+    "decoys": ["fatigué", "confortable", "ennuyé"]
+  },
+  "a2-209": {
+    "answer": "cassé",
+    "clues": ["le verre", "réparer", "la jambe", "le téléphone"],
+    "decoys": ["cher", "sale", "perdu"]
+  },
+  "a2-210": {
+    "answer": "ensoleillé",
+    "clues": ["l’été", "la plage", "les lunettes de soleil", "la météo"],
+    "decoys": ["chaud", "sec", "nuageux"]
+  },
+  "a2-211": {
+    "answer": "la boulangerie",
+    "clues": ["le pain", "le gâteau", "le four", "la farine"],
+    "decoys": ["le supermarché", "la cuisine", "le restaurant"]
+  },
+  "a2-212": {
+    "answer": "le caissier",
+    "clues": ["le supermarché", "l’argent", "le reçu", "la queue"],
+    "decoys": ["le serveur", "le client", "la banque"]
+  },
+  "a2-213": {
+    "answer": "le café",
+    "clues": [
+      {
+        "word": "l’expresso",
+        "en": "espresso"
+      },
+      "le gâteau",
+      "le serveur",
+      "les amis"
+    ],
+    "decoys": [
+      {
+        "word": "la boulangerie",
+        "why": "A bakery sells cake and sometimes an espresso, but there is usually no waiter and no place to sit with friends."
+      },
+      {
+        "word": "la cuisine",
+        "why": "You make an espresso and cake in a kitchen, but there is no waiter."
+      },
+      {
+        "word": "le petit-déjeuner",
+        "why": "Breakfast often means an espresso and maybe cake, but it is a meal, not a place with waiters."
+      }
+    ],
+    "why": "You meet friends in a café, and a waiter brings you an espresso and cake. (In French, le café is both the drink and the place.)"
+  },
+  "a2-214": {
+    "answer": "la librairie",
+    "clues": ["les romans", "les étagères", "acheter", "l’auteur"],
+    "decoys": ["la bibliothèque", "le supermarché", "le kiosque"]
+  },
+  "a2-215": {
+    "answer": "la salle de classe",
+    "clues": ["le tableau", "les pupitres", "les élèves", "le professeur"],
+    "decoys": ["le bureau", "la bibliothèque", "la maternelle"]
+  },
+  "a2-216": {
+    "answer": "le vétérinaire",
+    "clues": ["les animaux", "malade", "la piqûre", "le chien"],
+    "decoys": ["le médecin", "l’infirmière", "l’animalerie"]
+  },
+  "a2-217": {
+    "answer": "le chauffeur",
+    "clues": ["le bus", "le taxi", "le volant", "le permis"],
+    "decoys": ["le passager", "le pilote", "le mécanicien"]
+  },
+  "a2-218": {
+    "answer": "la chauve-souris",
+    "clues": ["la nuit", "les ailes", "la grotte", "la tête en bas"],
+    "decoys": ["le hibou", "l’araignée", "le papillon de nuit"]
+  },
+  "a2-219": {
+    "answer": "le crabe",
+    "clues": ["la mer", "les pinces", "la plage", "de côté"],
+    "decoys": ["le homard", "le coquillage", "la mouette"]
+  },
+  "a2-220": {
+    "answer": "le coucher de soleil",
+    "clues": ["le soir", "le ciel", "rouge", "la plage"],
+    "decoys": ["le lever de soleil", "l’arc-en-ciel", "la lune"]
+  },
+  "a2-221": {
+    "answer": "le brouillard",
+    "clues": ["gris", "épais", "le matin", "le phare"],
+    "decoys": ["la tempête", "le nuage", "la fumée"]
+  },
+  "a2-222": {
+    "answer": "le tonnerre",
+    "clues": ["l’éclair", "l’orage", "fort", "le ciel"],
+    "decoys": ["la pluie", "le vent", "les feux d’artifice"]
+  },
+  "a2-223": {
+    "answer": "le loup",
+    "clues": ["la forêt", "hurler", "la lune", "gris"],
+    "decoys": ["le chien", "le hibou", "le renard"]
+  },
+  "a2-224": {
+    "answer": "le papillon",
+    "clues": ["les ailes", "la fleur", "coloré", "la chenille"],
+    "decoys": ["l’abeille", "l’oiseau", "le papillon de nuit"]
+  },
+  "a2-225": {
+    "answer": "le requin",
+    "clues": ["la mer", "les dents pointues", "l’aileron", "dangereux"],
+    "decoys": ["le dauphin", "le crocodile", "la baleine"]
+  },
+  "a2-226": {
+    "answer": "le chameau",
+    "clues": ["le désert", "la bosse", "monter", "le sable"],
+    "decoys": ["le serpent", "le cheval", "le cactus"]
+  },
+  "a2-227": {
+    "answer": "le perroquet",
+    "clues": ["coloré", "parler", "la cage", "la jungle"],
+    "decoys": ["le canari", "le singe", "le papillon"]
+  },
+  "a2-228": {
+    "answer": "le coup de soleil",
+    "clues": ["la plage", "rouge", "la peau", "l’été"],
+    "decoys": [
+      "le bronzage",
+      {
+        "word": "les boutons",
+        "en": "spots, rash",
+        "why": "Spots can make your skin red, but they come from an allergy or illness, not from the beach."
+      },
+      "la fièvre"
+    ]
+  },
+  "a2-229": {
+    "answer": "le camping",
+    "clues": ["la tente", "le feu de camp", "le sac de couchage", "la forêt"],
+    "decoys": ["le pique-nique", "la randonnée", "le festival"]
+  },
+  "a2-230": {
+    "answer": "le puzzle",
+    "clues": ["les pièces", "l’image", "résoudre", "la patience"],
+    "decoys": ["le jeu", "l’examen", "les échecs"]
+  },
+  "a2-231": {
+    "answer": "la batterie",
+    "clues": ["le téléphone", "charger", "vide", "la télécommande"],
+    "decoys": ["le chargeur", "la prise", "l’électricité"]
+  },
+  "a2-232": {
+    "answer": "le marteau",
+    "clues": ["le clou", "l’outil", "le bois", "frapper"],
+    "decoys": ["la scie", "le tournevis", "la hache"]
+  },
+  "a2-233": {
+    "answer": "la corde",
+    "clues": ["le nœud", "grimper", "le bateau", "épais"],
+    "decoys": ["l’échelle", "la ficelle", "la chaîne"]
+  },
+  "a2-234": {
+    "answer": "la colle",
+    "clues": ["le papier", "collant", "réparer", "le bricolage"],
+    "decoys": ["le scotch", "les ciseaux", "le timbre"]
+  },
+  "a2-235": {
+    "answer": "la crêpe",
+    "clues": ["la farine", "les œufs", "le lait", "retourner"],
+    "decoys": ["le gâteau", "l’omelette", "le pain"]
+  },
+  "a2-236": {
+    "answer": "l’oignon",
+    "clues": ["les larmes", "les couches", "l’odeur", "la soupe"],
+    "decoys": ["l’ail", "le chou", "le piment"]
+  },
+  "a2-237": {
+    "answer": "le pop-corn",
+    "clues": ["le cinéma", "le sel", "le beurre", "croustillant"],
+    "decoys": ["les chips", "les noix", "le pain grillé"]
+  },
+  "a2-238": {
+    "answer": "la ceinture",
+    "clues": ["le pantalon", "le cuir", "la taille", "la boucle"],
+    "decoys": ["la chaussure", "le sac", "la montre"]
+  },
+  "a2-239": {
+    "answer": "la poche",
+    "clues": ["le manteau", "le jean", "la main", "les clés"],
+    "decoys": ["le sac", "le portefeuille", "la manche"]
+  },
+  "a2-240": {
+    "answer": "le timbre",
+    "clues": ["l’enveloppe", "la poste", "la lettre", "collectionner"],
+    "decoys": ["la carte postale", "l’autocollant", "la pièce"]
+  },
+  "a2-241": {
+    "answer": "le sac à dos",
+    "clues": ["les épaules", "la randonnée", "l’école", "les livres"],
+    "decoys": ["la veste", "la trousse", "la bibliothèque"]
+  },
+  "a2-242": {
+    "answer": "le journal intime",
+    "clues": ["le secret", "écrire", "les pages", "le cadenas"],
+    "decoys": ["le livre", "la lettre", "le coffre-fort"]
+  },
+  "a2-243": {
+    "answer": "l’aspirateur",
+    "clues": ["la poussière", "le tapis", "le sol", "le bruit"],
+    "decoys": ["le balai", "la serpillière", "la tondeuse"]
+  },
+  "a2-244": {
+    "answer": "la poubelle",
+    "clues": ["les ordures", "le couvercle", "la cuisine", "l’odeur"],
+    "decoys": ["le frigo", "les toilettes", "la boîte"]
+  },
+  "a2-245": {
+    "answer": "le tapis",
+    "clues": ["le sol", "doux", "le salon", "le motif"],
+    "decoys": ["le canapé", "la couverture", "le carrelage"]
+  },
+  "a2-246": {
+    "answer": "l’adresse",
+    "clues": ["la rue", "le numéro", "l’enveloppe", "la maison"],
+    "decoys": ["la lettre", "le plan", "le facteur"]
+  },
+  "a2-247": {
+    "answer": "l’évier",
+    "clues": ["la cuisine", "le robinet", "la vaisselle", "l’eau"],
+    "decoys": ["la baignoire", "le lave-vaisselle", "le frigo"]
+  },
+  "a2-248": {
+    "answer": "la cerise",
+    "clues": ["rouge", "l’arbre", "petit", "le noyau"],
+    "decoys": ["la fraise", "la pomme", "la tomate"]
+  },
+  "a2-249": {
+    "answer": "la clôture",
+    "clues": ["le jardin", "le bois", "le portail", "le voisin"],
+    "decoys": ["le mur", "la haie", "la porte"]
+  },
+  "a2-250": {
+    "answer": "la carte postale",
+    "clues": ["les vacances", "le timbre", "l’image", "écrire"],
+    "decoys": ["la lettre", "la photo", "le souvenir"]
+  },
+  "a2-251": {
+    "answer": "porter",
+    "clues": ["le sac", "lourd", "les bras", "les courses"],
+    "decoys": ["tenir", "soulever", "acheter"]
+  },
+  "a2-252": {
+    "answer": "monter",
+    "clues": ["le cheval", "le vélo", "la moto", "la selle"],
+    "decoys": ["pousser", "tomber", "s’asseoir"]
+  },
+  "a2-253": {
+    "answer": "frapper",
+    "clues": ["la porte", "le visiteur", "la main", "Entrez !"],
+    "decoys": ["sonner", "entrer", "attendre"]
+  },
+  "a2-254": {
+    "answer": "payer",
+    "clues": ["l’argent", "l’addition", "le caissier", "la carte"],
+    "decoys": ["acheter", "économiser", "emprunter"]
+  },
+  "a2-255": {
+    "answer": "bouillir",
+    "clues": ["l’eau", "la bouilloire", "l’œuf", "chaud"],
+    "decoys": ["cuisiner", "faire frire", "verser"]
+  },
+  "a2-256": {
+    "answer": "sourire",
+    "clues": ["heureux", "la bouche", "la photo", "aimable"],
+    "decoys": ["rire", "faire signe", "embrasser"]
+  },
+  "a2-257": {
+    "answer": "rencontrer",
+    "clues": ["l’ami", "le café", "la poignée de main", "le rendez-vous"],
+    "decoys": ["rendre visite", "appeler", "attendre"]
+  },
+  "a2-258": {
+    "answer": "perdre",
+    "clues": ["le match", "les clés", "le portefeuille", "l’équipe"],
+    "decoys": ["gagner", "oublier", "voler"]
+  },
+  "a2-259": {
+    "answer": "compter",
+    "clues": ["les nombres", "l’argent", "les doigts", "un, deux, trois"],
+    "decoys": ["payer", "calculer", "taper"]
+  },
+  "a2-260": {
+    "answer": "tomber",
+    "clues": ["les feuilles", "la pluie", "la neige", "l’escalier"],
+    "decoys": ["voler", "souffler", "pousser"]
+  },
+  "a2-261": {
+    "answer": "venteux",
+    "clues": ["le cerf-volant", "la tempête", "l’automne", "les vagues"],
+    "decoys": ["froid", "nuageux", "mouillé"]
+  },
+  "a2-262": {
+    "answer": "plein",
+    "clues": ["le bus", "le verre", "le ventre", "l’hôtel"],
+    "decoys": ["bondé", "occupé", "rond"]
+  },
+  "a2-263": {
+    "answer": "aimable",
+    "clues": ["le sourire", "le voisin", "aider", "bonjour"],
+    "decoys": ["poli", "heureux", "drôle"]
+  },
+  "a2-264": {
+    "answer": "confortable",
+    "clues": ["le canapé", "le lit", "les chaussons", "le fauteuil"],
+    "decoys": ["chaud", "cher", "fatigué"]
+  },
+  "a2-265": {
+    "answer": "prudent",
+    "clues": ["la glace", "le couteau", "la circulation", "lentement"],
+    "decoys": ["dangereux", "lent", "nerveux"]
+  },
+  "a2-266": {
+    "answer": "acide",
+    "clues": ["le citron", "le vinaigre", "la pomme verte", "le lait"],
+    "decoys": ["sucré", "frais", "amer"]
+  },
+  "a2-267": {
+    "answer": "frais",
+    "clues": ["le pain", "le poisson", "l’air", "les légumes"],
+    "decoys": ["propre", "sain", "chaud"]
+  },
+  "a2-268": {
+    "answer": {
+      "word": "impatient",
+      "en": "excited, can't wait"
+    },
+    "clues": ["l’anniversaire", "les cadeaux", "les vacances", "ne pas pouvoir dormir"],
+    "decoys": ["heureux", "nerveux", "surpris"],
+    "why": "Children can't wait for a birthday, presents or a holiday, and can't sleep. (French says impatient here; excité sounds odd.)"
+  },
+  "a2-269": {
+    "answer": "profond",
+    "clues": ["la mer", "le lac", "le trou", "le plongeur"],
+    "decoys": ["mouillé", "sombre", "froid"]
+  },
+  "a2-270": {
+    "answer": "en retard",
+    "clues": [
+      "l’embouteillage",
+      {
+        "word": "la panne",
+        "en": "breakdown"
+      },
+      "l’horloge",
+      "désolé"
+    ],
+    "decoys": [
+      {
+        "word": "en colère",
+        "why": "A traffic jam and a breakdown can make you angry, but you don't say \"Sorry\" for being angry."
+      },
+      {
+        "word": "lent",
+        "why": "Traffic in a jam is slow and a broken-down car doesn't move, but you don't apologise for slow traffic."
+      },
+      {
+        "word": "nerveux",
+        "why": "A traffic jam and a clock that runs on make you nervous, but nervous is not why you say \"Sorry\"."
+      }
+    ],
+    "why": "A traffic jam or a breakdown makes you late; you look at the clock and say \"Sorry\". (\"Delay\" is le retard, too close to en retard.)"
   },
   "b1-001": {
     "answer": "l’entretien",
@@ -2863,5 +4045,1028 @@
     "answer": "l’échéance",
     "clues": ["la date", "finir", "en retard", "le projet"],
     "decoys": ["le rendez-vous", "le calendrier", "le retard"]
+  },
+  "b1-201": {
+    "answer": "le reçu",
+    "clues": ["le magasin", "le papier", "la preuve", "rendre"],
+    "decoys": ["le billet", "le sac", "la garantie"]
+  },
+  "b1-202": {
+    "answer": "le remboursement",
+    "clues": ["récupérer son argent", "le magasin", "la réclamation", "cassé"],
+    "decoys": ["la réduction", "le reçu", "la réparation"]
+  },
+  "b1-203": {
+    "answer": "la bonne affaire",
+    "clues": [
+      "pas cher",
+      "le marché",
+      "le prix",
+      {
+        "word": "économiser",
+        "en": "save money"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "la réduction",
+        "why": "A discount makes the price lower and saves you money, but it is the lower price, not the thing you bought."
+      },
+      {
+        "word": "les soldes",
+        "why": "The sales have cheap prices and save you money, but they are the event, not the thing you bought."
+      },
+      {
+        "word": "le souvenir",
+        "why": "You buy a souvenir at a market for a price, but it is often not cheap and you rarely save money on it."
+      }
+    ],
+    "why": "A bargain is something you buy at a good price, cheap, often at a market: you save money."
+  },
+  "b1-204": {
+    "answer": "l’économie",
+    "clues": ["le pays", "la croissance", "la crise", "le commerce"],
+    "decoys": ["le budget", "la population", "le marché"]
+  },
+  "b1-205": {
+    "answer": "la récolte",
+    "clues": ["l’automne", "l’agriculteur", "le champ", "le blé"],
+    "decoys": ["le tracteur", "le pain", "le village"]
+  },
+  "b1-206": {
+    "answer": "l’ouragan",
+    "clues": ["le vent fort", "l’océan", "les dégâts", "tropical"],
+    "decoys": ["le tremblement de terre", "la vague", "l’inondation"]
+  },
+  "b1-207": {
+    "answer": "le glacier",
+    "clues": ["la glace", "la montagne", "fondre", "lent"],
+    "decoys": ["la neige", "l’iceberg", "l’avalanche"]
+  },
+  "b1-208": {
+    "answer": "l’oxygène",
+    "clues": ["l’air", "respirer", "les plantes", "le gaz"],
+    "decoys": ["la fumée", "l’eau", "le vent"]
+  },
+  "b1-209": {
+    "answer": "la gravité",
+    "clues": ["tomber", "le poids", "la Terre", "attirer"],
+    "decoys": ["l’aimant", "le vent", "la balance"]
+  },
+  "b1-210": {
+    "answer": "le télescope",
+    "clues": ["les étoiles", "les planètes", "la lentille", "loin"],
+    "decoys": ["les jumelles", "l’appareil photo", "l’astronaute"]
+  },
+  "b1-211": {
+    "answer": "le satellite",
+    "clues": ["l’orbite", "l’espace", "le signal", "la télévision"],
+    "decoys": ["la fusée", "la lune", "l’antenne"]
+  },
+  "b1-212": {
+    "answer": "le laboratoire",
+    "clues": [
+      "le scientifique",
+      "l’expérience",
+      "les produits chimiques",
+      "la blouse blanche"
+    ],
+    "decoys": ["l’hôpital", "l’usine", "l’université"]
+  },
+  "b1-213": {
+    "answer": "le chirurgien",
+    "clues": ["l’opération", "l’hôpital", "le couteau", "le médecin"],
+    "decoys": ["l’infirmière", "le boucher", "le dentiste"]
+  },
+  "b1-214": {
+    "answer": "le symptôme",
+    "clues": ["la fièvre", "la toux", "le signe", "la maladie"],
+    "decoys": ["le médicament", "le virus", "le diagnostic"]
+  },
+  "b1-215": {
+    "answer": "la thérapie",
+    "clues": ["parler", "les problèmes", "les séances", "guérir"],
+    "decoys": ["le conseil", "la réunion", "le médicament"]
+  },
+  "b1-216": {
+    "answer": "le deuil",
+    "clues": ["la mort", "les larmes", "la perte", "l’enterrement"],
+    "decoys": ["le regret", "le cimetière", "la douleur"]
+  },
+  "b1-217": {
+    "answer": "la confiance",
+    "clues": ["croire", "l’amitié", "la promesse", "perdre"],
+    "decoys": ["l’espoir", "l’amour", "la loyauté"]
+  },
+  "b1-218": {
+    "answer": "le proverbe",
+    "clues": ["sage", "vieux", "le dicton", "la grand-mère"],
+    "decoys": ["le conseil", "le conte de fées", "la blague"]
+  },
+  "b1-219": {
+    "answer": "le scandale",
+    "clues": ["l’homme politique", "le secret", "le journal", "la honte"],
+    "decoys": ["l’interview", "l’élection", "le mensonge"]
+  },
+  "b1-220": {
+    "answer": "la campagne",
+    "clues": ["l’élection", "les affiches", "les discours", "les mois"],
+    "decoys": ["la publicité", "la conférence", "le débat"]
+  },
+  "b1-221": {
+    "answer": "le propriétaire",
+    "clues": [
+      "le loyer",
+      "l’appartement",
+      "le locataire",
+      {
+        "word": "le contrat",
+        "en": "rental contract"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "le voisin",
+        "why": "Your neighbour lives next to your flat, but does not own it, take rent or sign a contract with you."
+      },
+      {
+        "word": "l’agent immobilier",
+        "why": "An estate agent helps you find a flat to rent and prepares the contract, but is not the owner who gets the rent."
+      },
+      {
+        "word": "la banque",
+        "why": "You pay a bank every month for a flat, but the bank is not the owner a tenant pays rent to."
+      }
+    ],
+    "why": "The landlord owns the flat; the tenant signs a rental contract and pays him rent."
+  },
+  "b1-222": {
+    "answer": "le maire",
+    "clues": ["la ville", "l’hôtel de ville", "élu", "local"],
+    "decoys": ["le président", "la police", "le citoyen"]
+  },
+  "b1-223": {
+    "answer": "le citoyen",
+    "clues": ["le passeport", "voter", "le pays", "les droits"],
+    "decoys": ["le touriste", "le réfugié", "l’homme politique"]
+  },
+  "b1-224": {
+    "answer": "le visa",
+    "clues": ["le passeport", "l’ambassade", "le tampon", "l’étranger"],
+    "decoys": ["le billet", "la frontière", "la carte postale"]
+  },
+  "b1-225": {
+    "answer": "l’ambassade",
+    "clues": ["l’ambassadeur", "le drapeau", "le visa", "étranger"],
+    "decoys": ["la frontière", "l’hôtel", "l’aéroport"]
+  },
+  "b1-226": {
+    "answer": "le trésor",
+    "clues": ["l’or", "le pirate", "caché", "la carte"],
+    "decoys": ["l’île", "le navire", "le secret"]
+  },
+  "b1-227": {
+    "answer": "le héros",
+    "clues": ["sauver", "le courage", "admirer", "l’histoire"],
+    "decoys": ["le soldat", "la célébrité", "la victime"]
+  },
+  "b1-228": {
+    "answer": "le monument",
+    "clues": ["la statue", "la place", "se souvenir", "l’histoire"],
+    "decoys": ["le musée", "la fontaine", "la tombe"]
+  },
+  "b1-229": {
+    "answer": "l’empire",
+    "clues": ["l’empereur", "les colonies", "conquérir", "le pouvoir"],
+    "decoys": ["le royaume", "l’armée", "le palais"]
+  },
+  "b1-230": {
+    "answer": "la révolution",
+    "clues": ["le roi", "le peuple", "le changement", "renverser"],
+    "decoys": ["la réforme", "la manifestation", "la guerre"]
+  },
+  "b1-231": {
+    "answer": "la découverte",
+    "clues": ["trouver", "nouveau", "inconnu", "l’île"],
+    "decoys": ["l’invention", "les vacances", "le trésor"]
+  },
+  "b1-232": {
+    "answer": "l’explorateur",
+    "clues": ["la carte", "la jungle", "l’inconnu", "l’expédition"],
+    "decoys": ["le touriste", "le guide", "le soldat"]
+  },
+  "b1-233": {
+    "answer": "l’accent",
+    "clues": ["la prononciation", "la région", "étranger", "parler"],
+    "decoys": ["le dialecte", "la langue", "la voix"]
+  },
+  "b1-234": {
+    "answer": "le vocabulaire",
+    "clues": ["les mots", "apprendre", "le dictionnaire", "la liste"],
+    "decoys": ["la grammaire", "l’orthographe", "l’alphabet"]
+  },
+  "b1-235": {
+    "answer": "la dissertation",
+    "clues": ["l’étudiant", "le sujet", "écrire", "les pages"],
+    "decoys": ["le roman", "la recherche", "l’examen"]
+  },
+  "b1-236": {
+    "answer": "la conférence",
+    "clues": ["le professeur", "l’université", "l’amphithéâtre", "les notes"],
+    "decoys": ["la leçon", "le concert", "la bibliothèque"]
+  },
+  "b1-237": {
+    "answer": "les sous-titres",
+    "clues": ["le film", "étranger", "lire", "l’écran"],
+    "decoys": ["le traducteur", "le cinéma", "la bande-annonce"]
+  },
+  "b1-238": {
+    "answer": "la promotion",
+    "clues": ["le patron", "le salaire", "supérieur", "le poste"],
+    "decoys": ["la prime", "la carrière", "l’augmentation"]
+  },
+  "b1-239": {
+    "answer": "le piéton",
+    "clues": ["marcher", "le passage clouté", "la rue", "la circulation"],
+    "decoys": ["le conducteur", "le cycliste", "le feu rouge"]
+  },
+  "b1-240": {
+    "answer": "le carburant",
+    "clues": ["l’essence", "le moteur", "le réservoir", "brûler"],
+    "decoys": ["le pétrole", "le feu", "la voiture"]
+  },
+  "b1-241": {
+    "answer": "le plastique",
+    "clues": ["la bouteille", "le sac", "l’océan", "recycler"],
+    "decoys": ["le verre", "les déchets", "le papier"]
+  },
+  "b1-242": {
+    "answer": "le végétarien",
+    "clues": ["la viande", "les légumes", "les animaux", "le choix"],
+    "decoys": ["le boucher", "l’agriculteur", "le régime"]
+  },
+  "b1-243": {
+    "answer": "l’ingrédient",
+    "clues": ["la recette", "la farine", "la liste", "mélanger"],
+    "decoys": ["le plat", "la cuillère", "le gâteau"]
+  },
+  "b1-244": {
+    "answer": "la dépendance",
+    "clues": ["fumer", "l’alcool", "la clinique", "ne pas pouvoir arrêter"],
+    "decoys": ["l’habitude", "la maladie", "la fête"]
+  },
+  "b1-245": {
+    "answer": "le cauchemar",
+    "clues": ["dormir", "effrayant", "le rêve", "se réveiller"],
+    "decoys": ["le fantôme", "le réveil", "le film d’horreur"]
+  },
+  "b1-246": {
+    "answer": "la légende",
+    "clues": ["l’histoire", "le héros", "le dragon", "ancien"],
+    "decoys": ["le roman", "le musée", "le château"]
+  },
+  "b1-247": {
+    "answer": "l’épisode",
+    "clues": ["la série", "la télé", "la saison", "la semaine prochaine"],
+    "decoys": ["le film", "la chaîne", "la publicité"]
+  },
+  "b1-248": {
+    "answer": "la vie privée",
+    "clues": ["personnel", "les données", "les rideaux", "seul"],
+    "decoys": ["le secret", "la solitude", "le mot de passe"]
+  },
+  "b1-249": {
+    "answer": "le pirate informatique",
+    "clues": ["l’ordinateur", "le mot de passe", "les données", "s’introduire"],
+    "decoys": ["le programmeur", "le cambrioleur", "le virus"]
+  },
+  "b1-250": {
+    "answer": "le robot",
+    "clues": ["la machine", "l’usine", "le métal", "le programme"],
+    "decoys": ["l’ordinateur", "la voiture", "l’ouvrier"]
+  },
+  "b1-251": {
+    "answer": "hériter",
+    "clues": ["le testament", "les grands-parents", "la maison", "la mort"],
+    "decoys": ["acheter", "regretter", "vendre"]
+  },
+  "b1-252": {
+    "answer": "faire un don",
+    "clues": ["l’association caritative", "l’argent", "le sang", "aider"],
+    "decoys": ["prêter", "dépenser", "faire du bénévolat"]
+  },
+  "b1-253": {
+    "answer": "avertir",
+    "clues": ["le danger", "le panneau", "l’alarme", "prudent"],
+    "decoys": ["protéger", "effrayer", "empêcher"]
+  },
+  "b1-254": {
+    "answer": "refuser",
+    "clues": ["non", "l’offre", "l’invitation", "l’emploi"],
+    "decoys": ["accepter", "ignorer", "annuler"]
+  },
+  "b1-255": {
+    "answer": "annuler",
+    "clues": ["le vol", "la réunion", "la réservation", "décommander"],
+    "decoys": ["reporter", "réserver", "confirmer"]
+  },
+  "b1-256": {
+    "answer": "reporter",
+    "clues": ["plus tard", "la réunion", "le retard", "la date"],
+    "decoys": ["annuler", "attendre", "oublier"]
+  },
+  "b1-257": {
+    "answer": "livrer",
+    "clues": ["le colis", "la pizza", "la porte", "le coursier"],
+    "decoys": ["commander", "envoyer", "frapper"]
+  },
+  "b1-258": {
+    "answer": "supprimer",
+    "clues": ["le fichier", "l’ordinateur", "le message", "la corbeille"],
+    "decoys": ["enregistrer", "envoyer", "imprimer"]
+  },
+  "b1-259": {
+    "answer": "résoudre",
+    "clues": ["le problème", "l’énigme", "la réponse", "les mathématiques"],
+    "decoys": ["deviner", "expliquer", "étudier"]
+  },
+  "b1-260": {
+    "answer": "faire semblant",
+    "clues": ["l’acteur", "jouer un rôle", "faux", "les enfants"],
+    "decoys": [
+      "mentir",
+      "copier",
+      {
+        "word": "monter sur scène",
+        "en": "go on stage",
+        "why": "An actor goes on stage to perform, but children on a stage are not making something fake look real."
+      }
+    ]
+  },
+  "b1-261": {
+    "answer": "encourager",
+    "clues": ["soutenir", "l’entraîneur", "essayer", "la confiance"],
+    "decoys": ["féliciter", "enseigner", "pousser"]
+  },
+  "b1-262": {
+    "answer": "critiquer",
+    "clues": ["négatif", "les erreurs", "l’avis", "le journaliste"],
+    "decoys": ["se plaindre", "féliciter", "corriger"]
+  },
+  "b1-263": {
+    "answer": "devoir",
+    "clues": ["la dette", "l’argent", "emprunter", "rembourser"],
+    "decoys": ["prêter", "gagner", "dépenser"]
+  },
+  "b1-264": {
+    "answer": "émigrer",
+    "clues": ["partir", "le pays", "la nouvelle vie", "à l’étranger"],
+    "decoys": ["voyager", "s’enfuir", "déménager"]
+  },
+  "b1-265": {
+    "answer": "démissionner",
+    "clues": ["le travail", "partir", "la lettre", "le patron"],
+    "decoys": ["licencier", "prendre sa retraite", "postuler"]
+  },
+  "b1-266": {
+    "answer": "fragile",
+    "clues": ["le verre", "casser", "prudent", "le colis"],
+    "decoys": ["lourd", "cher", "tranchant"]
+  },
+  "b1-267": {
+    "answer": "obligatoire",
+    "clues": ["la loi", "l’école", "devoir", "la règle"],
+    "decoys": ["important", "sévère", "illégal"]
+  },
+  "b1-268": {
+    "answer": "rare",
+    "clues": ["inhabituel", "le diamant", "l’animal", "peu"],
+    "decoys": ["cher", "petit", "précieux"]
+  },
+  "b1-269": {
+    "answer": "toxique",
+    "clues": [
+      {
+        "word": "la plante",
+        "en": "plant"
+      },
+      "le champignon",
+      "le danger",
+      "tuer"
+    ],
+    "decoys": [
+      {
+        "word": "agressif",
+        "why": "An aggressive animal is a danger and can kill, but a plant or a mushroom is never aggressive; it is the poison that kills."
+      },
+      {
+        "word": "sauvage",
+        "why": "A plant and a mushroom can be wild, but wild does not mean it can kill you."
+      },
+      {
+        "word": "tranchant",
+        "why": "Sharp things are a danger and can kill, but mushrooms are not sharp."
+      }
+    ],
+    "why": "Some plants and mushrooms are poisonous: they are a danger and can kill you. (For snakes French says venimeux.)"
+  },
+  "b1-270": {
+    "answer": "menacé",
+    "clues": ["l’espèce", "disparu", "protéger", "le panda"],
+    "decoys": ["rare", "sauvage", "mignon"]
+  },
+  "b1-271": {
+    "answer": "ponctuel",
+    "clues": ["l’heure", "en retard", "l’horloge", "le train"],
+    "decoys": ["en avance", "lent", "fiable"]
+  },
+  "b1-272": {
+    "answer": "sensible",
+    "clues": ["la peau", "les sentiments", "pleurer", "facilement"],
+    "decoys": ["émotif", "doux", "timide"]
+  },
+  "b1-273": {
+    "answer": "honteux",
+    "clues": ["coupable", "mauvais", "se cacher", "le visage rouge"],
+    "decoys": ["gêné", "en colère", "effrayé"]
+  },
+  "b1-274": {
+    "answer": "confus",
+    "clues": ["comprendre", "perdu", "les questions", "mélangé"],
+    "decoys": ["curieux", "fatigué", "nerveux"]
+  },
+  "b1-275": {
+    "answer": "méfiant",
+    "clues": ["la police", "le doute", "étrange", "la confiance"],
+    "decoys": ["curieux", "effrayé", "prudent"]
+  },
+  "b1-276": {
+    "answer": "loyal",
+    "clues": ["le chien", "l’ami", "fidèle", "toujours"],
+    "decoys": ["amical", "honnête", "fiable"]
+  },
+  "b1-277": {
+    "answer": "âgé",
+    "clues": [
+      "les grands-parents",
+      "la retraite",
+      "la canne",
+      {
+        "word": "les cheveux blancs",
+        "en": "white hair"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "retraité",
+        "why": "Retired people get a pension and can be grandparents, but you can retire young, before your hair is white."
+      },
+      {
+        "word": "malade",
+        "why": "Elderly people can be sick and need a walking stick, but sick is not about age."
+      },
+      {
+        "word": "sage",
+        "why": "Grandparents with white hair can be wise, but wise is not about pensions and sticks."
+      }
+    ],
+    "why": "Elderly people are of advanced age, like grandparents with white hair, a pension and a walking stick."
+  },
+  "b1-278": {
+    "answer": {
+      "word": "couramment",
+      "en": "fluently (French uses an adverb: parler couramment)"
+    },
+    "clues": ["la langue", "parler", "facilement", "natif"],
+    "decoys": ["bilingue", "intelligent", "fort"],
+    "why": "If you speak a language fluently, you speak it easily, almost like a native."
+  },
+  "b1-279": {
+    "answer": "rural",
+    "clues": ["le village", "la ferme", "la campagne", "les champs"],
+    "decoys": ["calme", "traditionnel", "vert"]
+  },
+  "b1-280": {
+    "answer": "sans-abri",
+    "clues": ["la rue", "la pauvreté", "le foyer", "dormir dehors"],
+    "decoys": ["pauvre", "seul", "affamé"]
+  },
+  "b1-281": {
+    "answer": "l’inflation",
+    "clues": ["les prix", "augmenter", "les économies", "la valeur"],
+    "decoys": ["l’impôt", "le salaire", "le bénéfice"]
+  },
+  "b1-282": {
+    "answer": "l’égalité",
+    "clues": ["les droits", "les femmes", "pareil", "le salaire"],
+    "decoys": ["la liberté", "la démocratie", "le respect"]
+  },
+  "b1-283": {
+    "answer": "le podcast",
+    "clues": ["l’épisode", "le casque", "télécharger", "écouter"],
+    "decoys": ["la radio", "la série", "le livre audio"]
+  },
+  "b1-284": {
+    "answer": "le magazine",
+    "clues": ["les pages", "mensuel", "la mode", "l’abonnement"],
+    "decoys": ["le journal", "le catalogue", "le calendrier"]
+  },
+  "b1-285": {
+    "answer": "l’ordonnance",
+    "clues": ["le médecin", "la pharmacie", "le médicament", "les antibiotiques"],
+    "decoys": ["le diagnostic", "le comprimé", "l’infirmière"]
+  },
+  "b1-286": {
+    "answer": "l’infection",
+    "clues": ["les bactéries", "la fièvre", "les antibiotiques", "la plaie"],
+    "decoys": ["la grippe", "le vaccin", "la cicatrice"]
+  },
+  "b1-287": {
+    "answer": "la canicule",
+    "clues": ["l’été", "la température", "la climatisation", "la sueur"],
+    "decoys": ["la sécheresse", "la fièvre", "le sauna"]
+  },
+  "b1-288": {
+    "answer": "l’extinction",
+    "clues": ["les dinosaures", "l’espèce", "pour toujours", "menacé"],
+    "decoys": ["l’évolution", "la pollution", "le fossile"]
+  },
+  "b1-289": {
+    "answer": "le microscope",
+    "clues": ["petit", "la lentille", "le laboratoire", "les cellules"],
+    "decoys": ["le télescope", "les lunettes", "l’appareil photo"]
+  },
+  "b1-290": {
+    "answer": "l’évolution",
+    "clues": ["Darwin", "l’espèce", "le changement", "des millions d’années"],
+    "decoys": ["l’histoire", "l’extinction", "la révolution"]
+  },
+  "b1-291": {
+    "answer": "le directeur",
+    "clues": ["l’équipe", "le bureau", "les décisions", "le salaire"],
+    "decoys": ["le collègue", "le président", "l’entraîneur"]
+  },
+  "b1-292": {
+    "answer": "le stage",
+    "clues": ["l’étudiant", "l’expérience", "l’entreprise", "non payé"],
+    "decoys": ["l’emploi", "la bourse", "le cours"]
+  },
+  "b1-293": {
+    "answer": "l’avocat",
+    "clues": ["le tribunal", "le client", "le contrat", "le conseil"],
+    "decoys": ["le juge", "le comptable", "l’agent immobilier"]
+  },
+  "b1-294": {
+    "answer": "le pollen",
+    "clues": ["le printemps", "les fleurs", "les abeilles", "l’allergie"],
+    "decoys": ["le miel", "la graine", "le parfum"]
+  },
+  "b1-295": {
+    "answer": "le cambrioleur",
+    "clues": ["la fenêtre", "la nuit", "voler", "l’alarme"],
+    "decoys": ["le pirate informatique", "le vigile", "le pickpocket"]
+  },
+  "b1-296": {
+    "answer": "le décalage horaire",
+    "clues": [
+      "le vol",
+      {
+        "word": "l’autre bout du monde",
+        "en": "the other side of the world"
+      },
+      "fatigué",
+      "le sommeil"
+    ],
+    "decoys": [
+      {
+        "word": "l’insomnie",
+        "why": "With insomnia you are tired and can't sleep, but it doesn't come from a flight to the other side of the world."
+      },
+      {
+        "word": "le retard",
+        "why": "A delay makes a flight late, but it doesn't change your body clock or your sleep."
+      },
+      {
+        "word": "le stress",
+        "why": "Stress makes you tired and you sleep badly, but it doesn't come from a flight to the other side of the world."
+      }
+    ],
+    "why": "After a long flight to the other side of the world you get jet lag: you are tired and can't sleep at the right time."
+  },
+  "b1-297": {
+    "answer": "la réservation",
+    "clues": ["l’hôtel", "la table", "le restaurant", "le nom"],
+    "decoys": ["la carte", "le reçu", "l’invitation"]
+  },
+  "b1-298": {
+    "answer": "la destination",
+    "clues": ["le voyage", "arriver", "le billet", "la carte"],
+    "decoys": ["le départ", "la frontière", "le passeport"]
+  },
+  "b1-299": {
+    "answer": "l’auberge de jeunesse",
+    "clues": ["pas cher", "les jeunes voyageurs", "les lits superposés", "le dortoir"],
+    "decoys": ["le camping", "la prison", "l’internat"]
+  },
+  "b1-300": {
+    "answer": "l’espoir",
+    "clues": ["l’avenir", "le souhait", "croire", "meilleur"],
+    "decoys": ["le rêve", "la confiance", "l’ambition"]
+  },
+  "b1-301": {
+    "answer": "la curiosité",
+    "clues": ["les questions", "pourquoi", "explorer", "les enfants"],
+    "decoys": ["le savoir", "l’enfance", "la recherche"]
+  },
+  "b1-302": {
+    "answer": "le smartphone",
+    "clues": ["les applis", "l’écran tactile", "le chargeur", "la poche"],
+    "decoys": ["l’ordinateur", "l’appareil photo", "le portefeuille"]
+  },
+  "b1-303": {
+    "answer": "le certificat",
+    "clues": ["le cours", "réussi", "le papier", "la signature"],
+    "decoys": ["le diplôme", "le contrat", "le reçu"]
+  },
+  "b1-304": {
+    "answer": "le professeur particulier",
+    "clues": [
+      "les cours",
+      {
+        "word": "à domicile",
+        "en": "at home"
+      },
+      "l’élève",
+      "aider"
+    ],
+    "decoys": [
+      {
+        "word": "l’entraîneur",
+        "why": "A coach gives lessons and helps, but in a sport, not with schoolwork."
+      },
+      {
+        "word": "le camarade de classe",
+        "why": "A classmate is a student like you and can help, but doesn't give lessons."
+      },
+      {
+        "word": "la baby-sitter",
+        "why": "A babysitter helps at home, but looks after children and doesn't give lessons."
+      }
+    ],
+    "why": "A tutor gives lessons at home to one student and helps with schoolwork. (\"Private\" is particulier, already in the answer.)"
+  },
+  "b1-305": {
+    "answer": "le rendez-vous",
+    "clues": ["le médecin", "l’heure", "l’agenda", "le dentiste"],
+    "decoys": ["la date limite", "l’entretien", "la salle d’attente"]
+  },
+  "b1-306": {
+    "answer": "l’invitation",
+    "clues": ["la fête", "la carte", "l’invité", "le mariage"],
+    "decoys": ["le cadeau", "le billet", "le menu"]
+  },
+  "b1-307": {
+    "answer": "la réclamation",
+    "clues": ["le client", "en colère", "le responsable", "le problème"],
+    "decoys": ["la dispute", "le remboursement", "les excuses"]
+  },
+  "b1-308": {
+    "answer": "la cérémonie",
+    "clues": ["le mariage", "le discours", "officiel", "les invités"],
+    "decoys": ["la fête", "la conférence", "la réception"]
+  },
+  "b1-309": {
+    "answer": "le risque",
+    "clues": ["le danger", "la chance", "l’assurance", "l’investissement"],
+    "decoys": ["l’accident", "l’occasion", "l’aventure"]
+  },
+  "b1-310": {
+    "answer": "le but",
+    "clues": ["le football", "le filet", "marquer", "acclamer"],
+    "decoys": ["le match", "le point", "le panier"]
+  },
+  "b1-311": {
+    "answer": "la solution",
+    "clues": ["le problème", "l’idée", "trouver", "les mathématiques"],
+    "decoys": ["la question", "l’erreur", "la formule"]
+  },
+  "b1-312": {
+    "answer": "le traducteur",
+    "clues": ["les langues", "le dictionnaire", "le livre", "étranger"],
+    "decoys": ["l’auteur", "le touriste", "le bibliothécaire"]
+  },
+  "b1-313": {
+    "answer": "la monnaie",
+    "clues": ["l’euro", "le dollar", "le change", "les pièces"],
+    "decoys": ["la banque", "le prix", "le salaire"]
+  },
+  "b1-314": {
+    "answer": "la vitamine",
+    "clues": ["les fruits", "le comprimé", "la santé", "les légumes"],
+    "decoys": ["le médicament", "la protéine", "le sucre"]
+  },
+  "b1-315": {
+    "answer": "le mariage",
+    "clues": [
+      {
+        "word": "l’époux",
+        "en": "husband, spouse"
+      },
+      "la femme",
+      "la bague",
+      "ensemble"
+    ],
+    "decoys": [
+      {
+        "word": "le divorce",
+        "why": "A divorce is about a husband and wife, but it ends with them no longer together."
+      },
+      {
+        "word": "les fiançailles",
+        "why": "An engagement comes with a ring and a couple stays together, but they are not husband and wife yet."
+      },
+      {
+        "word": "l’amitié",
+        "why": "Friends stay together, but they are not husband and wife and don't wear rings."
+      }
+    ],
+    "why": "A marriage is when a husband and wife live together, often wearing a ring. (Le mari is too close to le mariage, so the clue is l’époux.)"
+  },
+  "b1-316": {
+    "answer": "la récompense",
+    "clues": ["le prix", "la prime", "les compliments", "le travail acharné"],
+    "decoys": ["le salaire", "la médaille", "le pourboire"]
+  },
+  "b1-317": {
+    "answer": "le paysage",
+    "clues": ["la peinture", "les montagnes", "la vue", "la campagne"],
+    "decoys": ["le portrait", "la carte", "la carte postale"]
+  },
+  "b1-318": {
+    "answer": "le locataire",
+    "clues": ["le loyer", "l’appartement", "le propriétaire", "le contrat"],
+    "decoys": [
+      {
+        "word": "l’acheteur",
+        "en": "buyer",
+        "why": "A buyer gets a flat and signs a contract, but then owns it, pays no rent and has no landlord."
+      },
+      "le voisin",
+      "le colocataire"
+    ]
+  },
+  "b1-319": {
+    "answer": "le diagnostic",
+    "clues": ["le médecin", "le symptôme", "la maladie", "l’analyse"],
+    "decoys": ["l’ordonnance", "la thérapie", "le bilan de santé"]
+  },
+  "b1-320": {
+    "answer": "la circulation",
+    "clues": ["l’heure de pointe", "les voitures", "les piétons", "le bruit"],
+    "decoys": ["la pollution", "la route", "la foule"]
+  },
+  "b1-321": {
+    "answer": "la banlieue",
+    "clues": ["la ville", "le bord", "les maisons", "le trajet"],
+    "decoys": ["le village", "le quartier", "l’aéroport"]
+  },
+  "b1-322": {
+    "answer": "le gratte-ciel",
+    "clues": ["haut", "le bureau", "la ville", "les étages"],
+    "decoys": ["la tour", "le phare", "l’hôtel"]
+  },
+  "b1-323": {
+    "answer": "la croisière",
+    "clues": ["le navire", "la mer", "les passagers", "les vacances"],
+    "decoys": ["le ferry", "la plage", "le vol"]
+  },
+  "b1-324": {
+    "answer": "le pourboire",
+    "clues": ["le serveur", "en plus", "l’argent", "le service"],
+    "decoys": ["l’addition", "le salaire", "la réduction"]
+  },
+  "b1-325": {
+    "answer": "l’espion",
+    "clues": ["le secret", "l’ennemi", "le déguisement", "les informations"],
+    "decoys": ["le détective", "le soldat", "le pirate informatique"]
+  },
+  "b1-326": {
+    "answer": "la chorale",
+    "clues": ["chanter", "les voix", "le chef de chœur", "le concert"],
+    "decoys": ["l’orchestre", "le groupe", "le public"]
+  },
+  "b1-327": {
+    "answer": "le poème",
+    "clues": ["la rime", "le poète", "les strophes", "les vers"],
+    "decoys": ["la chanson", "le proverbe", "le roman"]
+  },
+  "b1-328": {
+    "answer": "le tsunami",
+    "clues": ["la vague", "le tremblement de terre", "la côte", "l’alerte"],
+    "decoys": ["l’inondation", "l’ouragan", "le surf"]
+  },
+  "b1-329": {
+    "answer": "le panneau solaire",
+    "clues": ["le soleil", "le toit", "l’énergie", "l’électricité"],
+    "decoys": ["l’éolienne", "la batterie", "la serre"]
+  },
+  "b1-330": {
+    "answer": "la marque",
+    "clues": ["le logo", "le produit", "célèbre", "l’entreprise"],
+    "decoys": ["la publicité", "la célébrité", "l’usine"]
+  },
+  "b1-331": {
+    "answer": "prêter",
+    "clues": ["emprunter", "rendre", "l’ami", "généreux"],
+    "decoys": ["devoir", "faire un don", "partager"]
+  },
+  "b1-332": {
+    "answer": "gaspiller",
+    "clues": ["les déchets", "le temps", "la nourriture", "jeter"],
+    "decoys": ["recycler", "dépenser", "économiser"]
+  },
+  "b1-333": {
+    "answer": "avoir les moyens",
+    "clues": ["l’argent", "cher", "le budget", "assez"],
+    "decoys": ["acheter", "économiser", "gagner"]
+  },
+  "b1-334": {
+    "answer": "se disputer",
+    "clues": ["ne pas être d’accord", "crier", "l’opinion", "la discussion"],
+    "decoys": ["se plaindre", "persuader", "se battre"]
+  },
+  "b1-335": {
+    "answer": "organiser",
+    "clues": ["la fête", "le plan", "la liste", "l’événement"],
+    "decoys": ["inviter", "célébrer", "décorer"]
+  },
+  "b1-336": {
+    "answer": "comparer",
+    "clues": ["les prix", "meilleur", "pire", "la différence"],
+    "decoys": ["choisir", "améliorer", "calculer"]
+  },
+  "b1-337": {
+    "answer": "accuser",
+    "clues": ["coupable", "blâmer", "le tribunal", "le crime"],
+    "decoys": ["arrêter", "punir", "nier"]
+  },
+  "b1-338": {
+    "answer": "installer",
+    "clues": ["le logiciel", "l’appli", "la machine à laver", "le plombier"],
+    "decoys": ["télécharger", "réparer", "supprimer"]
+  },
+  "b1-339": {
+    "answer": "respirer",
+    "clues": ["les poumons", "l’air", "l’oxygène", "le nez"],
+    "decoys": ["tousser", "éternuer", "sentir"]
+  },
+  "b1-340": {
+    "answer": "obéir",
+    "clues": ["les règles", "les ordres", "le soldat", "la loi"],
+    "decoys": ["enfreindre", "commander", "manifester"]
+  },
+  "b1-341": {
+    "answer": "mesurer",
+    "clues": ["les mètres", "la taille", "la température", "la règle"],
+    "decoys": ["peser", "comparer", "dessiner"]
+  },
+  "b1-342": {
+    "answer": "fondre",
+    "clues": ["la glace", "la neige", "le soleil", "le chocolat"],
+    "decoys": ["geler", "bouillir", "brûler"]
+  },
+  "b1-343": {
+    "answer": "s’évader",
+    "clues": ["la prison", "s’enfuir", "le tunnel", "la liberté"],
+    "decoys": ["se cacher", "secourir", "arrêter"]
+  },
+  "b1-344": {
+    "answer": "chuchoter",
+    "clues": ["silencieux", "le secret", "l’oreille", "la bibliothèque"],
+    "decoys": ["écouter", "lire", "se cacher"]
+  },
+  "b1-345": {
+    "answer": "exagérer",
+    "clues": ["l’histoire", "plus grand", "la vérité", "le drame"],
+    "decoys": ["mentir", "faire semblant", "se vanter"]
+  },
+  "b1-346": {
+    "answer": "optimiste",
+    "clues": ["l’espoir", "l’avenir", "positif", "le sourire"],
+    "decoys": ["confiant", "ambitieux", "patient"]
+  },
+  "b1-347": {
+    "answer": "violent",
+    "clues": ["la bagarre", "l’arme", "la guerre", "le film"],
+    "decoys": ["courageux", "illégal", "effrayant"]
+  },
+  "b1-348": {
+    "answer": "mystérieux",
+    "clues": ["le secret", "inconnu", "l’étranger", "le brouillard"],
+    "decoys": ["suspect", "dangereux", "silencieux"]
+  },
+  "b1-349": {
+    "answer": "au chômage",
+    "clues": ["l’agence pour l’emploi", "le CV", "les candidatures", "le temps libre"],
+    "decoys": ["retraité", "ambitieux", "ennuyé"]
+  },
+  "b1-350": {
+    "answer": "enceinte",
+    "clues": ["le bébé", "neuf mois", "le ventre", "la sage-femme"],
+    "decoys": ["marié", "fatigué", "affamé"]
+  },
+  "b1-351": {
+    "answer": "bio",
+    "clues": ["la ferme", "les légumes", "sans pesticides", "naturel"],
+    "decoys": ["frais", "sain", "local"]
+  },
+  "b1-352": {
+    "answer": "bavard",
+    "clues": [
+      {
+        "word": "papoter",
+        "en": "chat, natter"
+      },
+      "beaucoup de mots",
+      "les ragots",
+      "le perroquet"
+    ],
+    "decoys": [
+      {
+        "word": "bruyant",
+        "why": "A parrot and people nattering can be noisy, but noise is not about using many words."
+      },
+      {
+        "word": "curieux",
+        "why": "A curious person loves gossip and asks questions, but doesn't have to use many words."
+      },
+      {
+        "word": "aimable",
+        "why": "A friendly person enjoys a natter, but can be friendly and quiet."
+      }
+    ],
+    "why": "A talkative person loves to natter, uses many words, enjoys gossip and talks like a parrot. (Bavarder is too close to bavard.)"
+  },
+  "b1-353": {
+    "answer": "pratique",
+    "clues": [
+      "près",
+      "facile",
+      "rapide",
+      {
+        "word": "utile",
+        "en": "useful"
+      }
+    ],
+    "decoys": [
+      {
+        "word": "efficace",
+        "why": "Something efficient is quick and useful, but not always near or easy."
+      },
+      {
+        "word": "confortable",
+        "why": "Something comfortable is easy and pleasant, but not always near or quick."
+      },
+      {
+        "word": "pas cher",
+        "why": "Something cheap costs little, but it may not be near, easy or quick."
+      }
+    ],
+    "why": "Something convenient (pratique) is near, easy, quick and useful, like a shop round the corner."
+  },
+  "b1-354": {
+    "answer": "paisible",
+    "clues": ["calme", "la nature", "sans guerre", "le silence"],
+    "decoys": ["solitaire", "en sécurité", "vide"]
+  },
+  "b1-355": {
+    "answer": "romantique",
+    "clues": ["les bougies", "les roses", "l’amour", "le dîner"],
+    "decoys": ["beau", "cher", "jaloux"]
+  },
+  "b1-356": {
+    "answer": "flexible",
+    "clues": ["le yoga", "le caoutchouc", "plier", "les horaires"],
+    "decoys": ["mou", "détendu", "indépendant"]
+  },
+  "b1-357": {
+    "answer": "à la mode",
+    "clues": ["les vêtements", "la tendance", "le mannequin", "nouveau"],
+    "decoys": ["moderne", "cher", "célèbre"]
+  },
+  "b1-358": {
+    "answer": "invisible",
+    "clues": ["l’air", "le fantôme", "la magie", "inaperçu"],
+    "decoys": ["mystérieux", "sombre", "vide"]
+  },
+  "b1-359": {
+    "answer": "inutile",
+    "clues": ["cassé", "les déchets", "ça ne sert à rien", "la perte de temps"],
+    "decoys": ["vieux", "ennuyeux", "pas cher"]
+  },
+  "b1-360": {
+    "answer": "strict",
+    "clues": ["les règles", "le professeur", "la discipline", "la punition"],
+    "decoys": ["juste", "sérieux", "en colère"]
   }
 }
