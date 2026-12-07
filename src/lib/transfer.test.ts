@@ -26,6 +26,15 @@ const data: ProgressData = {
     lastLang: 'ru',
   },
   recentLangs: ['ru', 'it'],
+  quest: {
+    rogue: { scene: 12, gender: 'f', name: 'Mia' },
+    normal: null,
+    best: 12,
+    deaths: 3,
+    wins: 0,
+    mistakes: 1,
+    graveyard: ['q-005/1'],
+  },
 };
 
 describe('progress transfer', () => {

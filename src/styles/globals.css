@@ -1000,6 +1000,60 @@ a.button--primary::after,
   color: var(--color-danger);
 }
 
+/* Quest: the German text adventure. */
+.quest__name input {
+  font: inherit;
+  max-width: 16rem;
+  min-height: var(--tap-target);
+  padding: 0 0.6em;
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-sm, 8px);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.quest__saved {
+  justify-content: space-between;
+}
+
+.quest__stats,
+.quest__graves {
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+.quest__graves li + li {
+  margin-top: var(--space-2);
+}
+
+.quest__party summary,
+.quest details summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.quest__lists p {
+  margin: var(--space-2) 0 0;
+}
+
+.quest__death {
+  border-color: var(--color-danger-border);
+}
+
+.quest__fate {
+  font-size: var(--text-lg);
+}
+
+.link-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-accent);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 /* Reader */
 .reader {
   max-width: var(--reading-max-width);

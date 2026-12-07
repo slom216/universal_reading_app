@@ -385,7 +385,13 @@ write(
     )
     .join('\n')}\n</ul>`,
 );
-urls.push('/reading', '/phrases', '/saga', '/associations');
+write(
+  '/quest',
+  'Quest: a German text adventure for learners · DeuLern Polyglot',
+  'A free German text adventure from A1 to B1: a goat herder, a clumsy wizard’s apprentice and three demon portals. Read each scene in German and choose what to do; in rogue-like mode one wrong step ends the run.',
+  `<h1>Quest</h1>\n<p>A German text adventure for learners, from A1 to B1. Read each scene and choose what to do.</p>`,
+);
+urls.push('/reading', '/phrases', '/saga', '/associations', '/quest');
 for (const [lang, { name }] of PHRASE_LANGS) {
   const tr = JSON.parse(readFileSync(`src/content/phrases/${lang}.json`, 'utf8'));
   write(
@@ -536,7 +542,7 @@ writeFileSync(
     '/',
     'DeuLern Polyglot: free reading practice and phrases in 15 languages',
     'Free graded reading texts and the 1000 most useful everyday phrases in English, German, Italian, Spanish, French, Russian, Interslavic, Turkish, Portuguese, Arabic, Polish, Greek, Serbian, Hindi and Chinese. No account needed.',
-    `<h1>DeuLern Polyglot: reading texts and everyday phrases in fifteen languages</h1>\n<ul>\n<li><a href="/reading">Graded reading texts</a></li>\n<li><a href="/phrases">Everyday phrases</a></li>\n<li><a href="/pronunciation">Pronunciation</a></li>\n<li><a href="/saga">${SAGA}, a story for beginners</a></li>\n<li><a href="/associations">Associations, a word game</a></li>\n</ul>\n<ul>\n${langLinks}\n</ul>`,
+    `<h1>DeuLern Polyglot: reading texts and everyday phrases in fifteen languages</h1>\n<ul>\n<li><a href="/reading">Graded reading texts</a></li>\n<li><a href="/phrases">Everyday phrases</a></li>\n<li><a href="/pronunciation">Pronunciation</a></li>\n<li><a href="/saga">${SAGA}, a story for beginners</a></li>\n<li><a href="/associations">Associations, a word game</a></li>\n<li><a href="/quest">Quest, a German text adventure</a></li>\n</ul>\n<ul>\n${langLinks}\n</ul>`,
     {
       '@type': 'WebSite',
       name: 'DeuLern Polyglot',

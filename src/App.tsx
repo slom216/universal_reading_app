@@ -15,6 +15,7 @@ import { PhrasebookPage, PhrasesPage } from './pages/PhrasesPage';
 import { PlacementPage } from './pages/PlacementPage';
 import { PronunciationIndexPage, PronunciationPage } from './pages/PronunciationPage';
 import { ProgressPage } from './pages/ProgressPage';
+import { QuestPage } from './pages/QuestPage';
 import { ReaderPage } from './pages/ReaderPage';
 import { SagaIndexPage } from './pages/SagaIndexPage';
 import { SayIndexPage, SayPage } from './pages/SayPage';
@@ -55,6 +56,7 @@ export function App() {
             <Route index element={<AssociationsPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Route>
+          <Route path="quest" element={<QuestPage />} />
           <Route path="progress" element={<ProgressPage />} />
           <Route path="settings" element={<SettingsPage />} />
           <Route path="about" element={<AboutPage />} />

@@ -6,6 +6,7 @@ export function exportProgress({
   words,
   settings,
   recentLangs,
+  quest,
 }: ProgressData): string {
   return JSON.stringify(
     {
@@ -16,6 +17,7 @@ export function exportProgress({
       words,
       settings,
       recentLangs,
+      quest,
     },
     null,
     2,

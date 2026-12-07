@@ -15,6 +15,22 @@ const resultSchema = z.object({
   completedAt: z.string(),
 });
 
+const count = z.number().int().min(0);
+const questRun = z.object({
+  scene: count,
+  gender: z.enum(['m', 'f']),
+  name: z.string().min(1),
+});
+const QUEST0 = {
+  rogue: null,
+  normal: null,
+  best: 0,
+  deaths: 0,
+  wins: 0,
+  mistakes: 0,
+  graveyard: [],
+};
+
 const day = z.string().regex(/^\d{4}-\d\d-\d\d$/);
 
 /** Word review (Leitner boxes): days until a word comes back, by box. */
@@ -60,10 +76,26 @@ export const progressDataSchema = z.object({
   }),
   /** Languages in the order a text was last opened in them, most recent first. */
   recentLangs: z.array(z.enum(LANG_IDS)).default([]),
+  /** The Quest game. Missing in data saved before it. */
+  quest: z
+    .object({
+      /** The saved run of each mode: the scene index it is on, and the hero. */
+      rogue: questRun.nullable(),
+      normal: questRun.nullable(),
+      /** Furthest scene reached in rogue-like mode (1-based). */
+      best: count,
+      deaths: count,
+      wins: count,
+      mistakes: count,
+      /** Fates seen, keyed `${sceneId}/${optionIndex}`. */
+      graveyard: z.array(z.string()),
+    })
+    .default(() => ({ ...QUEST0 })),
 });
 
 export type ProgressData = z.infer<typeof progressDataSchema>;
 export type Settings = ProgressData['settings'];
+export type QuestData = ProgressData['quest'];
 
 const initial: ProgressData = {
   results: {},
@@ -83,6 +115,7 @@ const initial: ProgressData = {
     lastLang: null,
   },
   recentLangs: [],
+  quest: QUEST0,
 };
 
 type Actions = {
@@ -95,6 +128,8 @@ type Actions = {
   /** Moves a language to the front of recentLangs; called when one of its texts opens. */
   openedText: (lang: LangId) => void;
   setSettings: (patch: Partial<Settings>) => void;
+  /** Applies a change to the Quest save. */
+  updateQuest: (f: (q: QuestData) => Partial<QuestData>) => void;
   replaceAll: (data: ProgressData) => void;
   reset: () => void;
 };
@@ -143,9 +178,11 @@ export const useProgress = create<ProgressData & Actions>()(
             ? s
             : { recentLangs: [lang, ...s.recentLangs.filter((l) => l !== lang)] },
         ),
+      updateQuest: (f) => set((s) => ({ quest: { ...s.quest, ...f(s.quest) } })),
       setSettings: (patch) => set((s) => ({ settings: { ...s.settings, ...patch } })),
       replaceAll: (data) => set(data),
-      reset: () => set({ results: {}, activity: {}, words: {}, recentLangs: [] }),
+      reset: () =>
+        set({ results: {}, activity: {}, words: {}, recentLangs: [], quest: QUEST0 }),
     }),
     { name: STORAGE_KEY, version: 1 },
   ),

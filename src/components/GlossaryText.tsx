@@ -39,7 +39,7 @@ export function GlossaryText({
   art = [],
   translation,
 }: {
-  text: ReadingText;
+  text: Pick<ReadingText, 'id' | 'body' | 'glossary'>;
   articles: RegExp | null;
   code: string;
   tr: (s: string) => string;
