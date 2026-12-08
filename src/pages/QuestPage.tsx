@@ -1,4 +1,4 @@
-import { Suspense, use, useState } from 'react';
+import { Suspense, use, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { GlossaryText } from '../components/GlossaryText';
 import { LANGS } from '../languages';
@@ -211,7 +211,8 @@ function Play({
   const run = useProgress((s) => s.quest[mode]);
   const updateQuest = useProgress((s) => s.updateQuest);
   const [fate, setFate] = useState<{ title: string; text: string } | null>(null);
-  const [won, setWon] = useState(false);
+  // The hero who won: the saved run is cleared on a win, but the story stays on the page.
+  const [won, setWon] = useState<Hero | null>(null);
   // A new key reshuffles the options, also when a death sends you back to the same scene.
   const [deaths, setDeaths] = useState(0);
   const complete = scenes.length >= QUEST_PLANNED;
@@ -254,7 +255,19 @@ function Play({
       </>
     );
 
-  if (won || !run)
+  if (won)
+    return (
+      <>
+        {back}
+        <Story scenes={scenes} upTo={scenes.length} hero={won} />
+        <section className="card stack stack--tight" role="status" ref={scrollHere}>
+          <h2>You saved the world.</h2>
+          <p>Mittelland is safe, and the quest is over. Well read!</p>
+        </section>
+      </>
+    );
+
+  if (!run)
     return (
       <>
         {back}
@@ -290,10 +303,9 @@ function Play({
       ...(end && { wins: q.wins + 1 }),
     }));
     if (end) {
-      setWon(true);
+      setWon(run);
       track('quest_win', { mode });
     }
-    window.scrollTo({ top: 0 });
   };
 
   const die = (k: number) => {
@@ -311,13 +323,21 @@ function Play({
   return (
     <>
       {back}
+      <div className="row text-sm text-muted">
+        <span className="chip">{scene.level}</span>
+        <span>
+          Scene {i + 1} of {scenes.length}
+        </span>
+        <span>· {MODES.find((m) => m.mode === mode)!.label}</span>
+      </div>
+      <h1 className="visually-hidden">Quest</h1>
+      <Story scenes={scenes} upTo={i} hero={run} />
       <SceneView
         key={`${i}-${deaths}`}
         scene={scene}
         scenes={scenes}
         index={i}
         hero={run}
-        mode={mode}
         onRight={advance}
         onWrong={(k) =>
           mode === 'rogue' ? die(k) : updateQuest((q) => ({ mistakes: q.mistakes + 1 }))
@@ -327,12 +347,40 @@ function Play({
   );
 }
 
+/** Scrolls an element into view when it mounts: the newest scene, or the ending. */
+function scrollHere(el: HTMLElement | null) {
+  el?.scrollIntoView({ block: 'start' });
+}
+
+function Body({ scene, hero }: { scene: Scene; hero: Hero }) {
+  return (
+    <GlossaryText
+      text={{ id: scene.id, body: fill(scene.body, hero), glossary: scene.glossary }}
+      articles={LANGS.de.articles}
+      code="de"
+      tr={same}
+    />
+  );
+}
+
+/** Scenes before `upTo`, each with the choice that moved the story on. The story is
+ *  linear, so the choices made are exactly the right options. */
+function Story({ scenes, upTo, hero }: { scenes: Scene[]; upTo: number; hero: Hero }) {
+  return scenes.slice(0, upTo).map((s) => (
+    <div key={s.id} className="stack stack--tight">
+      <Body scene={s} hero={hero} />
+      <p lang="de" className="quest__chosen">
+        → {fill(s.options.find((o) => o.right)!.text, hero)}
+      </p>
+    </div>
+  ));
+}
+
 function SceneView({
   scene,
   scenes,
   index,
   hero,
-  mode,
   onRight,
   onWrong,
 }: {
@@ -340,46 +388,21 @@ function SceneView({
   scenes: Scene[];
   index: number;
   hero: Hero;
-  mode: Mode;
   onRight: () => void;
   onWrong: (option: number) => void;
 }) {
   const [order] = useState(() => shuffle(scene.options.map((_, k) => k)));
   const [wrong, setWrong] = useState<number[]>([]);
   const { party, fallen, bag } = partyAt(scenes, index);
+  const top = useRef<HTMLElement>(null);
+  // Scene 1 starts at the top of the page; later scenes bring their text into view.
+  useEffect(() => {
+    if (index > 0) scrollHere(top.current);
+  }, [index]);
 
   return (
-    <article className="stack quest__scene">
-      <div className="row text-sm text-muted">
-        <span className="chip">{scene.level}</span>
-        <span>
-          Scene {index + 1} of {scenes.length}
-        </span>
-        <span>· {MODES.find((m) => m.mode === mode)!.label}</span>
-      </div>
-      <h1 lang="de">{scene.title}</h1>
-      <details className="card quest__party">
-        <summary>Party and bag</summary>
-        <div className="quest__lists" lang="de">
-          <p>
-            <b lang="en">With you:</b> {hero.name}, {party.join(', ')}
-          </p>
-          {fallen.length > 0 && (
-            <p>
-              <b lang="en">Fallen:</b> {fallen.join(', ')}
-            </p>
-          )}
-          <p>
-            <b lang="en">In your bag:</b> {bag.length ? bag.join(', ') : '–'}
-          </p>
-        </div>
-      </details>
-      <GlossaryText
-        text={{ id: scene.id, body: fill(scene.body, hero), glossary: scene.glossary }}
-        articles={LANGS.de.articles}
-        code="de"
-        tr={same}
-      />
+    <article className="stack quest__scene" ref={top}>
+      <Body scene={scene} hero={hero} />
       <fieldset className={`card quiz__q${wrong.length ? ' is-wrong' : ''}`}>
         <legend lang="de">{fill(scene.question, hero)}</legend>
         <div className="quiz__choices">
@@ -406,6 +429,22 @@ function SceneView({
           </p>
         )}
       </fieldset>
+      <details className="card quest__party">
+        <summary>Party and bag</summary>
+        <div className="quest__lists" lang="de">
+          <p>
+            <b lang="en">With you:</b> {hero.name}, {party.join(', ')}
+          </p>
+          {fallen.length > 0 && (
+            <p>
+              <b lang="en">Fallen:</b> {fallen.join(', ')}
+            </p>
+          )}
+          <p>
+            <b lang="en">In your bag:</b> {bag.length ? bag.join(', ') : '–'}
+          </p>
+        </div>
+      </details>
     </article>
   );
 }
