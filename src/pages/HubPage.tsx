@@ -63,9 +63,9 @@ const SECTIONS = [
     chip: 'German adventure · A1–B1',
     title: 'Quest',
     blurb:
-      'A wizard’s apprentice falls into your hay, and the world needs saving. Read each scene in German and choose well: in rogue-like mode one wrong step ends the run.',
-    meta: 'German only · one long adventure',
-    cta: 'Begin the quest',
+      'Demon portals in a fantasy land, or lost Inca gold in 1953 Peru. Read each scene in German and choose well: in rogue-like mode one wrong step ends the run.',
+    meta: 'German only · two long adventures',
+    cta: 'Choose a quest',
   },
 ];
 

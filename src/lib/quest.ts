@@ -1,8 +1,7 @@
 import { z } from 'zod';
 import type { Level } from '../content/schema';
 
-/** Quest: the German text RPG. Scenes live in src/content/quest/de.json, in story order. */
-export const QUEST_PLANNED = 180;
+/** Quest: German text RPGs. Each quest's scenes live in src/content/quest/, in story order. */
 
 /** Inclusive body word range per level. */
 export const QUEST_WORDS: Record<Level, [number, number]> = {
@@ -85,6 +84,39 @@ export function partyAt(scenes: Scene[], i: number) {
 }
 
 // Lazy, so visitors who never play download nothing.
-let cache: Promise<Scene[]> | null = null;
-export const loadQuest = () =>
-  (cache ??= import('../content/quest/de.json').then((m) => m.default as Scene[]));
+const lazy = (f: () => Promise<{ default: unknown }>) => {
+  let cache: Promise<Scene[]> | null = null;
+  return () => (cache ??= f().then((m) => m.default as Scene[]));
+};
+
+export const QUESTS = {
+  fantasy: {
+    title: 'Die drei Portale',
+    blurb:
+      'You are a goat herder in a small village, until a wizard’s apprentice falls out of the sky. Three demon portals are about to open.',
+    /** Scenes when finished: the run ends with a win only then. */
+    planned: 180,
+    /** The player picks the hero's gender and name; texts use `{name}` and `{m|f}`. */
+    hero: true,
+    won: [
+      'You saved the world.',
+      'Mittelland is safe, and the quest is over. Well read!',
+    ],
+    load: lazy(() => import('../content/quest/de.json')),
+  },
+  gold: {
+    title: 'Das Gold von Paititi',
+    blurb:
+      'Peru, 1953. A couple from Hamburg follow a grandfather’s diary to the lost Inca gold, with a drunk pilot, a thieving monkey and a gang of criminals on their heels.',
+    planned: 200,
+    hero: false,
+    won: [
+      'The secret is safe.',
+      'The gold of Paititi stays with its guardians, and the quest is over. Well read!',
+    ],
+    load: lazy(() => import('../content/quest/gold.json')),
+  },
+} as const;
+export type QuestId = keyof typeof QUESTS;
+export const isQuestId = (id: string | undefined): id is QuestId =>
+  !!id && Object.hasOwn(QUESTS, id);

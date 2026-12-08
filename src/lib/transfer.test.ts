@@ -35,6 +35,17 @@ const data: ProgressData = {
     mistakes: 1,
     graveyard: ['q-005/1'],
   },
+  quests: {
+    gold: {
+      rogue: null,
+      normal: { scene: 3, gender: 'f', name: 'Klara' },
+      best: 0,
+      deaths: 0,
+      wins: 0,
+      mistakes: 2,
+      graveyard: [],
+    },
+  },
 };
 
 describe('progress transfer', () => {

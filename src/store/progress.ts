@@ -21,7 +21,19 @@ const questRun = z.object({
   gender: z.enum(['m', 'f']),
   name: z.string().min(1),
 });
-const QUEST0 = {
+const questData = z.object({
+  /** The saved run of each mode: the scene index it is on, and the hero. */
+  rogue: questRun.nullable(),
+  normal: questRun.nullable(),
+  /** Furthest scene reached in rogue-like mode (1-based). */
+  best: count,
+  deaths: count,
+  wins: count,
+  mistakes: count,
+  /** Fates seen, keyed `${sceneId}/${optionIndex}`. */
+  graveyard: z.array(z.string()),
+});
+export const QUEST0: z.infer<typeof questData> = {
   rogue: null,
   normal: null,
   best: 0,
@@ -76,21 +88,10 @@ export const progressDataSchema = z.object({
   }),
   /** Languages in the order a text was last opened in them, most recent first. */
   recentLangs: z.array(z.enum(LANG_IDS)).default([]),
-  /** The Quest game. Missing in data saved before it. */
-  quest: z
-    .object({
-      /** The saved run of each mode: the scene index it is on, and the hero. */
-      rogue: questRun.nullable(),
-      normal: questRun.nullable(),
-      /** Furthest scene reached in rogue-like mode (1-based). */
-      best: count,
-      deaths: count,
-      wins: count,
-      mistakes: count,
-      /** Fates seen, keyed `${sceneId}/${optionIndex}`. */
-      graveyard: z.array(z.string()),
-    })
-    .default(() => ({ ...QUEST0 })),
+  /** The first Quest ("fantasy"). Missing in data saved before it. */
+  quest: questData.default(() => ({ ...QUEST0 })),
+  /** Later quests, by quest id. Missing in data saved before them. */
+  quests: z.record(z.string(), questData).default({}),
 });
 
 export type ProgressData = z.infer<typeof progressDataSchema>;
@@ -116,7 +117,12 @@ const initial: ProgressData = {
   },
   recentLangs: [],
   quest: QUEST0,
+  quests: {},
 };
+
+/** One quest's save. The first quest keeps its original `quest` field, so old saves still load. */
+export const questOf = (s: ProgressData, id: string): QuestData =>
+  id === 'fantasy' ? s.quest : (s.quests[id] ?? QUEST0);
 
 type Actions = {
   /** Records a finished quiz; score is the fraction correct (0–1). */
@@ -128,8 +134,8 @@ type Actions = {
   /** Moves a language to the front of recentLangs; called when one of its texts opens. */
   openedText: (lang: LangId) => void;
   setSettings: (patch: Partial<Settings>) => void;
-  /** Applies a change to the Quest save. */
-  updateQuest: (f: (q: QuestData) => Partial<QuestData>) => void;
+  /** Applies a change to one quest's save. */
+  updateQuest: (id: string, f: (q: QuestData) => Partial<QuestData>) => void;
   replaceAll: (data: ProgressData) => void;
   reset: () => void;
 };
@@ -178,11 +184,25 @@ export const useProgress = create<ProgressData & Actions>()(
             ? s
             : { recentLangs: [lang, ...s.recentLangs.filter((l) => l !== lang)] },
         ),
-      updateQuest: (f) => set((s) => ({ quest: { ...s.quest, ...f(s.quest) } })),
+      updateQuest: (id, f) =>
+        set((s) => {
+          const q = questOf(s, id);
+          const next = { ...q, ...f(q) };
+          return id === 'fantasy'
+            ? { quest: next }
+            : { quests: { ...s.quests, [id]: next } };
+        }),
       setSettings: (patch) => set((s) => ({ settings: { ...s.settings, ...patch } })),
       replaceAll: (data) => set(data),
       reset: () =>
-        set({ results: {}, activity: {}, words: {}, recentLangs: [], quest: QUEST0 }),
+        set({
+          results: {},
+          activity: {},
+          words: {},
+          recentLangs: [],
+          quest: QUEST0,
+          quests: {},
+        }),
     }),
     { name: STORAGE_KEY, version: 1 },
   ),

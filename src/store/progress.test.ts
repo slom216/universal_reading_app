@@ -23,3 +23,12 @@ test('reviewed moves a word up a box when right and back to the first when wrong
     due: '2026-11-08',
   });
 });
+
+test('each quest keeps its own save; the first one stays in the old `quest` field', () => {
+  const { updateQuest } = useProgress.getState();
+  updateQuest('fantasy', () => ({ deaths: 2 }));
+  updateQuest('gold', (q) => ({ deaths: q.deaths + 1 }));
+  const s = useProgress.getState();
+  expect(s.quest.deaths).toBe(2);
+  expect(s.quests.gold?.deaths).toBe(1);
+});

@@ -2,15 +2,27 @@ import { readFileSync } from 'node:fs';
 import { z } from 'zod';
 import { LANGS } from '../languages';
 import { countWords, findGlossary, glossaryNeedle } from '../content/schema';
-import { fill, partyAt, QUEST_OPTIONS, QUEST_WORDS, sceneSchema } from './quest';
+import {
+  fill,
+  partyAt,
+  QUEST_OPTIONS,
+  QUEST_WORDS,
+  sceneSchema,
+  type Scene,
+} from './quest';
 
-const SCENES = z
-  .array(sceneSchema)
-  .parse(JSON.parse(readFileSync('src/content/quest/de.json', 'utf8')));
+const load = (file: string) =>
+  z
+    .array(sceneSchema)
+    .parse(JSON.parse(readFileSync(`src/content/quest/${file}`, 'utf8')));
+const SCENES = load('de.json');
 const mia = { gender: 'f', name: 'Mia' } as const;
 const words = (s: string) => countWords(fill(s, mia));
 
-describe('quest scenes', () => {
+describe.each([
+  ['fantasy', SCENES, true],
+  ['gold', load('gold.json'), false],
+])('%s quest scenes', (_, SCENES: Scene[], hero: boolean) => {
   it('ids are in order and levels never go down', () => {
     expect(SCENES.map((s) => s.id)).toEqual(
       SCENES.map((_, i) => `q-${String(i + 1).padStart(3, '0')}`),
@@ -55,13 +67,14 @@ describe('quest scenes', () => {
     expect(missing).toEqual([]);
   });
 
-  it('only {name} and {male|female} tokens', () => {
+  // Without a named hero ("ihr": the whole group decides) there are no tokens at all.
+  it(hero ? 'only {name} and {male|female} tokens' : 'no tokens', () => {
     const texts = SCENES.flatMap((s) => [
       s.body,
       s.question,
       ...s.options.flatMap((o) => [o.text, o.fate ?? '']),
     ]);
-    expect(texts.filter((t) => /[{}]/.test(fill(t, mia)))).toEqual([]);
+    expect(texts.filter((t) => /[{}]/.test(hero ? fill(t, mia) : t))).toEqual([]);
   });
 
   it('nobody leaves or dies before joining, no item is lost before it is found', () => {

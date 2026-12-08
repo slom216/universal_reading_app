@@ -1,19 +1,21 @@
 import { Suspense, use, useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 import { GlossaryText } from '../components/GlossaryText';
 import { LANGS } from '../languages';
 import { shuffle } from '../lib/distractors';
 import {
   DEFAULT_NAME,
   fill,
-  loadQuest,
+  isQuestId,
   partyAt,
-  QUEST_PLANNED,
+  QUESTS,
   type Hero,
+  type QuestId,
   type Scene,
 } from '../lib/quest';
 import { track } from '../lib/track';
-import { useProgress, type QuestData } from '../store/progress';
+import { questOf, useProgress, type QuestData } from '../store/progress';
+import { NotFoundPage } from './NotFoundPage';
 
 type Mode = 'rogue' | 'normal';
 type Run = NonNullable<QuestData[Mode]>;
@@ -34,29 +36,67 @@ const runPatch = (mode: Mode, run: Run | null): Partial<QuestData> =>
   mode === 'rogue' ? { rogue: run } : { normal: run };
 const same = (s: string) => s;
 
-/** `/quest`: the German text adventure. */
+/** `/quest`: the German text adventures to choose from. */
+export function QuestIndexPage() {
+  return (
+    <div className="stack quest">
+      <p className="text-sm">
+        <Link to="/">← Home</Link>
+      </p>
+      <p className="eyebrow">German text adventures · A1–B1</p>
+      <h1>Quest</h1>
+      <p className="lead">
+        Read each scene in German and choose what to do. The language grows from A1 to B1
+        as the story goes on. In rogue-like mode one wrong step ends the run.
+      </p>
+      {Object.entries(QUESTS).map(([id, q], i) => (
+        <Link key={id} to={`/quest/${id}`} className="card text-card">
+          <span className="text-card__num">{i + 1}</span>
+          <span className="text-card__body">
+            <strong lang="de">{q.title}</strong>
+            <span>{q.blurb}</span>
+            <span className="text-sm text-muted">{q.planned} scenes</span>
+          </span>
+        </Link>
+      ))}
+    </div>
+  );
+}
+
+/** `/quest/:id`: one German text adventure. */
 export function QuestPage() {
+  const { id } = useParams();
+  if (!isQuestId(id)) return <NotFoundPage />;
   return (
     <div className="stack quest">
       <Suspense fallback={<p className="text-muted">Loading the quest…</p>}>
-        <Quest />
+        <Quest key={id} id={id} />
       </Suspense>
     </div>
   );
 }
 
-function Quest() {
-  const scenes = use(loadQuest());
+function Quest({ id }: { id: QuestId }) {
+  const scenes = use(QUESTS[id].load());
   const [mode, setMode] = useState<Mode | null>(null);
   return mode ? (
-    <Play mode={mode} scenes={scenes} onExit={() => setMode(null)} />
+    <Play id={id} mode={mode} scenes={scenes} onExit={() => setMode(null)} />
   ) : (
-    <Start scenes={scenes} onPlay={setMode} />
+    <Start id={id} scenes={scenes} onPlay={setMode} />
   );
 }
 
-function Start({ scenes, onPlay }: { scenes: Scene[]; onPlay: (m: Mode) => void }) {
-  const quest = useProgress((s) => s.quest);
+function Start({
+  id,
+  scenes,
+  onPlay,
+}: {
+  id: QuestId;
+  scenes: Scene[];
+  onPlay: (m: Mode) => void;
+}) {
+  const { title, blurb, hero: pick } = QUESTS[id];
+  const quest = useProgress((s) => questOf(s, id));
   const updateQuest = useProgress((s) => s.updateQuest);
   const [gender, setGender] = useState<Hero['gender']>('f');
   const [name, setName] = useState('');
@@ -65,7 +105,7 @@ function Start({ scenes, onPlay }: { scenes: Scene[]; onPlay: (m: Mode) => void 
     if (quest[mode] && !confirm('Start a new game? The saved run of this mode is lost.'))
       return;
     const hero = { gender, name: name.trim() || DEFAULT_NAME[gender] };
-    updateQuest(() => runPatch(mode, { scene: 0, ...hero }));
+    updateQuest(id, () => runPatch(mode, { scene: 0, ...hero }));
     track('quest_start', { mode });
     onPlay(mode);
   };
@@ -83,13 +123,12 @@ function Start({ scenes, onPlay }: { scenes: Scene[]; onPlay: (m: Mode) => void 
   return (
     <>
       <p className="text-sm">
-        <Link to="/">← Home</Link>
+        <Link to="/quest">← All quests</Link>
       </p>
       <p className="eyebrow">German text adventure · A1–B1</p>
-      <h1>Quest</h1>
+      <h1 lang="de">{title}</h1>
       <p className="lead">
-        You are a goat herder in a small village, until a wizard’s apprentice falls out of
-        the sky. Read each scene in German and choose what to do. The language grows from
+        {blurb} Read each scene in German and choose what to do. The language grows from
         A1 to B1 as the story goes on.
       </p>
 
@@ -101,7 +140,7 @@ function Start({ scenes, onPlay }: { scenes: Scene[]; onPlay: (m: Mode) => void 
             return (
               <div key={mode} className="row quest__saved">
                 <span>
-                  <b>{label}</b>: {run.name}, scene{' '}
+                  <b>{label}</b>: {pick && `${run.name}, `}scene{' '}
                   {Math.min(run.scene + 1, scenes.length)} of {scenes.length}
                 </span>
                 <button
@@ -119,29 +158,33 @@ function Start({ scenes, onPlay }: { scenes: Scene[]; onPlay: (m: Mode) => void 
 
       <section className="card stack stack--tight">
         <h2>New game</h2>
-        <div className="segmented" role="radiogroup" aria-label="Your hero">
-          {(['f', 'm'] as const).map((g) => (
-            <label key={g}>
+        {pick && (
+          <>
+            <div className="segmented" role="radiogroup" aria-label="Your hero">
+              {(['f', 'm'] as const).map((g) => (
+                <label key={g}>
+                  <input
+                    type="radio"
+                    name="gender"
+                    checked={gender === g}
+                    onChange={() => setGender(g)}
+                  />
+                  {g === 'f' ? 'Woman' : 'Man'}
+                </label>
+              ))}
+            </div>
+            <label className="stack stack--tight quest__name">
+              Name
               <input
-                type="radio"
-                name="gender"
-                checked={gender === g}
-                onChange={() => setGender(g)}
+                className="input"
+                value={name}
+                maxLength={20}
+                placeholder={DEFAULT_NAME[gender]}
+                onChange={(e) => setName(e.target.value)}
               />
-              {g === 'f' ? 'Woman' : 'Man'}
             </label>
-          ))}
-        </div>
-        <label className="stack stack--tight quest__name">
-          Name
-          <input
-            className="input"
-            value={name}
-            maxLength={20}
-            placeholder={DEFAULT_NAME[gender]}
-            onChange={(e) => setName(e.target.value)}
-          />
-        </label>
+          </>
+        )}
         <div className="level-grid">
           {MODES.map(({ mode, label, about }) => (
             <div key={mode} className="stack stack--tight">
@@ -200,22 +243,25 @@ function Start({ scenes, onPlay }: { scenes: Scene[]; onPlay: (m: Mode) => void 
 }
 
 function Play({
+  id,
   mode,
   scenes,
   onExit,
 }: {
+  id: QuestId;
   mode: Mode;
   scenes: Scene[];
   onExit: () => void;
 }) {
-  const run = useProgress((s) => s.quest[mode]);
+  const { planned, hero: pick, won: ending } = QUESTS[id];
+  const run = useProgress((s) => questOf(s, id)[mode]);
   const updateQuest = useProgress((s) => s.updateQuest);
   const [fate, setFate] = useState<{ title: string; text: string } | null>(null);
   // The hero who won: the saved run is cleared on a win, but the story stays on the page.
   const [won, setWon] = useState<Hero | null>(null);
   // A new key reshuffles the options, also when a death sends you back to the same scene.
   const [deaths, setDeaths] = useState(0);
-  const complete = scenes.length >= QUEST_PLANNED;
+  const complete = scenes.length >= planned;
 
   const back = (
     <p className="text-sm">
@@ -261,8 +307,8 @@ function Play({
         {back}
         <Story scenes={scenes} upTo={scenes.length} hero={won} />
         <section className="card stack stack--tight" role="status" ref={scrollHere}>
-          <h2>You saved the world.</h2>
-          <p>Mittelland is safe, and the quest is over. Well read!</p>
+          <h2>{ending[0]}</h2>
+          <p>{ending[1]}</p>
         </section>
       </>
     );
@@ -272,8 +318,8 @@ function Play({
       <>
         {back}
         <section className="card stack stack--tight" role="status">
-          <h2>You saved the world.</h2>
-          <p>Mittelland is safe, and the quest is over. Well read!</p>
+          <h2>{ending[0]}</h2>
+          <p>{ending[1]}</p>
         </section>
       </>
     );
@@ -297,7 +343,7 @@ function Play({
   const advance = () => {
     const next = i + 1;
     const end = next >= scenes.length && complete;
-    updateQuest((q) => ({
+    updateQuest(id, (q) => ({
       ...runPatch(mode, end ? null : { ...run, scene: next }),
       ...(mode === 'rogue' && { best: Math.max(q.best, next) }),
       ...(end && { wins: q.wins + 1 }),
@@ -310,7 +356,7 @@ function Play({
 
   const die = (k: number) => {
     const key = `${scene.id}/${k}`;
-    updateQuest((q) => ({
+    updateQuest(id, (q) => ({
       rogue: { ...run, scene: 0 },
       deaths: q.deaths + 1,
       graveyard: q.graveyard.includes(key) ? q.graveyard : [...q.graveyard, key],
@@ -338,9 +384,12 @@ function Play({
         scenes={scenes}
         index={i}
         hero={run}
+        named={pick}
         onRight={advance}
         onWrong={(k) =>
-          mode === 'rogue' ? die(k) : updateQuest((q) => ({ mistakes: q.mistakes + 1 }))
+          mode === 'rogue'
+            ? die(k)
+            : updateQuest(id, (q) => ({ mistakes: q.mistakes + 1 }))
         }
       />
     </>
@@ -381,6 +430,7 @@ function SceneView({
   scenes,
   index,
   hero,
+  named,
   onRight,
   onWrong,
 }: {
@@ -388,6 +438,8 @@ function SceneView({
   scenes: Scene[];
   index: number;
   hero: Hero;
+  /** The hero is the player's own character, listed first in the party. */
+  named: boolean;
   onRight: () => void;
   onWrong: (option: number) => void;
 }) {
@@ -433,7 +485,8 @@ function SceneView({
         <summary>Party and bag</summary>
         <div className="quest__lists" lang="de">
           <p>
-            <b lang="en">With you:</b> {hero.name}, {party.join(', ')}
+            <b lang="en">With you:</b>{' '}
+            {(named ? [hero.name, ...party] : party).join(', ')}
           </p>
           {fallen.length > 0 && (
             <p>
