@@ -63,8 +63,8 @@ const SECTIONS = [
     chip: 'German adventure · A1–B1',
     title: 'Quest',
     blurb:
-      'Demon portals in a fantasy land, or lost Inca gold in 1953 Peru. Read each scene in German and choose well: in rogue-like mode one wrong step ends the run.',
-    meta: 'German only · two long adventures',
+      'Demon portals in a fantasy land, lost Inca gold in 1953 Peru, or a charity festival in Mexico City. Read each scene in German and choose well: in rogue-like mode one wrong step ends the run.',
+    meta: 'German only · three long adventures',
     cta: 'Choose a quest',
   },
 ];

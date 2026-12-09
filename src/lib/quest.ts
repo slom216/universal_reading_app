@@ -96,8 +96,8 @@ export const QUESTS = {
       'You are a goat herder in a small village, until a wizard’s apprentice falls out of the sky. Three demon portals are about to open.',
     /** Scenes when finished: the run ends with a win only then. */
     planned: 180,
-    /** The player picks the hero's gender and name; texts use `{name}` and `{m|f}`. */
-    hero: true,
+    /** The player picks the hero's gender and name (these are the defaults); texts use `{name}` and `{m|f}`. */
+    hero: DEFAULT_NAME,
     won: [
       'You saved the world.',
       'Mittelland is safe, and the quest is over. Well read!',
@@ -115,6 +115,18 @@ export const QUESTS = {
       'The gold of Paititi stays with its guardians, and the quest is over. Well read!',
     ],
     load: lazy(() => import('../content/quest/gold.json')),
+  },
+  festival: {
+    title: 'Festival Corazón',
+    blurb:
+      'Mexico City, today. Your charity festival for a children’s hospital is sold out, until the world-famous headliner falls ill. Time to call in every favour you have.',
+    planned: 200,
+    hero: { m: 'Diego', f: 'Valeria' },
+    won: [
+      'The festival is saved.',
+      'The hospital will be built, and the quest is over. Well read!',
+    ],
+    load: lazy(() => import('../content/quest/festival.json')),
   },
 } as const;
 export type QuestId = keyof typeof QUESTS;

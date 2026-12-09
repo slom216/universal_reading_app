@@ -1064,6 +1064,89 @@ a.button--primary::after,
   }
 }
 
+/* Scene pictures: small, floated beside the text (odd scenes left, even right); a click
+   opens them full size. */
+.quest__body {
+  display: flow-root;
+}
+
+.quest__art {
+  width: min(256px, 42%);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.quest__art img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.quest__art--left {
+  float: left;
+  margin: 0.4rem var(--space-5) var(--space-3) 0;
+}
+
+.quest__art--right {
+  float: right;
+  margin: 0.4rem 0 var(--space-3) var(--space-5);
+}
+
+.art-dialog {
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+}
+
+.art-dialog::backdrop {
+  background: var(--color-overlay);
+}
+
+.art-dialog__frame {
+  position: relative;
+  animation: art-grow 280ms cubic-bezier(0.2, 0.9, 0.3, 1) both;
+}
+
+.art-dialog__frame img {
+  display: block;
+  width: min(90vw, 90vh, 768px);
+  height: auto;
+  box-shadow: var(--shadow-md);
+}
+
+.art-dialog__close {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  width: var(--tap-target);
+  height: var(--tap-target);
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+@keyframes art-grow {
+  from {
+    opacity: 0;
+    transform: scale(0.35);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .art-dialog__frame {
+    animation: none;
+  }
+}
+
 /* The choice that moved the story on, under each finished scene. */
 .quest__chosen {
   margin: 0;

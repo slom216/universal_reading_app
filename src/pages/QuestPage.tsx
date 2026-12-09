@@ -13,6 +13,7 @@ import {
   type QuestId,
   type Scene,
 } from '../lib/quest';
+import { openModal } from '../components/Quiz';
 import { track } from '../lib/track';
 import { questOf, useProgress, type QuestData } from '../store/progress';
 import { NotFoundPage } from './NotFoundPage';
@@ -35,6 +36,13 @@ const MODES: { mode: Mode; label: string; about: string }[] = [
 const runPatch = (mode: Mode, run: Run | null): Partial<QuestData> =>
   mode === 'rogue' ? { rogue: run } : { normal: run };
 const same = (s: string) => s;
+// Scene pictures: src/assets/art/quest/quest-<quest id>-<scene id>.webp, e.g.
+// quest-fantasy-q-001.webp. Odd scenes have theirs on the left, even scenes on the right.
+const questArt = import.meta.glob<string>('../assets/art/quest/*.webp', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+});
 
 /** `/quest`: the German text adventures to choose from. */
 export function QuestIndexPage() {
@@ -96,6 +104,7 @@ function Start({
   onPlay: (m: Mode) => void;
 }) {
   const { title, blurb, hero: pick } = QUESTS[id];
+  const names = pick || DEFAULT_NAME;
   const quest = useProgress((s) => questOf(s, id));
   const updateQuest = useProgress((s) => s.updateQuest);
   const [gender, setGender] = useState<Hero['gender']>('f');
@@ -104,14 +113,14 @@ function Start({
   const start = (mode: Mode) => {
     if (quest[mode] && !confirm('Start a new game? The saved run of this mode is lost.'))
       return;
-    const hero = { gender, name: name.trim() || DEFAULT_NAME[gender] };
+    const hero = { gender, name: name.trim() || names[gender] };
     updateQuest(id, () => runPatch(mode, { scene: 0, ...hero }));
     track('quest_start', { mode });
     onPlay(mode);
   };
   const saved = MODES.filter((m) => quest[m.mode]);
   // Fates are shown with the latest hero's name, or the default one.
-  const hero: Hero = quest.rogue ?? { gender, name: DEFAULT_NAME[gender] };
+  const hero: Hero = quest.rogue ?? { gender, name: names[gender] };
   const fates = quest.graveyard.flatMap((key) => {
     const [id, k] = key.split('/');
     const scene = scenes.find((s) => s.id === id);
@@ -179,7 +188,7 @@ function Start({
                 className="input"
                 value={name}
                 maxLength={20}
-                placeholder={DEFAULT_NAME[gender]}
+                placeholder={names[gender]}
                 onChange={(e) => setName(e.target.value)}
               />
             </label>
@@ -305,7 +314,7 @@ function Play({
     return (
       <>
         {back}
-        <Story scenes={scenes} upTo={scenes.length} hero={won} />
+        <Story quest={id} scenes={scenes} upTo={scenes.length} hero={won} />
         <section className="card stack stack--tight" role="status" ref={scrollHere}>
           <h2>{ending[0]}</h2>
           <p>{ending[1]}</p>
@@ -377,14 +386,15 @@ function Play({
         <span>· {MODES.find((m) => m.mode === mode)!.label}</span>
       </div>
       <h1 className="visually-hidden">Quest</h1>
-      <Story scenes={scenes} upTo={i} hero={run} />
+      <Story quest={id} scenes={scenes} upTo={i} hero={run} />
       <SceneView
         key={`${i}-${deaths}`}
+        quest={id}
         scene={scene}
         scenes={scenes}
         index={i}
         hero={run}
-        named={pick}
+        named={!!pick}
         onRight={advance}
         onWrong={(k) =>
           mode === 'rogue'
@@ -401,23 +411,77 @@ function scrollHere(el: HTMLElement | null) {
   el?.scrollIntoView({ block: 'start' });
 }
 
-function Body({ scene, hero }: { scene: Scene; hero: Hero }) {
+function Body({ quest, scene, hero }: { quest: QuestId; scene: Scene; hero: Hero }) {
+  const art = questArt[`../assets/art/quest/quest-${quest}-${scene.id}.webp`];
+  const left = Number(scene.id.slice(2)) % 2 === 1;
   return (
-    <GlossaryText
-      text={{ id: scene.id, body: fill(scene.body, hero), glossary: scene.glossary }}
-      articles={LANGS.de.articles}
-      code="de"
-      tr={same}
-    />
+    <div className="quest__body">
+      {art && <Art src={art} left={left} />}
+      <GlossaryText
+        text={{ id: scene.id, body: fill(scene.body, hero), glossary: scene.glossary }}
+        articles={LANGS.de.articles}
+        code="de"
+        tr={same}
+      />
+    </div>
+  );
+}
+
+/** A small scene picture that opens full size, closed with ×, Escape or a click outside. */
+function Art({ src, left }: { src: string; left: boolean }) {
+  const [big, setBig] = useState(false);
+  return (
+    <>
+      <button
+        type="button"
+        className={`quest__art ${left ? 'quest__art--left' : 'quest__art--right'}`}
+        aria-label="Enlarge the picture"
+        onClick={() => setBig(true)}
+      >
+        <img src={src} alt="" width={256} height={256} loading="lazy" />
+      </button>
+      {big && (
+        <dialog
+          ref={openModal}
+          className="art-dialog"
+          aria-label="Picture"
+          onClose={() => setBig(false)}
+          onClick={(e) => e.target === e.currentTarget && e.currentTarget.close()}
+        >
+          <div className="art-dialog__frame">
+            <img src={src} alt="" />
+            <button
+              type="button"
+              className="art-dialog__close"
+              aria-label="Close"
+              autoFocus
+              onClick={() => setBig(false)}
+            >
+              ×
+            </button>
+          </div>
+        </dialog>
+      )}
+    </>
   );
 }
 
 /** Scenes before `upTo`, each with the choice that moved the story on. The story is
  *  linear, so the choices made are exactly the right options. */
-function Story({ scenes, upTo, hero }: { scenes: Scene[]; upTo: number; hero: Hero }) {
+function Story({
+  quest,
+  scenes,
+  upTo,
+  hero,
+}: {
+  quest: QuestId;
+  scenes: Scene[];
+  upTo: number;
+  hero: Hero;
+}) {
   return scenes.slice(0, upTo).map((s) => (
     <div key={s.id} className="stack stack--tight">
-      <Body scene={s} hero={hero} />
+      <Body quest={quest} scene={s} hero={hero} />
       <p lang="de" className="quest__chosen">
         → {fill(s.options.find((o) => o.right)!.text, hero)}
       </p>
@@ -426,6 +490,7 @@ function Story({ scenes, upTo, hero }: { scenes: Scene[]; upTo: number; hero: He
 }
 
 function SceneView({
+  quest,
   scene,
   scenes,
   index,
@@ -434,6 +499,7 @@ function SceneView({
   onRight,
   onWrong,
 }: {
+  quest: QuestId;
   scene: Scene;
   scenes: Scene[];
   index: number;
@@ -454,7 +520,7 @@ function SceneView({
 
   return (
     <article className="stack quest__scene" ref={top}>
-      <Body scene={scene} hero={hero} />
+      <Body quest={quest} scene={scene} hero={hero} />
       <fieldset className={`card quiz__q${wrong.length ? ' is-wrong' : ''}`}>
         <legend lang="de">{fill(scene.question, hero)}</legend>
         <div className="quiz__choices">

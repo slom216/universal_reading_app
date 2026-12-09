@@ -9,7 +9,7 @@ export type QuizLabels = { trueLabel: string; falseLabel: string; perfect: strin
 
 const same = (s: string) => s;
 
-const openModal = (d: HTMLDialogElement | null) => {
+export const openModal = (d: HTMLDialogElement | null) => {
   if (!d || d.open) return;
   // jsdom has no showModal; the attribute is enough there.
   if (typeof d.showModal === 'function') d.showModal();

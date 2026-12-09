@@ -22,6 +22,7 @@ const words = (s: string) => countWords(fill(s, mia));
 describe.each([
   ['fantasy', SCENES, true],
   ['gold', load('gold.json'), false],
+  ['festival', load('festival.json'), true],
 ])('%s quest scenes', (_, SCENES: Scene[], hero: boolean) => {
   it('ids are in order and levels never go down', () => {
     expect(SCENES.map((s) => s.id)).toEqual(

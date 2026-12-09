@@ -397,6 +397,11 @@ const QUEST_PAGES = [
     'Das Gold von Paititi',
     'a couple from Hamburg, a drunk pilot and the lost Inca gold of Paititi, in 1953',
   ],
+  [
+    'festival',
+    'Festival Corazón',
+    'a charity festival in Mexico City, a sick headliner and a long chain of favours',
+  ],
 ];
 write(
   '/quest',

@@ -37,8 +37,8 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,webp,woff2}'],
-        // Saga illustrations (~250 KB each) are cached when a chapter shows them, not on install.
-        globIgnores: ['**/texts-*.js', '**/saga-*.webp'],
+        // Saga and quest illustrations are cached when a chapter shows them, not on install.
+        globIgnores: ['**/texts-*.js', '**/saga-*.webp', '**/quest-*.webp'],
         runtimeCaching: [
           {
             // File names carry a content hash, so a cached chunk never goes stale;
@@ -48,9 +48,9 @@ export default defineConfig({
             options: { cacheName: 'texts', expiration: { maxEntries: 30 } },
           },
           {
-            urlPattern: /\/assets\/saga-[\w-]+\.webp$/,
+            urlPattern: /\/assets\/(?:saga|quest)-[\w-]+\.webp$/,
             handler: 'CacheFirst',
-            options: { cacheName: 'saga-art', expiration: { maxEntries: 60 } },
+            options: { cacheName: 'saga-art', expiration: { maxEntries: 300 } },
           },
           {
             // Every route has its own prerendered HTML (scripts/prerender.mjs) with its own
